@@ -2267,7 +2267,7 @@ abstract class AppLocalizations {
   /// Benefit: explanations and study notes
   ///
   /// In en, this message translates to:
-  /// **'Explanations of the questions and study notes (air law, meteorology)'**
+  /// **'Explanations of the questions in eight subjects and study notes (air law, meteorology)'**
   String get paywallBenefitMaterials;
 
   /// Position in the session

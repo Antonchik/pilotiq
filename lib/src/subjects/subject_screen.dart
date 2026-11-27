@@ -61,7 +61,7 @@ class SubjectScreen extends StatelessWidget {
   }
 }
 
-/// "Study notes" of a subject that ships materials ([materialsSubjects]);
+/// "Study notes" of a subject that ships them ([studyNotesSubjects]);
 /// nothing for the other subjects. The materials are not loaded here.
 class _MaterialsTile extends StatelessWidget {
   const _MaterialsTile({required this.subject});
@@ -70,7 +70,9 @@ class _MaterialsTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (!materialsSubjects.contains(subject.id)) return const SizedBox.shrink();
+    if (!studyNotesSubjects.contains(subject.id)) {
+      return const SizedBox.shrink();
+    }
     final local = AppLocalizations.of(context)!;
     return Card(
       key: const Key('mode_materials'),

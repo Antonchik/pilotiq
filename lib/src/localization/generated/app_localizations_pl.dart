@@ -1551,7 +1551,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get paywallBenefitMaterials =>
-      'Objaśnienia do pytań i konspekty (prawo lotnicze, meteorologia)';
+      'Objaśnienia do pytań z ośmiu przedmiotów i konspekty (prawo lotnicze, meteorologia)';
 
   @override
   String practiceProgress(int current, int total) {

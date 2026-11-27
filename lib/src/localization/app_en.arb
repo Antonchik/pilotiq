@@ -1821,7 +1821,7 @@
       }
     }
   },
-  "paywallBenefitMaterials": "Explanations of the questions and study notes (air law, meteorology)",
+  "paywallBenefitMaterials": "Explanations of the questions in eight subjects and study notes (air law, meteorology)",
   "@paywallBenefitMaterials": {
     "description": "Benefit: explanations and study notes"
   },

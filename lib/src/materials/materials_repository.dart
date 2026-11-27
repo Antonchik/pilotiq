@@ -6,9 +6,21 @@ import 'package:flutter/services.dart';
 import 'package:pilotiq/src/domain/catalog.dart';
 import 'package:pilotiq/src/materials/materials_models.dart';
 
-/// Subjects that ship a materials asset. Known statically, so that the UI can
-/// offer the study notes without loading anything.
+/// Subjects that ship a materials asset (explanations). Known statically, so
+/// that the UI can offer them without loading anything.
 const Set<SubjectId> materialsSubjects = {
+  SubjectId.airLaw,
+  SubjectId.communications,
+  SubjectId.meteorology,
+  SubjectId.navigation,
+  SubjectId.performanceAndPlanning,
+  SubjectId.aircraftGeneralKnowledge,
+  SubjectId.principlesOfFlight,
+  SubjectId.operationalProcedures,
+};
+
+/// Subjects whose asset also has study notes (the others only explanations).
+const Set<SubjectId> studyNotesSubjects = {
   SubjectId.airLaw,
   SubjectId.meteorology,
 };

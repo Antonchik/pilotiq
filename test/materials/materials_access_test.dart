@@ -183,7 +183,7 @@ void main() {
     addTearDown(c.dispose);
     expect(
       await c.read(
-        explanationForQuestionProvider((Licence.ppla, 'PL060-0001')).future,
+        explanationForQuestionProvider((Licence.ppla, 'PL040-0001')).future,
       ),
       isNull,
     );
@@ -233,7 +233,7 @@ void main() {
       );
       expect(
         find.text(
-          'Explanations of the questions and study notes (air law, meteorology)',
+          'Explanations of the questions in eight subjects and study notes (air law, meteorology)',
         ),
         findsOneWidget,
       );
@@ -248,7 +248,7 @@ void main() {
       expect(find.text('Objaśnienia i konspekty — w Premium'), findsOneWidget);
       expect(
         find.text(
-          'Objaśnienia do pytań i konspekty (prawo lotnicze, meteorologia)',
+          'Objaśnienia do pytań z ośmiu przedmiotów i konspekty (prawo lotnicze, meteorologia)',
         ),
         findsOneWidget,
       );

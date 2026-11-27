@@ -141,6 +141,29 @@ void main() {
       );
     });
 
+    test('every subject with a pilot ships a parsable asset', () {
+      for (final subject in [
+        SubjectId.communications,
+        SubjectId.navigation,
+        SubjectId.performanceAndPlanning,
+        SubjectId.aircraftGeneralKnowledge,
+        SubjectId.principlesOfFlight,
+        SubjectId.operationalProcedures,
+      ]) {
+        expect(materialsSubjects, contains(subject), reason: subject.id);
+        final real = parseMaterials(
+          File(materialsAssetPath(subject)).readAsStringSync(),
+          subject: subject,
+        );
+        expect(real.explanations, isNotEmpty, reason: subject.id);
+      }
+      expect(materialsSubjects, isNot(contains(SubjectId.humanPerformance)));
+    });
+
+    test('study notes are offered only where they exist', () {
+      expect(studyNotesSubjects, {SubjectId.airLaw, SubjectId.meteorology});
+    });
+
     test('meteorology ships a real asset and is offered like air law', () {
       expect(materialsSubjects, contains(SubjectId.meteorology));
       final file = File(materialsAssetPath(SubjectId.meteorology));
@@ -238,7 +261,7 @@ void main() {
     test('a subject without materials reads nothing', () async {
       final bundle = MaterialsBundle();
       final repo = materialsRepository(bundle);
-      expect(await repo.load(SubjectId.navigation), isNull);
+      expect(await repo.load(SubjectId.humanPerformance), isNull);
       expect(bundle.reads, isEmpty);
     });
 
