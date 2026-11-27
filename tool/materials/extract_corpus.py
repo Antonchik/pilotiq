@@ -2543,7 +2543,43 @@ def faa_ac_lines(path, cfg):
     return lines
 
 
-_OWNER_PROFILES = {"faa-ac": faa_ac_lines, "icao7300": icao7300_lines, "icao4444": icao4444_lines, "itu-rr": itu_lines, "ulc-annex": ulc_annex_lines,
+def faa_hb_page_rows(words, width):
+    """FAA handbook page (English): read the two columns one after the other; a page with any word across the gutter
+    (full-width title, figure caption) is read as a single column."""
+    mid = width / 2
+
+    def group(ws):
+        rows = []
+        for w in sorted(ws, key=lambda w: (round(w["top"] / 3), w["x0"])):
+            if rows and abs(rows[-1][0] - w["top"]) < 3:
+                rows[-1][1].append(w["text"])
+            else:
+                rows.append([w["top"], [w["text"]]])
+        return [" ".join(r[1]) for r in rows]
+
+    if any(w["x0"] < mid - 3 and w["x1"] > mid + 3 for w in words):
+        return group(words)
+    return group([w for w in words if w["x0"] < mid]) + group([w for w in words if w["x0"] >= mid])
+
+
+def faa_hb_lines(path, cfg):
+    """FAA handbook (FAA-H-8083-*): body from the first line "Chapter 1"; cfg head/foot drop running headers/page numbers."""
+    import pdfplumber
+
+    head, foot = cfg.get("head", []), cfg.get("foot", [])
+    lines = []
+    started = False
+    with pdfplumber.open(path) as pdf:
+        for num, page in enumerate(pdf.pages, 1):
+            rows = plain_page_rows([clean_line(r) for r in faa_hb_page_rows(page.extract_words(), page.width)], head, foot)
+            started = started or (num >= cfg.get("bodyPage", 1) and any(re.match(r"^Chapter 1(?::|$)", r) for r in rows))
+            if started:
+                lines.extend(rows)
+            page.flush_cache()
+    return lines
+
+
+_OWNER_PROFILES = {"faa-hb": faa_hb_lines, "faa-ac": faa_ac_lines, "icao7300": icao7300_lines, "icao4444": icao4444_lines, "itu-rr": itu_lines, "ulc-annex": ulc_annex_lines,
                    "ulc-pans": ulc_pans_lines, "ulc-plain": ulc_plain_lines,
                    "konwencja-isap": konwencja_lines, "nota-mp": konwencja_lines}
 
@@ -2664,6 +2700,15 @@ def owner_anchors(text, cfg):
                 if sp.level >= len(parts) and sp.end is None:
                     sp.end = start
             add("pkt " + mp.group(1), start, len(parts))
+    elif prof == "faa-hb":
+        for start, line in rows:
+            mh = re.match(r"^(?:Chapter (\d+)(?:, Section I|: .+)?|Appendix ([A-Z]))$", line)
+            key = mh and ("Chapter %s" % mh.group(1) if mh.group(1) else "Appendix %s" % mh.group(2))
+            if key and key not in have:
+                for sp in spans:
+                    if sp.end is None:
+                        sp.end = start
+                add(key, start, 1)
     elif prof == "itu-rr":
         root = None
         in_notes = False

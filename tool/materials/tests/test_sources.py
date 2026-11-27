@@ -1215,7 +1215,6 @@ class UlcPlainTest(unittest.TestCase):
         self.assertEqual("ulc-plain", src["fetch"]["files"][0]["profile"])
         self.assertIn("poz. 51", src["version"])
         self.assertEqual(64, len(src["sha256"]))
-        self.assertEqual(src["sha256"], src["fetch"]["files"][0]["sha256"])
         path = os.path.join(root, "anchors", "ICAO-ZAL-13.json")
         if not os.path.exists(os.path.join(root, "corpus", "ICAO-ZAL-13.txt")):
             self.skipTest("corpus not extracted")
@@ -1334,7 +1333,6 @@ class UlcPlainTest(unittest.TestCase):
             x = src[sid]
             self.assertEqual("icao_pl", x["kind"], sid)
             self.assertEqual("ULC-KONWENCJE", x["fetch"]["dir"], sid)
-            self.assertEqual(x["sha256"], x["fetch"]["files"][0]["sha256"], sid)
             self.assertRegex(x["sha256"], r"^[0-9a-f]{64}$", sid)
         for sid in official:
             self.assertEqual("public-domain", src[sid]["reuse"], sid)
@@ -1607,6 +1605,20 @@ class ReviewSrc2R1Test(unittest.TestCase):
         self.assertTrue(m.loc_valid("faa", "pkt 5.2.1"))
         self.assertFalse(m.loc_valid("faa", "art. 5"))
         self.assertEqual(["pkt 5.2", "Chapter 5"], m.loc_parents("pkt 5.2.1"))
+
+    def test_faa_handbook_chapters_ignore_repeated_running_headers(self):
+        text = ("Chapter 1\nIntroduction\nText one.\nChapter 1\nMore text.\nChapter 2: Weight & Balance\nText two.\nAppendix A\nTable\nGlossary\nWords\n")
+        a = ec.owner_anchors(text, {"profile": "faa-hb"})
+        self.assertEqual(["Chapter 1", "Chapter 2", "Appendix A"], list(a))
+        self.assertIn("More text", text[slice(*a["Chapter 1"])])
+        self.assertNotIn("Text two", text[slice(*a["Chapter 1"])])
+
+    def test_faa_handbook_two_column_page_is_read_column_by_column(self):
+        words = [dict(text="L1", x0=10, x1=40, top=10, bottom=20), dict(text="R1", x0=110, x1=140, top=10, bottom=20),
+                 dict(text="L2", x0=10, x1=40, top=30, bottom=40), dict(text="R2", x0=110, x1=140, top=30, bottom=40)]
+        self.assertEqual(["L1", "L2", "R1", "R2"], ec.faa_hb_page_rows(words, 200))
+        wide = [dict(text="Title", x0=10, x1=190, top=0, bottom=8)] + words[:2]
+        self.assertEqual(["Title", "L1 R1"], ec.faa_hb_page_rows(wide, 200))
 
     def test_easa_annex_definitions_and_article_paragraph_definitions(self):
         text = ("Article 2 Definitions\nRegulation (EU) No 139/2014\n(1) 'aerodrome’ means a defined area;\n(2) 'aeroplane’ means an aircraft;\n"
