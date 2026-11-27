@@ -239,6 +239,8 @@ class _PracticeBody extends ConsumerWidget {
                     licence: args.licence,
                     questionId: question.id,
                     questionLanguage: question.displayLanguage(state.language),
+                    correct:
+                        state.selected[question.id] == question.correctIndex,
                   )
                 : null,
           ),

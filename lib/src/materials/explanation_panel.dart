@@ -17,6 +17,7 @@ class QuestionExplanation extends ConsumerWidget {
     required this.licence,
     required this.questionId,
     required this.questionLanguage,
+    this.correct = false,
   });
 
   final Licence licence;
@@ -24,6 +25,9 @@ class QuestionExplanation extends ConsumerWidget {
 
   /// Language the question is shown in; English adds the "Polish only" note.
   final QuestionLanguage questionLanguage;
+
+  /// The question was answered correctly: the panel is pale green.
+  final bool correct;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -36,6 +40,7 @@ class QuestionExplanation extends ConsumerWidget {
       child: ExplanationPanel(
         view: view,
         polishOnly: questionLanguage == QuestionLanguage.en,
+        correct: correct,
       ),
     );
   }
@@ -50,10 +55,12 @@ class ExplanationPanel extends StatelessWidget {
     super.key,
     required this.view,
     this.polishOnly = false,
+    this.correct = false,
   });
 
   final ExplanationView view;
   final bool polishOnly;
+  final bool correct;
 
   @override
   Widget build(BuildContext context) {
@@ -66,8 +73,17 @@ class ExplanationPanel extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        border: Border.all(color: scheme.outlineVariant),
+        color: !correct
+            ? scheme.surfaceContainerLow
+            : theme.brightness == Brightness.dark
+            ? Color.alphaBlend(
+                Colors.green.withValues(alpha: 0.2),
+                scheme.surfaceContainerLow,
+              )
+            : Colors.green.shade50,
+        border: Border.all(
+          color: correct ? Colors.green.shade200 : scheme.outlineVariant,
+        ),
         borderRadius: BorderRadius.circular(10),
       ),
       child: Column(

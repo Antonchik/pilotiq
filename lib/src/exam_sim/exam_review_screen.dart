@@ -211,6 +211,7 @@ class _ReviewItem extends StatelessWidget {
               licence: licence,
               questionId: q.id,
               questionLanguage: lang,
+              correct: correct,
             ),
           ],
         ),

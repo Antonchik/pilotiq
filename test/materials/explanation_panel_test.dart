@@ -302,6 +302,30 @@ void main() {
     expect(find.text('Explanation available in Polish only'), findsOneWidget);
   });
 
+  testWidgets('the panel is pale green only after a correct answer', (
+    tester,
+  ) async {
+    Color? fill() =>
+        (tester.widget<Container>(key('explanation_panel')).decoration!
+                as BoxDecoration)
+            .color;
+    final h = MaterialsHarness();
+    await h.pump(
+      tester,
+      Scaffold(
+        body: QuestionExplanation(
+          licence: Licence.ppla,
+          questionId: 'PL010-0001',
+          questionLanguage: QuestionLanguage.pl,
+          correct: true,
+        ),
+      ),
+    );
+    expect(fill(), Colors.green.shade50);
+    await h.pump(tester, explanationOf(Licence.ppla, 'PL010-0001'));
+    expect(fill(), isNot(Colors.green.shade50));
+  });
+
   testWidgets('an explanation of another licence is not shown', (tester) async {
     final h = MaterialsHarness();
     await h.pump(tester, explanationOf(Licence.bpl, 'PL010-0003'));
