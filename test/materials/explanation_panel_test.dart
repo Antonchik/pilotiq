@@ -48,8 +48,17 @@ void main() {
         find.text('Objaśnienie pierwsze. Odpowiedź wynika z przepisu.'),
         findsOneWidget,
       );
+      // The sources are in a collapsed area, one source per line.
+      expect(key('explanation_refs'), findsOneWidget);
       expect(
-        find.text('Sources: Prawo lotnicze, art. 128 ust. 1'),
+        find.textContaining('art. 128 ust. 1', findRichText: true),
+        findsNothing,
+      );
+      await tester.ensureVisible(key('explanation_refs'));
+      await tester.tap(key('explanation_refs'));
+      await tester.pumpAndSettle();
+      expect(
+        find.text('Prawo lotnicze: art. 128 ust. 1', findRichText: true),
         findsOneWidget,
       );
       expect(key('materials_disclaimer'), findsOneWidget);

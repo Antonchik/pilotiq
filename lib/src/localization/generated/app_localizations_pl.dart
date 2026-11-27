@@ -1031,8 +1031,8 @@ class AppLocalizationsPl extends AppLocalizations {
   String get materialsUnlock => 'Odblokuj w Premium';
 
   @override
-  String materialsSources(String refs) {
-    return 'Źródła: $refs';
+  String materialsSourcesTitle(int count) {
+    return 'Źródła ($count)';
   }
 
   @override
@@ -1551,7 +1551,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get paywallBenefitMaterials =>
-      'Objaśnienia do pytań i konspekty (prawo lotnicze)';
+      'Objaśnienia do pytań i konspekty (prawo lotnicze, meteorologia)';
 
   @override
   String practiceProgress(int current, int total) {

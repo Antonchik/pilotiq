@@ -37,8 +37,8 @@ class SubjectScreen extends StatelessWidget {
           ? ListView(
               children: [
                 imageBlock,
-                QuizList(subject: subject),
                 _MaterialsTile(subject: subject),
+                QuizList(subject: subject),
               ],
             )
           : Row(
@@ -49,8 +49,8 @@ class SubjectScreen extends StatelessWidget {
                   child: SingleChildScrollView(
                     child: Column(
                       children: [
-                        QuizList(subject: subject),
                         _MaterialsTile(subject: subject),
+                        QuizList(subject: subject),
                       ],
                     ),
                   ),

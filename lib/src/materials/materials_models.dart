@@ -34,6 +34,14 @@ class MaterialRef {
   }
 }
 
+/// The points of one document an explanation or a summary section refers to.
+class RefGroup {
+  const RefGroup(this.title, this.locs);
+
+  final String title;
+  final List<String> locs;
+}
+
 /// A source of the register (a statute, an EU regulation, …).
 class MaterialSource {
   const MaterialSource({
@@ -165,9 +173,20 @@ class SubjectMaterials {
   String? keyOf(Licence licence, String questionId) =>
       links[licence]?[questionId];
 
-  /// "Prawo lotnicze, art. 128 ust. 1".
-  String refLabel(MaterialRef ref) =>
-      '${sources[ref.src]?.title ?? ref.src}, ${ref.loc}';
+  /// [refs] grouped by document: the title once, then its points ("Prawo
+  /// lotnicze": "art. 128 ust. 1", …). Documents and points keep the order
+  /// of their first appearance; a point is listed once.
+  List<RefGroup> refGroups(Iterable<MaterialRef> refs) {
+    final locs = <String, List<String>>{};
+    for (final r in refs) {
+      final list = locs.putIfAbsent(r.src, () => []);
+      if (!list.contains(r.loc)) list.add(r.loc);
+    }
+    return [
+      for (final e in locs.entries)
+        RefGroup(sources[e.key]?.title ?? e.key, e.value),
+    ];
+  }
 
   final Map<Licence, Map<String, int>> _indexCache = {};
   final Map<Licence, Map<String, List<String>>> _idsCache = {};

@@ -1064,12 +1064,12 @@
   "@materialsUnlock": {
     "description": "Button of a locked explanation or summary section; opens the paywall"
   },
-  "materialsSources": "Źródła: {refs}",
-  "@materialsSources": {
-    "description": "References of an explanation or a section",
+  "materialsSourcesTitle": "Źródła ({count})",
+  "@materialsSourcesTitle": {
+    "description": "Title of the collapsed list of the sources of a study-notes section",
     "placeholders": {
-      "refs": {
-        "type": "String"
+      "count": {
+        "type": "int"
       }
     }
   },
@@ -1634,7 +1634,7 @@
       }
     }
   },
-  "paywallBenefitMaterials": "Objaśnienia do pytań i konspekty (prawo lotnicze)",
+  "paywallBenefitMaterials": "Objaśnienia do pytań i konspekty (prawo lotnicze, meteorologia)",
   "@paywallBenefitMaterials": {
     "description": "Benefit: explanations and study notes"
   },

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:pilotiq/src/localization/generated/app_localizations.dart';
+import 'package:pilotiq/src/materials/material_sources.dart';
 import 'package:pilotiq/src/materials/materials_disclaimer.dart';
 import 'package:pilotiq/src/materials/materials_providers.dart';
 import 'package:pilotiq/src/materials/materials_screen.dart';
@@ -136,14 +137,9 @@ class _SectionCard extends StatelessWidget {
             ] else ...[
               for (final paragraph in s.body) _Paragraph(text: paragraph),
               if (section.refs.isNotEmpty)
-                Padding(
-                  padding: const EdgeInsets.only(top: 4),
-                  child: Text(
-                    local.materialsSources(section.refs.join('; ')),
-                    style: theme.textTheme.bodySmall?.copyWith(
-                      fontStyle: FontStyle.italic,
-                    ),
-                  ),
+                MaterialSources(
+                  key: Key('summary_sources_${s.id}'),
+                  refs: section.refs,
                 ),
               Align(
                 alignment: AlignmentDirectional.centerStart,

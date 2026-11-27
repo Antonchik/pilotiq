@@ -1592,11 +1592,11 @@ abstract class AppLocalizations {
   /// **'Unlock in Premium'**
   String get materialsUnlock;
 
-  /// References of an explanation or a section
+  /// Title of the collapsed list of the sources of a study-notes section
   ///
   /// In en, this message translates to:
-  /// **'Sources: {refs}'**
-  String materialsSources(String refs);
+  /// **'Sources ({count})'**
+  String materialsSourcesTitle(int count);
 
   /// Title of the block of a disputed question
   ///
@@ -2267,7 +2267,7 @@ abstract class AppLocalizations {
   /// Benefit: explanations and study notes
   ///
   /// In en, this message translates to:
-  /// **'Explanations of the questions and study notes (air law)'**
+  /// **'Explanations of the questions and study notes (air law, meteorology)'**
   String get paywallBenefitMaterials;
 
   /// Position in the session

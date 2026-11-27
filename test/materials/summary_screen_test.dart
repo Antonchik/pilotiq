@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pilotiq/src/domain/catalog.dart';
+import 'package:pilotiq/src/localization/generated/app_localizations.dart';
+import 'package:pilotiq/src/materials/material_sources.dart';
+import 'package:pilotiq/src/materials/materials_models.dart';
 import 'package:pilotiq/src/materials/materials_screen.dart';
 import 'package:pilotiq/src/materials/summary_screen.dart';
 import 'package:pilotiq/src/purchases/paywall_launcher.dart';
@@ -26,7 +29,11 @@ void main() {
       locale: const Locale('pl'),
     );
     expect(h.bundle.materialReads, 0);
-    await tester.scrollUntilVisible(key('mode_materials'), 200);
+    // The study notes come first, above the first learning mode.
+    expect(
+      tester.getTopLeft(key('mode_materials')).dy,
+      lessThan(tester.getTopLeft(key('mode_learn')).dy),
+    );
     await tester.tap(key('mode_materials'));
     await tester.pumpAndSettle();
 
@@ -52,11 +59,11 @@ void main() {
       SubjectScreen(
         subject: SubjectInfo(
           licence: Licence.ppla,
-          id: SubjectId.meteorology,
-          title: 'Meteorology',
+          id: SubjectId.navigation,
+          title: 'Navigation',
           description: '',
           spec: ExamSpec.forSubject(
-            SubjectId.meteorology,
+            SubjectId.navigation,
             licence: Licence.ppla,
           ),
           questions: const [],
@@ -80,8 +87,16 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('pierwszy punkt listy'), findsOneWidget);
+    // The sources are in a collapsed area, one source per line.
+    expect(key('summary_sources_AL01-1'), findsOneWidget);
     expect(
-      find.text('Sources: Prawo lotnicze, art. 95 ust. 1'),
+      find.textContaining('art. 95 ust. 1', findRichText: true),
+      findsNothing,
+    );
+    await tester.tap(key('summary_sources_AL01-1'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('Prawo lotnicze: art. 95 ust. 1', findRichText: true),
       findsOneWidget,
     );
     expect(key('summary_report_AL01-1'), findsOneWidget);
@@ -95,6 +110,39 @@ void main() {
     await tester.tap(key('summary_unlock_AL01-2'));
     await tester.pumpAndSettle();
     expect(h.paywalls, [(PaywallTrigger.materials, true)]);
+  });
+
+  testWidgets('the sources list names a document once, then its points', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: const Scaffold(
+          body: MaterialSources(
+            key: Key('sources'),
+            refs: [
+              RefGroup('AC 00-6B', ['pkt 2.8.3', 'pkt 3.4']),
+              RefGroup('Prawo lotnicze', ['art. 1']),
+            ],
+          ),
+        ),
+      ),
+    );
+    expect(find.text('Sources (3)'), findsOneWidget);
+    expect(find.textContaining('AC 00-6B', findRichText: true), findsNothing);
+    await tester.tap(key('sources'));
+    await tester.pumpAndSettle();
+    // One line per document, its points separated by commas.
+    expect(
+      find.text('AC 00-6B: pkt 2.8.3, pkt 3.4', findRichText: true),
+      findsOneWidget,
+    );
+    expect(
+      find.text('Prawo lotnicze: art. 1', findRichText: true),
+      findsOneWidget,
+    );
   });
 
   testWidgets('premium sees every section', (tester) async {

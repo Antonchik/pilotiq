@@ -44,7 +44,7 @@ class ExplanationView {
   final String text;
 
   /// Human readable references ("Prawo lotnicze, art. 128 ust. 1").
-  final List<String> refs;
+  final List<RefGroup> refs;
   final String? disputeNote;
 
   /// Premium only for the current user: the panel shows a teaser (and, for
@@ -105,7 +105,7 @@ final explanationForQuestionProvider =
         text: locked || explanation == null ? '' : explanation.text,
         refs: locked || explanation == null
             ? const []
-            : [for (final r in explanation.refs) materials.refLabel(r)],
+            : materials.refGroups(explanation.refs),
         disputeNote: locked ? null : explanation?.disputeNote,
         outdated: outdatedNote != null,
         // What changed is Premium content even when the explanation of the
@@ -131,7 +131,7 @@ class SectionView {
   });
 
   final SummarySection section;
-  final List<String> refs;
+  final List<RefGroup> refs;
   final bool locked;
 
   /// Questions of the licence covered by the section ("questions of this
@@ -192,9 +192,7 @@ final summariesProvider =
                 for (var i = 0; i < t.sections.length; i++)
                   SectionView(
                     section: t.sections[i],
-                    refs: [
-                      for (final r in t.sections[i].refs) materials.refLabel(r),
-                    ],
+                    refs: materials.refGroups(t.sections[i].refs),
                     locked: !AccessPolicy.canSeeSummarySection(isPremium, i),
                     questionIds: {
                       for (final k in t.sections[i].questionKeys)

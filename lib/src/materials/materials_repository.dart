@@ -8,7 +8,10 @@ import 'package:pilotiq/src/materials/materials_models.dart';
 
 /// Subjects that ship a materials asset. Known statically, so that the UI can
 /// offer the study notes without loading anything.
-const Set<SubjectId> materialsSubjects = {SubjectId.airLaw};
+const Set<SubjectId> materialsSubjects = {
+  SubjectId.airLaw,
+  SubjectId.meteorology,
+};
 
 /// Path of the materials asset of [subject].
 String materialsAssetPath(SubjectId subject) =>

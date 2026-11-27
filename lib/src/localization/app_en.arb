@@ -1251,12 +1251,12 @@
   "@materialsUnlock": {
     "description": "Button of a locked explanation or summary section; opens the paywall"
   },
-  "materialsSources": "Sources: {refs}",
-  "@materialsSources": {
-    "description": "References of an explanation or a section",
+  "materialsSourcesTitle": "Sources ({count})",
+  "@materialsSourcesTitle": {
+    "description": "Title of the collapsed list of the sources of a study-notes section",
     "placeholders": {
-      "refs": {
-        "type": "String"
+      "count": {
+        "type": "int"
       }
     }
   },
@@ -1821,7 +1821,7 @@
       }
     }
   },
-  "paywallBenefitMaterials": "Explanations of the questions and study notes (air law)",
+  "paywallBenefitMaterials": "Explanations of the questions and study notes (air law, meteorology)",
   "@paywallBenefitMaterials": {
     "description": "Benefit: explanations and study notes"
   },

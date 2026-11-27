@@ -34,10 +34,9 @@ void main() {
       expect(m.keyOf(Licence.ppla, 'PL010-0001'), k1);
       expect(m.keyOf(Licence.pplh, 'PL010-0001'), k6);
       expect(m.keyOf(Licence.ppla, 'PL010-0002'), isNull);
-      expect(
-        m.refLabel(m.explanations[k1]!.refs.single),
-        'Prawo lotnicze, art. 128 ust. 1',
-      );
+      final groups = m.refGroups(m.explanations[k1]!.refs);
+      expect(groups.single.title, 'Prawo lotnicze');
+      expect(groups.single.locs, ['art. 128 ust. 1']);
       expect(m.isEmpty, isFalse);
     });
 
@@ -142,6 +141,51 @@ void main() {
       );
     });
 
+    test('meteorology ships a real asset and is offered like air law', () {
+      expect(materialsSubjects, contains(SubjectId.meteorology));
+      final file = File(materialsAssetPath(SubjectId.meteorology));
+      expect(file.existsSync(), isTrue);
+      final real = parseMaterials(
+        file.readAsStringSync(),
+        subject: SubjectId.meteorology,
+      );
+      expect(real.explanations, isNotEmpty);
+      // A key of the study notes of air law is not a link of this subject.
+      for (final links in real.links.values) {
+        for (final id in links.keys) {
+          expect(id, startsWith('PL050-'));
+          expect(real.explanations.containsKey(links[id]), isTrue);
+        }
+      }
+    });
+
+    test('sources of one document are grouped under its title once', () {
+      const refs = [
+        MaterialRef(src: 'A', loc: 'pkt 2.8.3'),
+        MaterialRef(src: 'B', loc: 'art. 1'),
+        MaterialRef(src: 'A', loc: 'pkt 3.4'),
+        MaterialRef(src: 'A', loc: 'pkt 2.8.3'),
+      ];
+      final m = SubjectMaterials.fromJson({
+        'schema': 1,
+        'subject': 'air_law',
+        'materialsVersion': 'x',
+        'sources': {
+          'A': {'title': 'AC 00-6B', 'kind': 'faa'},
+          'B': {'title': 'Prawo lotnicze', 'kind': 'statute'},
+        },
+        'topics': <Object>[],
+        'explanations': <String, Object>{},
+        'links': {
+          for (final l in ['ppla', 'pplh', 'spl', 'bpl']) l: {},
+        },
+      });
+      final groups = m.refGroups(refs);
+      expect([for (final g in groups) g.title], ['AC 00-6B', 'Prawo lotnicze']);
+      expect(groups.first.locs, ['pkt 2.8.3', 'pkt 3.4']);
+      expect(groups.last.locs, ['art. 1']);
+    });
+
     test('the real asset of the app parses without errors', () {
       final file = File(materialsAssetPath(SubjectId.airLaw));
       expect(file.existsSync(), isTrue);
@@ -194,7 +238,7 @@ void main() {
     test('a subject without materials reads nothing', () async {
       final bundle = MaterialsBundle();
       final repo = materialsRepository(bundle);
-      expect(await repo.load(SubjectId.meteorology), isNull);
+      expect(await repo.load(SubjectId.navigation), isNull);
       expect(bundle.reads, isEmpty);
     });
 

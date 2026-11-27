@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:pilotiq/src/domain/catalog.dart';
 import 'package:pilotiq/src/localization/generated/app_localizations.dart';
+import 'package:pilotiq/src/materials/material_sources.dart';
 import 'package:pilotiq/src/materials/materials_disclaimer.dart';
 import 'package:pilotiq/src/materials/materials_providers.dart';
 import 'package:pilotiq/src/materials/report_error.dart';
@@ -160,15 +161,9 @@ class ExplanationPanel extends StatelessWidget {
                 style: theme.textTheme.bodyMedium,
               ),
             if (view.refs.isNotEmpty)
-              Padding(
-                padding: const EdgeInsets.only(top: 6),
-                child: Text(
-                  local.materialsSources(view.refs.join('; ')),
-                  key: const Key('explanation_refs'),
-                  style: theme.textTheme.bodySmall?.copyWith(
-                    fontStyle: FontStyle.italic,
-                  ),
-                ),
+              MaterialSources(
+                key: const Key('explanation_refs'),
+                refs: view.refs,
               ),
             const SizedBox(height: 6),
             const MaterialsDisclaimer(compact: true),
