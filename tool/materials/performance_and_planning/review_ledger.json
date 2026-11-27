@@ -1,0 +1,106 @@
+{
+ "PL030-0001#269f7980": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "d6dbb29dfd114c1d",
+  "verdict": "PASS"
+ },
+ "PL030-0001#79078e82": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "306d304277ca65ab",
+  "verdict": "PASS"
+ },
+ "PL030-0002#728c82a9": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne: Chapter 8 (linie 10898, 10900, 10917) i Chapter 4 (linie 4170, 4178). Źródło potwierdza klucz: każdy gradient inny niż standardowy to warunki niestandardowe. Opcjonalnie: dopisek „(jednostki amerykańskie)” stoi przy „2 °C na 1000 stóp”, a amerykańska jest tylko stopa; napisać „na 1000 stóp (stopy to jednostka amerykańska)”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "78108b8cbb968628",
+  "verdict": "PASS"
+ },
+ "PL030-0003#3217b1fd": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne i leżą w Chapter 2 (linie 427–428 korpusu). Rachunek się zgadza: 55 × 2,3 = 126,5, 55 / 2,3 ≈ 23,9, 2,3 / 55 ≈ 0,0418. Opcjonalnie: zamiast „to układ SI” lepiej napisać „to jednostki metryczne”, bo kg·m nie jest jednostką momentu w SI (w SI to N·m).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "25622a7b75e6dc25",
+  "verdict": "PASS"
+ },
+ "PL030-0003#33fef7cd": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "023483c30593a746",
+  "verdict": "PASS"
+ },
+ "PL030-0004#526b28f8": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne: Chapter 5 (linie 7179–7180) i Chapter 10 (linie 13288–13289). Źródło wprost potwierdza klucz („reduces the capability to recover from stalls and spins”). Opcjonalnie: „szczególnie ważne w korkociągu” zamienić na „szczególnie ważne przy wyprowadzaniu z korkociągu”, bo źródło mówi „important in spin recovery”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f3864aee5adeeab6",
+  "verdict": "PASS"
+ },
+ "PL030-0006#e0346e49": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne: Chapter 5 (linia 7243) i Chapter 10 (linie 13250, 13276, 13290). „decreased … longitudinal stability” i „very light control forces” potwierdzają obie części klucza. Opcjonalnie: „To odpowiada odpowiedzi ULC” brzmi niezręcznie, lepiej „Odpowiada to kluczowi ULC”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "389b844cfae473d8",
+  "verdict": "PASS"
+ },
+ "PL030-0008#94a1b66c": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "4ea026a7c79aa885",
+  "verdict": "PASS"
+ },
+ "PL030-0008#b44c2f64": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "30d7dea3cfd60972",
+  "verdict": "PASS"
+ },
+ "PL030-0018#68683c98": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne i leżą w Chapter 3 (linie 1439–1440, wzór percent MAC). Rachunek się zgadza: (2,4 − 1,9) × 100 / 1,5 = 33,3 ≈ 33, czyli klucz ULC. Tekst uczciwie mówi o calach w przykładzie z podręcznika.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "026a146e6cc06883",
+  "verdict": "PASS"
+ },
+ "PL030-0059#e9458e59": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "01dbe60a7938ca37",
+  "verdict": "PASS"
+ },
+ "PL030-0060#5b73cf4b": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne i leżą w Chapter 11 (linie 15633, 15649). Rachunek się zgadza: kąt 70° z prawej, 22 cos 70° = 7,52 ≈ 8 kt czołowej, 22 sin 70° = 20,67 ≈ 21 kt z prawej, czyli klucz ULC. Zastrzeżenie, że trygonometria to rachunek własny, jest na miejscu.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "698218626df788ab",
+  "verdict": "PASS"
+ },
+ "PL030-0061#b9176557": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne i leżą w Chapter 11 (linie 15633, 15649). Rachunek się zgadza: kąt 120° z lewej, 13 cos 120° = −6,5, czyli 6,5 kt w ogon zaokrąglone do 7, i 13 sin 120° = 11,26 ≈ 11 kt z lewej, czyli klucz ULC. Tekst ma ok. 510 znaków i 3 zdania.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "415f9be22c91d94e",
+  "verdict": "PASS"
+ }
+}

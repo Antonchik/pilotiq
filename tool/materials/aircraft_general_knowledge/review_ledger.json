@@ -1,0 +1,106 @@
+{
+ "PL020-0001#f884d93f": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "0d405bc870e6c05a",
+  "verdict": "PASS"
+ },
+ "PL020-0003#1d236cfb": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (Ch8).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "0cea677dcf3abd1a",
+  "verdict": "PASS"
+ },
+ "PL020-0003#fe996417": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (dodatek 1 pkt 3.1.1, tabela AP1-1); loc najwęższy.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "49fb567327ab3af3",
+  "verdict": "PASS"
+ },
+ "PL020-0004#d6812622": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (Ch8); opcjonalnie „manometr różnicowy”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "85767f84479395ee",
+  "verdict": "PASS"
+ },
+ "PL020-0005#46a60af3": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (Ch8); opcjonalnie „próżniowa (opróżniona z powietrza)”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "27ba1d7926da5190",
+  "verdict": "PASS"
+ },
+ "PL020-0010#54fbae40": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (Ch3), odpowiedź ULC w zdaniu 1.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "6e74c5d6075eca30",
+  "verdict": "PASS"
+ },
+ "PL020-0011#6d704912": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (Ch3); opcjonalnie dodać zdanie o kompozytach.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "cd0ee933900a8250",
+  "verdict": "PASS"
+ },
+ "PL020-0026#2a2cd946": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (Ch7); opcjonalnie: prawidłowa praca to umiarkowane wychylenie na plus, pełne = usterka regulatora.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "651cf9e0e33d9a9c",
+  "verdict": "PASS"
+ },
+ "PL020-0028#23ddba0b": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (Ch7); opcjonalnie ref FAA-H-8083-30B Chapter 12 (alternator rectifier unit).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "c54ef70063316192",
+  "verdict": "PASS"
+ },
+ "PL020-0069#9350164c": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (Ch7); opcjonalnie lepszy pierwszy cytat (tekst główny, nie podpis rysunku).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "8393721c59094187",
+  "verdict": "PASS"
+ },
+ "PL020-0207#40523598": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: forma zgodna z §4.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "e1a0c298ae295854",
+  "verdict": "DISPUTED"
+ },
+ "PL025-0002#6bf060d0": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "159f39e9c2a29433",
+  "verdict": "PASS"
+ },
+ "PL025-0004#3fe33fec": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "7f8242d4c757e48e",
+  "verdict": "PASS"
+ }
+}

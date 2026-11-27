@@ -1,0 +1,27 @@
+[
+ {
+  "key": "PL030-0008#94a1b66c",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL030-0001#269f7980",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL030-0059#e9458e59",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL030-0008#b44c2f64",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ },
+ {
+  "key": "PL030-0001#79078e82",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ }
+]

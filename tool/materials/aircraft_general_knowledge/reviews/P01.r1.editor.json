@@ -1,0 +1,67 @@
+[
+ {
+  "key": "PL020-0001#f884d93f",
+  "verdict": "FIX",
+  "note": "Odpowiedź ULC przenieść do zdania 1 (§1.2, §8); stateczniki→stateczność, stery→sterowność; „równoważący moment skrzydła” to nadinterpretacja (siła w dół na stateczniku poziomym); „unosi i opuszcza nos”."
+ },
+ {
+  "key": "PL020-0010#54fbae40",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (Ch3), odpowiedź ULC w zdaniu 1."
+ },
+ {
+  "key": "PL020-0011#6d704912",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (Ch3); opcjonalnie dodać zdanie o kompozytach."
+ },
+ {
+  "key": "PL020-0026#2a2cd946",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (Ch7); opcjonalnie: prawidłowa praca to umiarkowane wychylenie na plus, pełne = usterka regulatora."
+ },
+ {
+  "key": "PL020-0028#23ddba0b",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (Ch7); opcjonalnie ref FAA-H-8083-30B Chapter 12 (alternator rectifier unit)."
+ },
+ {
+  "key": "PL020-0069#9350164c",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (Ch7); opcjonalnie lepszy pierwszy cytat (tekst główny, nie podpis rysunku)."
+ },
+ {
+  "key": "PL020-0003#1d236cfb",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (Ch8)."
+ },
+ {
+  "key": "PL020-0003#fe996417",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (dodatek 1 pkt 3.1.1, tabela AP1-1); loc najwęższy."
+ },
+ {
+  "key": "PL020-0004#d6812622",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (Ch8); opcjonalnie „manometr różnicowy”."
+ },
+ {
+  "key": "PL020-0005#46a60af3",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (Ch8); opcjonalnie „próżniowa (opróżniona z powietrza)”."
+ },
+ {
+  "key": "PL025-0002#6bf060d0",
+  "verdict": "FIX",
+  "note": "Ta sama poprawka zdania 1 co PL020-0001; klucz SPL i wizytówka AG08: oprzeć tekst na FAA-H-8083-13A Chapter 2 (empennage: stateczniki jak pióra strzały, ster kierunku → odchylenie, ster wysokości → nos szybowca), zamiast PHAK (samolot)."
+ },
+ {
+  "key": "PL025-0004#3fe33fec",
+  "verdict": "FIX",
+  "note": "Klucz SPL i wizytówka AG08: przepiąć refs na FAA-H-8083-13A Chapter 4 (airspeed indicator measures the difference between pitot pressure and static pressure; IAS; dynamic pressure = pitot minus static); w tekście pisać o szybowcu."
+ },
+ {
+  "key": "PL020-0207#40523598",
+  "verdict": "FIX",
+  "note": "Spór zasadny (żaden przepis nie zna nazwy „Techniczny Państwowy Nadzór Lotniczy”; świadectwo wydaje Prezes ULC). Forma §4: tekst wyjaśnia podstawę klucza (państwowy organ nadzoru lotniczego, dziś Prezes ULC; art. 46 ust. 2 pkt 1; 21.B.326 lit. a)), bez formuły z §3; „Prezes Urzędu” → „Prezes Urzędu Lotnictwa Cywilnego”/„Prezes ULC” (§1.5); disputeNote: klucz używa wcześniejszej nazwy organu spoza obowiązujących przepisów; po poprawce DISPUTED; klucz stoi w darmowej trójce (§8)."
+ }
+]
