@@ -1,0 +1,22 @@
+[
+ {
+  "key": "PL070-0004#cc5bb455",
+  "verdict": "DISPUTED",
+  "note": "Editor: FIX tylko za długość disputeNote (>400); skrócono przez orkiestratora, treść zasadna."
+ },
+ {
+  "key": "PL070-0005#6a03f56c",
+  "verdict": "PASS",
+  "note": "disputeNote usunięto, cytaty dosłowne."
+ },
+ {
+  "key": "PL070-0030#c108e503",
+  "verdict": "PASS",
+  "note": "Poprawne „nie później”, cytaty dosłowne bez sklejki."
+ },
+ {
+  "key": "PL070-0003#be1a1145",
+  "verdict": "PASS",
+  "note": "disputeNote usunięto, wniosek złagodzony, cytaty dosłowne."
+ }
+]

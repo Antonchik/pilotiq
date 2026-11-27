@@ -1,0 +1,210 @@
+{
+ "PL080-0009#047e9e37": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "77ecad32f4541c58",
+  "verdict": "PASS"
+ },
+ "PL080-0009#5103af6f": {
+  "date": "2026-11-27",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "6670d3f14f7e86b8",
+  "verdict": "PASS"
+ },
+ "PL080-0017#54566702": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 3 cytaty są dosłowne, każdy w jednej linii i w swojej kotwicy (Ch8 l.10829, Ch4 l.4505–4506). Spór jest zasadny: rozdział 8 podaje ciśnienie całkowite jako sumę ciśnienia dynamicznego i statycznego, czyli odpowiedź D z dystraktorów, a nie klucz „różnica”. disputeNote ma ok. 250 znaków, wskazuje rozdziały obecne w refs i zawiera formułę o kluczu. Z tekstem nie jest sprzeczny. Opcjonalnie: (1) w tekście nazwać wprost, że źródło odpowiada dystraktorowi „Suma ciśnienia dynamicznego i statycznego”; (2) zaznaczyć, że podręcznik nie używa terminu stagnation pressure, a utożsamienie z total pressure wynika z punktu spiętrzenia; (3) zgodnie z §4 tekst mógłby wskazać, skąd może się brać słowo „różnica”: Ch8 l.11267–11268 „pressure difference between pitot impact pressure” / „and static pressure” (prędkościomierz mierzy różnicę, czyli ciśnienie dynamiczne).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f0968f635b167eaa",
+  "verdict": "DISPUTED"
+ },
+ "PL080-0017#8fbb2520": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny: to samo pytanie i ten sam klucz w wariancie SPL. Werdykt dziedziczy po PL080-0017#54566702.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "7f56219858fa9edb",
+  "verdict": "DISPUTED"
+ },
+ "PL080-0019#d3908d07": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "5a2d54da99bc6816",
+  "verdict": "PASS"
+ },
+ "PL080-0020#368a1e3e": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "3e81bad683cc0500",
+  "verdict": "PASS"
+ },
+ "PL080-0021#83ae5ad5": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "38712e802b4886d4",
+  "verdict": "PASS"
+ },
+ "PL080-0021#bb1a4112": {
+  "date": "2026-11-27",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "31792553d483486f",
+  "verdict": "PASS"
+ },
+ "PL080-0022#3e433fb5": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 5 cytatów jest dosłownych i jednoliniowych (Ch5 l.4876–4881, Ch4 l.4101). Źródło potwierdza klucz: prędkość od praktycznie zera przy powierzchni do free-stream velocity. Opcjonalnie: zdanie 3 („Według rozdziału 4 … bliską zeru”) powtarza zdanie 1, można je usunąć razem z ostatnim refem.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "762b61051d952a93",
+  "verdict": "PASS"
+ },
+ "PL080-0022#ac563eb2": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny (te same odpowiedzi, wariant PPL(A)/PPL(H)).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "825765602ca80801",
+  "verdict": "PASS"
+ },
+ "PL080-0050#0673300e": {
+  "date": "2026-11-27",
+  "note": "Cytaty są dosłowne (Ch5 l.4822, 4826, 4832). „Any AOA lower or higher … reduces the L/D” potwierdza klucz „zmienia się w zależności od kąta natarcia”. Pułapka jest trafna wobec dystraktora B i spójna z PL080-0125.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "b9e9487f1533f628",
+  "verdict": "PASS"
+ },
+ "PL080-0050#ca0f8c8e": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "e013c62b5b6d5c1d",
+  "verdict": "PASS"
+ },
+ "PL080-0085#1a4f601d": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 5 cytatów jest dosłownych i jednoliniowych (Ch5 l.6522, 6524, 6586, 6588, 6590). Zdania „for any aircraft” i „trigonometric relationship” potwierdzają, że wystarczy znać przechylenie. Opcjonalnie: zdanie 2 powtarza „dla dowolnego statku powietrznego” z zdania 1, wystarczy raz.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "1ab1043207974d08",
+  "verdict": "PASS"
+ },
+ "PL080-0085#45443a00": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "c5247dce94319cfa",
+  "verdict": "PASS"
+ },
+ "PL080-0086#038ee4c9": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 4 cytaty są dosłowne i jednoliniowe, w Chapter 6 (l.8097, 8101–8102, 8173). Wniosek o zmianie współczynników i wpływie na prędkość podejścia wynika z „compromise between high cruising speed and low landing speed”. Opcjonalnie: w zdaniu 1 napisać „opór indukowany” (induced drag), jak w PL080-0102, zamiast samego „opór”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f16fe61e0f2e1f34",
+  "verdict": "PASS"
+ },
+ "PL080-0086#0d335306": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "6d8c596fc6a65654",
+  "verdict": "PASS"
+ },
+ "PL080-0089#0998d6fb": {
+  "date": "2026-11-27",
+  "note": "Cytaty są dosłowne (Ch5 l.5314, 5317). Neutral static stability („remain in a new condition”) uczciwie odpowiada równowadze obojętnej, a pułapka o chwiejnej (negative) jest poprawna. Opcjonalnie: „statek oddala się” zmienić na „statek powietrzny oddala się” i jednym słowem powiązać „ruch jednostajny” z pytania z „pozostaniem w nowym stanie”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "c5d3e19f32f49f3f",
+  "verdict": "PASS"
+ },
+ "PL080-0089#40926acb": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f9bcc5956c886b63",
+  "verdict": "PASS"
+ },
+ "PL080-0102#88376502": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "d3fd7b7b6857cfc6",
+  "verdict": "PASS"
+ },
+ "PL080-0102#9a89d875": {
+  "date": "2026-11-27",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "b6c00e91032de78e",
+  "verdict": "PASS"
+ },
+ "PL080-0124#8ca0a7b3": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "d85fb583d33c050c",
+  "verdict": "PASS"
+ },
+ "PL080-0124#ccb3543d": {
+  "date": "2026-11-27",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "1675e8f952257e19",
+  "verdict": "PASS"
+ },
+ "PL080-0125#3952aaee": {
+  "date": "2026-11-27",
+  "note": "Cytaty są dosłowne (Ch5 l.4822, 4853). Wniosek, że L/D max to jedna wartość przy jednym CL i AOA, wynika ze źródła. Opcjonalnie: dopisek o wpływie konfiguracji można powiązać z kluczem („stała dla danego profilu/konfiguracji”), żeby nie brzmiał jak zaprzeczenie „stałej”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "e5b0ddc4694c741a",
+  "verdict": "PASS"
+ },
+ "PL080-0125#6d3bdb7e": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "9427363c7856e87b",
+  "verdict": "PASS"
+ },
+ "PL080-0168#43fe3de6": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 4 cytaty są dosłownymi fragmentami linii w Chapter 5 (l.5828, 5834, 5836, 5837). Zdanie „ROT is too great for the angle of bank” oraz korekta przez zwiększenie przechylenia potwierdzają klucz, a pułapka o slipping turn jest poprawna. Opcjonalnie: zamiast własnego terminu „zakręt z wyniesieniem na zewnątrz” użyć słowa z pytania, „wyślizg (skidding turn)”, i otworzyć tekst zdaniem „Zgodnie z rozdziałem 5…”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "7d3dff91098515f8",
+  "verdict": "PASS"
+ },
+ "PL080-0168#77de5f85": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "7b35b08eeff507e8",
+  "verdict": "PASS"
+ }
+}

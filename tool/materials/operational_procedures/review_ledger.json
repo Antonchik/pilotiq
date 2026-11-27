@@ -1,0 +1,210 @@
+{
+ "PL070-0001#97b44198": {
+  "date": "2026-11-27",
+  "note": "Art. 21 ust. 2 pkt 15 dosłownie przypisuje Prezesowi ULC „podejmowanie działań w celu zapewnienia bezpieczeństwa lotów”, a lit. b jest cytowana poprawnie.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "898167100f169fa5",
+  "verdict": "PASS"
+ },
+ "PL070-0001#f7b2ec6f": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #97b44198, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "3430948783c4d0ae",
+  "verdict": "PASS"
+ },
+ "PL070-0002#5d395161": {
+  "date": "2026-11-27",
+  "note": "Art. 17 ust. 1 dosłownie potwierdza klucz („Państwowa Komisja Badania Wypadków Lotniczych”), cytat jest wierny, a forma zgodna z §1.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "0eaf4da680e653f6",
+  "verdict": "PASS"
+ },
+ "PL070-0002#d97f1bca": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne z #5d395161, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "a8ef1bfa8cbea259",
+  "verdict": "PASS"
+ },
+ "PL070-0003#be1a1145": {
+  "date": "2026-11-27",
+  "note": "disputeNote usunięto, wniosek złagodzony, cytaty dosłowne.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "d6f1ca2ed5df7898",
+  "verdict": "PASS"
+ },
+ "PL070-0003#e4bd42a5": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #be1a1145, różnią się tylko kropki. Rekord przejmie poprawkę.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "09618a6b5575aa7a",
+  "verdict": "PASS"
+ },
+ "PL070-0004#cc5bb455": {
+  "date": "2026-11-27",
+  "note": "Editor: FIX tylko za długość disputeNote (>400); skrócono przez orkiestratora, treść zasadna.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "5b28e6ecc59dd765",
+  "verdict": "DISPUTED"
+ },
+ "PL070-0004#ff343973": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #cc5bb455, różnią się tylko kropki. Rekord przejmie poprawkę i spór.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "3c3d1ccdba8bbb12",
+  "verdict": "PASS"
+ },
+ "PL070-0005#6a03f56c": {
+  "date": "2026-11-27",
+  "note": "disputeNote usunięto, cytaty dosłowne.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "19579c019cfa6ddc",
+  "verdict": "PASS"
+ },
+ "PL070-0005#b7fe727e": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #6a03f56c, różnią się tylko kropki. Rekord przejmie poprawkę (bez sporu).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "90eda69275a6c121",
+  "verdict": "PASS"
+ },
+ "PL070-0007#616a9625": {
+  "date": "2026-11-27",
+  "note": "Art. 21 ust. 2 pkt 2 i 3 potwierdzają, że decyzje wydaje i nadzór sprawuje Prezes ULC, a art. 134 ust. 1 („nie orzekają co do winy i odpowiedzialności”) podpiera pułapkę z PKBWL. Cytaty są dosłowne, a lokatory najwęższe.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "13da1cc00e9e7208",
+  "verdict": "PASS"
+ },
+ "PL070-0016#d3f2ca9f": {
+  "date": "2026-11-27",
+  "note": "Pkt NCO.GEN.105(a)(8) dosłownie mówi o odnotowywaniu usterek „w dzienniku technicznym statku powietrznego lub dzienniku podróży”, więc klucz jest rozpoznawalny, a zdanie o dystraktorach wynika z tego punktu.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "68e9123fcddb4d79",
+  "verdict": "PASS"
+ },
+ "PL070-0018#2466e740": {
+  "date": "2026-11-27",
+  "note": "ML.A.201(d), art. 2 lit. j) rozporządzenia 1321/2014 (kotwica „art. 2” nie ma podkotwic, więc loc jest poprawny) i SAO.GEN.130(e) wspierają klucz. Nieobowiązkowo: rozszerzyć cytat z art. 2 o początek „„przegląd przed lotem” oznacza…”, żeby było widać, że definicja dotyczy tego pojęcia, bo ML.A.201(d) używa formy „przeglądu przedlotowego”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "6e12154963ff1891",
+  "verdict": "PASS"
+ },
+ "PL070-0030#c108e503": {
+  "date": "2026-11-27",
+  "note": "Poprawne „nie później”, cytaty dosłowne bez sklejki.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "2a35ae1631e711e3",
+  "verdict": "PASS"
+ },
+ "PL070-0030#e65d8d6d": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #c108e503, różnią się tylko kropki. Rekord przejmie poprawkę.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "10de67578f0816ee",
+  "verdict": "PASS"
+ },
+ "PL070-0031#dc422ecc": {
+  "date": "2026-11-27",
+  "note": "Art. 115 ust. 5 i ust. 3 pkt 2 dosłownie potwierdzają klucz. Nieobowiązkowo: „czyli osoby podejrzanej o popełnienie przestępstwa” zawęża ust. 3 pkt 2, który obejmuje też osobę zagrażającą bezpieczeństwu lotu, więc lepiej napisać „m.in. osoby podejrzanej…”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "fd08a3106fdb5554",
+  "verdict": "PASS"
+ },
+ "PL070-0043#070bf08f": {
+  "date": "2026-11-27",
+  "note": "Definicje w Zał. 12 i Doc 4444 (ALERFA, DETRESFA, INCERFA, wszystkie kotwice istnieją) oraz pkt 5.1.3 (faza zagrożenia określana przez RCC) wspierają klucz. Adnotacja „(w pytaniu INTERFA)” wystarcza, disputeNote nie jest potrzebny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "b6870cf0028d2440",
+  "verdict": "PASS"
+ },
+ "PL070-0043#d557dd2e": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #070bf08f, różnią się kropkami i spacją.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "c16667a6399e0c9c",
+  "verdict": "PASS"
+ },
+ "PL070-0054#0f22221e": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.8.1 i 5.8.2 Zał. 12 dosłownie odsyłają do sygnałów w Dodatku tego załącznika, więc klucz „Aneks 12 ICAO” jest potwierdzony.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "bb8f95234a64f755",
+  "verdict": "PASS"
+ },
+ "PL070-0069#648818ba": {
+  "date": "2026-11-27",
+  "note": "NCO.GEN.105(c) dosłownie przyznaje to uprawnienie pilotowi dowódcy. Rozróżnienie „pilot dowódca (w pytaniu dowódca statku powietrznego)” jest uczciwie zaznaczone.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "42bd570b38eb9214",
+  "verdict": "PASS"
+ },
+ "PL070-0071#17d3126e": {
+  "date": "2026-11-27",
+  "note": "SERA.11005(aa) (kod 7500 i zawiadomienie organu ATS) oraz NCO.GEN.105(g) wspierają klucz, a cytaty są dosłowne. Tekst nie twierdzi, że przepis ustala „pierwszy” obowiązek, więc nic nie wykracza poza źródło.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "8a83289a7cd724b0",
+  "verdict": "PASS"
+ },
+ "PL070-0072#d8733033": {
+  "date": "2026-11-27",
+  "note": "SERA.10005(b) dosłownie potwierdza, że organ ATS nie wspomina w łączności o bezprawnej ingerencji, a lit. a) podpiera pułapkę z dystraktora o statkach w sąsiedztwie.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "af57ab3a5d31bcad",
+  "verdict": "PASS"
+ },
+ "PL070-0093#b18af8c5": {
+  "date": "2026-11-27",
+  "note": "BOP.BAS.050(b)(2) potwierdza klucz, a lista z lit. b) nie wymienia świadectwa hałasu ani instrukcji obsługi technicznej. Nieobowiązkowo: tekst pomija dystraktor „Dziennik podróży”, a lit. b) pkt 6 dopuszcza „dokument(-y) równoważny(-e)” dziennika technicznego, więc lepiej nie rozszerzać pułapki na ten dystraktor.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "a05797caca2844f3",
+  "verdict": "PASS"
+ },
+ "PL070-0094#d97c05cc": {
+  "date": "2026-11-27",
+  "note": "Spór jest zasadny, bo BOP.BAS.310 (cała kotwica, lit. a–c) wymaga światła antykolizyjnego, oświetlenia przyrządów i przenośnego źródła światła, a nie reflektora do lądowania z klucza. disputeNote jest zgodny z §4 (punkt jest w refs, formuła o kluczu, ok. 250 znaków). Nieobowiązkowo: wygładzić „co odpowiada w odpowiedzi ULC światłom ostrzegawczym” na „co w odpowiedzi ULC odpowiada „światłom ostrzegawczym””.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "48a989af71c0ee6c",
+  "verdict": "DISPUTED"
+ },
+ "PL070-0098#503e3d1e": {
+  "date": "2026-11-27",
+  "note": "BOP.BAS.025 (pilota dowódcę wyznacza operator, kwalifikacje według BFCL) i definicja w Zał. 12 („wyznaczony przez użytkownika lub właściciela”) wspierają klucz. Cytaty są dosłowne.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "cb8e59b2f90e4193",
+  "verdict": "PASS"
+ },
+ "PL100-0042#1295a643": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne z PL070-0031#dc422ecc, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "d2d4fd3bf9fdb458",
+  "verdict": "PASS"
+ }
+}

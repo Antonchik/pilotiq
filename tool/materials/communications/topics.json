@@ -1,0 +1,149 @@
+{
+  "topics": [
+    {
+      "id": "CO01",
+      "title": {
+        "pl": "Procedury łączności radiotelefonicznej",
+        "en": "Radiotelephony procedures"
+      },
+      "order": [
+        "PL090-0001#134e9696",
+        "PL090-0001#fdc5931e",
+        "PL090-0003#2f11e578",
+        "PL090-0003#8c12015c",
+        "PL090-0008#4aea35c1",
+        "PL090-0008#f287c0e5",
+        "PL090-0009#538f3a84",
+        "PL090-0009#5989212c",
+        "PL090-0010#81c9df4a",
+        "PL090-0010#d5b8e9f5",
+        "PL090-0011#9114a2af",
+        "PL090-0011#be2b11f9",
+        "PL090-0012#b65fc799",
+        "PL090-0012#c98bf074",
+        "PL090-0014#029f2142",
+        "PL090-0014#8c998367",
+        "PL090-0015#afc3e779",
+        "PL090-0015#d9d0cfa7",
+        "PL090-0016#131e866a",
+        "PL090-0016#c5643e10",
+        "PL090-0017#41b50fd5",
+        "PL090-0017#d11c1ef6",
+        "PL090-0018#33c054ab",
+        "PL090-0018#f75f6db8",
+        "PL090-0019#7ff9d4df",
+        "PL090-0022#78592087",
+        "PL090-0045#433733a8",
+        "PL090-0045#4ed1d5b5",
+        "PL090-0048#4f414e81",
+        "PL090-0048#9a4f0ff3",
+        "PL090-0049#6b9f5dec",
+        "PL090-0049#7a9feedb",
+        "PL090-0051#0164a0ff",
+        "PL090-0051#1e24a6d2",
+        "PL090-0053#3d1ff8ff",
+        "PL090-0056#2fc29c57",
+        "PL090-0056#88d211ba",
+        "PL090-0059#f4d7b64d",
+        "PL090-0061#35644867",
+        "PL090-0061#85f6ace1",
+        "PL090-0063#76622ade",
+        "PL090-0064#04a496a3",
+        "PL090-0065#072af39d",
+        "PL090-0065#20ab70d0",
+        "PL090-0074#e8685c2d",
+        "PL090-0075#8298efe9",
+        "PL090-0075#cf00eb68"
+      ],
+      "sources": [
+        "ICAO-ZAL-10-II",
+        "ICAO-DOC-4444-PL"
+      ],
+      "complete": false
+    },
+    {
+      "id": "CO02",
+      "title": {
+        "pl": "Alfabet, liczby i poziomy lotu",
+        "en": "Spelling alphabet, numbers and flight levels"
+      },
+      "order": [
+        "PL090-0004#35ef2dc7",
+        "PL090-0004#693d4c9b",
+        "PL090-0005#0bcf4675",
+        "PL090-0005#debe5605",
+        "PL090-0006#1e2a7328",
+        "PL090-0006#7124d505",
+        "PL090-0007#0a6b169b",
+        "PL090-0007#8f3e6ec7",
+        "PL090-0047#168fd7a1",
+        "PL090-0047#31aa5bdc",
+        "PL090-0070#8f4c3b92",
+        "PL090-0070#a947731b",
+        "PL090-0071#c12767df",
+        "PL090-0073#210712a7",
+        "PL090-0073#76fbf254"
+      ],
+      "sources": [
+        "ICAO-ZAL-10-II",
+        "ICAO-DOC-4444-PL"
+      ],
+      "complete": false
+    },
+    {
+      "id": "CO03",
+      "title": {
+        "pl": "Częstotliwości, służby i sieci łączności",
+        "en": "Frequencies, services and networks"
+      },
+      "order": [
+        "PL090-0002#32843e54",
+        "PL090-0002#ab9eed09",
+        "PL090-0013#8869b934",
+        "PL090-0013#cf3b8d5f",
+        "PL090-0046#d480ad09",
+        "PL090-0050#02d2ac08",
+        "PL090-0050#311be382",
+        "PL090-0052#f8fdac19",
+        "PL090-0054#014a8d7b",
+        "PL090-0054#c0571f4d",
+        "PL090-0055#caf0edeb",
+        "PL090-0057#6c0e19ba",
+        "PL090-0057#f01e9676",
+        "PL090-0058#0d85c91a",
+        "PL090-0058#4f89fb74",
+        "PL090-0062#b7c02408",
+        "PL090-0066#19eebf4a",
+        "PL090-0066#b96e1c33",
+        "PL090-0076#a6b32238",
+        "PL090-0077#7449ef1e",
+        "PL090-0077#c0a68876"
+      ],
+      "sources": [
+        "ICAO-ZAL-10-II"
+      ],
+      "complete": false
+    },
+    {
+      "id": "CO04",
+      "title": {
+        "pl": "Podstawy radiowe: fale, anteny, modulacja",
+        "en": "Radio basics: waves, antennas, modulation"
+      },
+      "order": [
+        "PL090-0044#45f3ebd5",
+        "PL090-0044#c6d7af97",
+        "PL090-0067#b0738c7d",
+        "PL090-0067#c43c8b0b",
+        "PL090-0068#7d7cfdd2",
+        "PL090-0069#a54ff98e",
+        "PL090-0072#1860917f",
+        "PL090-0078#c144bd90"
+      ],
+      "sources": [
+        "ICAO-ZAL-10-II"
+      ],
+      "complete": false
+    }
+  ]
+}
