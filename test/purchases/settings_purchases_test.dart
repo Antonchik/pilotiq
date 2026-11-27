@@ -78,6 +78,21 @@ void main() {
     expect(service.restoreCalls, 0);
   });
 
+  testWidgets('a subscriber sees the end of the period, lifetime does not', (
+    tester,
+  ) async {
+    final service = FakePurchaseService(premium: true)
+      ..setEntitlement(
+        EntitlementState(isPremium: true, expiresAt: DateTime(2027, 1, 12)),
+      );
+    await pumpSettings(tester, PaywallHost(service: service));
+    expect(find.text('Active until Jan 12, 2027'), findsOneWidget);
+
+    service.setEntitlement(const EntitlementState(isPremium: true));
+    await tester.pumpAndSettle();
+    expect(find.text('Premium is active'), findsOneWidget);
+  });
+
   testWidgets('the settings say where to cancel a subscription', (
     tester,
   ) async {

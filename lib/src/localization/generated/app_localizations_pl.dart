@@ -385,6 +385,11 @@ class AppLocalizationsPl extends AppLocalizations {
   String get settingsPremiumActive => 'Premium jest aktywne';
 
   @override
+  String settingsPremiumUntil(String date) {
+    return 'Aktywne do $date';
+  }
+
+  @override
   String get settingsPremiumGet => 'Odblokuj wszystkie funkcje';
 
   @override

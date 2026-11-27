@@ -203,6 +203,15 @@
   "@settingsPremiumActive": {
     "description": "Shown to premium users"
   },
+  "settingsPremiumUntil": "Aktywne do {date}",
+  "@settingsPremiumUntil": {
+    "description": "Premium card of a subscriber: the end of the paid period",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "settingsPremiumGet": "Odblokuj wszystkie funkcje",
   "@settingsPremiumGet": {
     "description": "Subtitle of the premium card for free users"

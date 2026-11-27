@@ -668,6 +668,12 @@ abstract class AppLocalizations {
   /// **'Premium is active'**
   String get settingsPremiumActive;
 
+  /// Premium card of a subscriber: the end of the paid period
+  ///
+  /// In en, this message translates to:
+  /// **'Active until {date}'**
+  String settingsPremiumUntil(String date);
+
   /// Subtitle of the premium card for free users
   ///
   /// In en, this message translates to:

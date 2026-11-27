@@ -14,6 +14,7 @@ class SettingsScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final local = AppLocalizations.of(context)!;
     final isPremium = ref.watch(isPremiumProvider);
+    final until = ref.watch(entitlementProvider).value?.expiresAt;
     return Scaffold(
       appBar: AppBar(title: Text(local.settingsTitle)),
       body: ListView(
@@ -27,9 +28,14 @@ class SettingsScreen extends ConsumerWidget {
               ),
               title: Text(local.premiumTitle),
               subtitle: Text(
-                isPremium
+                !isPremium
+                    ? local.settingsPremiumGet
+                    : until == null
                     ? local.settingsPremiumActive
-                    : local.settingsPremiumGet,
+                    : local.settingsPremiumUntil(
+                        MaterialLocalizations.of(context)
+                            .formatShortDate(until),
+                      ),
               ),
               trailing: isPremium ? null : const Icon(Icons.chevron_right),
               onTap: isPremium
