@@ -1,0 +1,18 @@
+{
+  "textSha": "ad94a5d39b39ef833f2e6dedd1b460fa7b548e547ae2735aba0a67ed5f5c03ab",
+  "anchors": {
+    "Chapter 1": [0, 24429],
+    "Chapter 2": [24429, 56305],
+    "Chapter 3": [56305, 82457],
+    "Chapter 4": [82457, 93501],
+    "Chapter 5": [93501, 104092],
+    "Chapter 6": [104092, 112499],
+    "Chapter 7": [112499, 131137],
+    "Chapter 8": [131137, 140031],
+    "Chapter 9": [140031, 192284],
+    "Chapter 10": [192284, 206132],
+    "Appendix A": [206132, 206863],
+    "Appendix B": [206863, 240524]
+  },
+  "langs": {"FAA-H-8083-1": "en"}
+}

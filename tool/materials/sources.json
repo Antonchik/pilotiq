@@ -362,7 +362,6 @@
     "url": "https://ais.pansa.pl/publikacje/aip-polska/",
     "format": "pdf",
     "version": "AIP Polska, selected sections printed by the owner; latest page date per section in fetch.files (AIRAC AMDT 07/26–11/26)",
-    "sha256": "c5f8a89fa8800216df903276c9ae7c88429d2de49838ff0b5dc24d9b1358ade1",
     "fetched": "2026-11-24",
     "reuse": "reference-only",
     "allowQuote": true,
@@ -567,12 +566,26 @@
           },
           "sha256": "1a63b213ab4d474eb402d9f2514ce57c5ebca0ad999556f43e173b589f75e86f",
           "bytes": 797135
+        },
+        {
+          "section": "GEN 3.4",
+          "file": "GEN 3.4.pdf",
+          "effective": "2026-07-09",
+          "amdt": "07/26",
+          "pageDates": {
+            "2025-04-17": 1,
+            "2026-07-09": 3,
+            "2026-06-11": 4
+          },
+          "sha256": "d32bd0c08252e6e8d514697e44d23a2879eafd6fe801c9c089dc62425e566530",
+          "bytes": 178743
         }
       ]
     },
     "bytes": 4024096,
     "legalState": "2025-08-07",
-    "internal_note": "AIP Polska – wybrane rozdziały (pobrane ręcznie przez właściciela)"
+    "internal_note": "AIP Polska – wybrane rozdziały (pobrane ręcznie przez właściciela)",
+    "sha256": "9a4ba318ff351b722b9114344c5168eee2a72a8b349793c715b57541ac9406b0"
   },
   {
     "id": "PL-PPM-2011",
@@ -1741,7 +1754,7 @@
     "format": "pdf",
     "version": "Dz. Urz. ULC 2024 poz. 51 (obwieszczenie nr 20/2024 Prezesa ULC z 28.11.2024); Załącznik 13, wydanie trzynaste (lipiec 2024), zmiany 1–19; część przepisów w dwóch wersjach (do 25.11.2026 i od 26.11.2026, oznaczenia † i ††); plik dostarczony przez właściciela",
     "internal_note": "[ПРОВЕРИТЬ владельцем: точный URL pozycji в Dzienniku ULC]",
-    "sha256": "56edae91081e5bf0fc9e1726eb468cc538ef527817b0a1e621c96b9444fec56c",
+    "sha256": "eaabed30af45d15c8a972d3a4208ae0fa8c851f0ce410474de02b7dad87ba710",
     "fetched": "2026-11-25",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -1801,7 +1814,7 @@
     "format": "pdf",
     "version": "Obwieszczenie nr 8/2025 Prezesa ULC z 15.5.2025 (Dz. Urz. ULC 2025); Załącznik 6 część II, wydanie jedenaste (lipiec 2022, obowiązuje od 3.11.2022), zmiany 1–41; plik pobrany ze strony ULC",
     "internal_note": "[ПРОВЕРИТЬ владельцем: номер позиции Dz. Urz. ULC не указан в PDF (только «Załącznik do obwieszczenia nr 8 Prezesa ULC z dnia 15 maja 2025 r.»)]",
-    "sha256": "581846c1223688c0a2ad2c21331bbeaf1f489c8d83fba2605f1d06a362bb187e",
+    "sha256": "4168e850d618c8e943dca54b9336f8c3c5ac78726c66048149d6b23c70a92d26",
     "fetched": "2026-11-25",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -1856,7 +1869,7 @@
     "format": "pdf",
     "version": "Załącznik 7, wydanie szóste (lipiec 2012, obowiązuje od 15.11.2012; stopka „15/11/12”); polskie tłumaczenie opublikowane na stronie ULC, bez obwieszczenia w Dz. Urz. ULC (plik zawiera tylko tekst Załącznika; metadane PDF: kwiecień 2013)",
     "internal_note": "[ПРОВЕРИТЬ владельцем: статус польского перевода Załącznika 7 (не официальная публикация в Dz. Urz. ULC; издание 6 от 2012, ICAO с тех пор выпустила более новое)]",
-    "sha256": "7fb26b461fe4c4aad140a23332e8e7d05c859f07e4534dd7c717a589fb5d769a",
+    "sha256": "66003f9b636646da978dec9f19c8b6920974a6e7c0337abe178f5127ee3571ff",
     "fetched": "2026-11-25",
     "reuse": "reference-only",
     "allowQuote": false,
@@ -1904,7 +1917,7 @@
     "format": "pdf",
     "version": "Obwieszczenie nr 11 Prezesa ULC z 11.6.2026 (Dz. Urz. ULC 2026); Załącznik 9, wydanie siedemnaste (marzec 2025, obowiązuje od 11.7.2025), zmiany 1–30; plik pobrany ze strony ULC",
     "internal_note": "[ПРОВЕРИТЬ владельцем: номер позиции Dz. Urz. ULC не указан в PDF (только «Załącznik do obwieszczenia nr 11 Prezesa ULC z dnia 11 czerwca 2026 r.»)]",
-    "sha256": "31d8c9e8f27cd7634af9915b9896528ebcbaddeca0eb6ca771fa96bed37ce5a6",
+    "sha256": "760eb5c68bb2fcab6e00e043dd82d4de753647f1b2e3e187764bde5a6f346b5b",
     "fetched": "2026-11-25",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -1956,7 +1969,7 @@
     "format": "pdf",
     "version": "Obwieszczenie nr 6 Prezesa ULC z 12.4.2018 (Dz. Urz. ULC 2018); Załącznik 18, wydanie czwarte (lipiec 2011, obowiązuje od 17.11.2011), zmiany 1–12 (ostatnia od 12.11.2015); plik pobrany ze strony ULC",
     "internal_note": "[ПРОВЕРИТЬ владельцем: номер позиции Dz. Urz. ULC не указан в PDF (только «Załącznik do obwieszczenia Nr 6 Prezesa ULC z dnia 12 kwietnia 2018 r.»); ВНИМАНИЕ: это издание 4 (2011); более новое издание Załącznika 18 может быть в силе]",
-    "sha256": "b29fb4f1d327965b640b58eb3d825486fee90e9fb987880d27668c7909f4af3a",
+    "sha256": "55832b45615a37c43ef0796a763b8194958f1b8202080ae011fc97da89a41ce9",
     "fetched": "2026-11-25",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -2010,7 +2023,7 @@
     "format": "pdf",
     "version": "Obwieszczenie nr 1/2020 Prezesa ULC z 10.1.2020 (Dz. Urz. ULC 2020); Załącznik 19, wydanie drugie (lipiec 2016, obowiązuje od 7.11.2019), zmiana 1; plik pobrany ze strony ULC",
     "internal_note": "[ПРОВЕРИТЬ владельцем: номер позиции Dz. Urz. ULC не указан в PDF (только «Załącznik do obwieszczenia nr 1 Prezesa ULC z dnia 10 stycznia 2020 r.»); ВНИМАНИЕ: издание 2 (2016); в силе может быть более новое издание Załącznika 19]",
-    "sha256": "19d3df9809cf0155a6adb4a74df9d4f2b4ec923bea6c7f3cd9af0779a2ffbd11",
+    "sha256": "e4702f2471afaba1f772d45d92d5f83be1ce5161643936edab42cd35208acf22",
     "fetched": "2026-11-25",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -2064,7 +2077,7 @@
     "format": "pdf",
     "version": "Obwieszczenie nr 7/2025 Prezesa ULC z 14.5.2025 (Dz. Urz. ULC 2025); Załącznik 6 część I, wydanie dwunaste (lipiec 2022, obowiązuje od 8.11.2022), zmiany 1–49; plik pobrany ze strony ULC",
     "internal_note": "[ПРОВЕРИТЬ владельцем: номер позиции Dz. Urz. ULC не указан в PDF (только «Załącznik do obwieszczenia nr 7/2025 Prezesa ULC z dnia 14 maja 2025 r.»)]",
-    "sha256": "ba984d4f78ca49ad75b79dff4018ed87d4529953cb193fdabe16d881a1e9e94c",
+    "sha256": "76c3f4610b6c28975e86a8b06286fef3177218fd95f9fbf376cefdfb01742f5c",
     "fetched": "2026-11-25",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -2114,7 +2127,7 @@
     "format": "pdf",
     "version": "Obwieszczenie nr 9/2025 Prezesa ULC z 15.5.2025 (Dz. Urz. ULC 2025); Załącznik 6 część III, wydanie jedenaste (lipiec 2022, obowiązuje od 3.11.2022), zmiany 1–25; plik pobrany ze strony ULC",
     "internal_note": "[ПРОВЕРИТЬ владельцем: номер позиции Dz. Urz. ULC не указан в PDF (только «Załącznik do obwieszczenia nr 9/2025 Prezesa ULC z dnia 15 maja 2025 r.»)]",
-    "sha256": "617cab938bcb5b4f8876e1fe7f41fa5090274458c5e74091a161701c957a1507",
+    "sha256": "3305926aec5cff01b9f84b19adac3ff5149def12fe30ccc26f6b2268f7898b76",
     "fetched": "2026-11-25",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -2170,7 +2183,7 @@
     "format": "pdf",
     "version": "Obwieszczenie nr 9 Prezesa ULC z 7.4.2021 (Dz. Urz. ULC 2021); Załącznik 8, wydanie dwunaste (lipiec 2018, obowiązuje od 8.11.2018; ostatnia zmiana 107 z 4.11.2021), zmiany 1–107; plik pobrany ze strony ULC",
     "internal_note": "[ПРОВЕРИТЬ владельцем: номер позиции Dz. Urz. ULC не указан в PDF (только «Załącznik do obwieszczenia nr 9 Prezesa ULC z dnia 7 kwietnia 2021 r.»); в PDF указано, что издание включает изменения до 10.11.2021]",
-    "sha256": "a88bb6dd741e77108de7f79dd9c62ef6c10965cb2a60f29ae5bdfa84b5d7f161",
+    "sha256": "d3cdef5c179dade93fc4258eb6f8b8dfa036018ea2d147fbc2b5a1bd79534faa",
     "fetched": "2026-11-25",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -2262,7 +2275,7 @@
     "url": "https://dziennik.ulc.gov.pl/",
     "format": "pdf",
     "version": "Załącznik do obwieszczenia nr 4 Prezesa ULC z 16.01.2026; Załącznik 3, wydanie dwudzieste pierwsze (sierpień 2025), zmiany 1–82, stosowany od 27.11.2025; plik dostarczony przez właściciela",
-    "sha256": "3a53096df7041631b3b7cd8f10c1536f2d10b41af1b8915aedfc53e75b29f5f3",
+    "sha256": "843a77b70afc03c214086138149249c486fe10e109275dcd8e06ab3d4a75cb55",
     "fetched": "2026-11-27",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -2295,7 +2308,7 @@
     "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_00-6B.pdf",
     "format": "pdf",
     "version": "FAA Advisory Circular 00-6B, Aviation Weather, 23.08.2016; plik pobrany z faa.gov przez asystenta za zgodą właściciela 27.11.2026",
-    "sha256": "c08b84f5f1409927dc6ee41620b17ed4f221e17830f4eb6b69df1ffbff60c6af",
+    "sha256": "a183756a95dd9d9bc21b53cf0e168f02072ed03a2940c9acb25e0882b29a34b8",
     "fetched": "2026-11-27",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -2335,7 +2348,7 @@
     "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_00-45H_Chg_1.pdf",
     "format": "pdf",
     "version": "FAA Advisory Circular 00-45H, Aviation Weather Services, 14.11.2016, Change 1 z 8.01.2018; plik pobrany z faa.gov przez asystenta za zgodą właściciela 27.11.2026",
-    "sha256": "37280a51c0e5b5512e42e4d6c7bc1d4aaac097b98cbb595c3a2977da5314d0b9",
+    "sha256": "67319247e1dbf30c15de2e8bb40fb35610f4619b42ef79470e6a8341cf5e3e67",
     "fetched": "2026-11-27",
     "reuse": "public-domain",
     "allowQuote": true,
@@ -2365,5 +2378,363 @@
       ]
     },
     "noLegalState": true
+  },
+  {
+    "id": "EU-2023-1770",
+    "title_pl": "Rozporządzenie wykonawcze Komisji (UE) 2023/1770 (uchyla 1079/2012: separacja międzykanałowa w łączności głosowej) – tekst PL z Dz.U.",
+    "kind": "eu_reg",
+    "lang": "pl",
+    "status": "available",
+    "url": "https://publications.europa.eu/resource/celex/32023R1770",
+    "format": "html",
+    "version": "Dz.U. L 228 z 15.9.2023, PL (CELLAR XHTML), CELEX 32023R1770",
+    "reuse": "eu-reuse",
+    "allowQuote": true,
+    "terms_url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+    "terms_note": "Decyzja Komisji 2011/833/UE o ponownym wykorzystywaniu dokumentow Komisji (strona warunkow EUR-Lex nie zostala zweryfikowana: WAF) [ПРОВЕРИТЬ]. Tekst skonsolidowany jest dokumentem informacyjnym bez mocy prawnej (zastrzezenie w pliku): wiazace sa wersje z Dziennika Urzedowego UE; editor porownuje sens, nie litere.",
+    "fetch": {
+      "mode": "cellar",
+      "celex": "32023R1770",
+      "lang": "pol"
+    },
+    "landing_url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32023R1770",
+    "sha256": "ad4c1d7bd8066df18b9f1c2e895ee7f9511fa1cf70257a91de303ad8a9a36845",
+    "bytes": 91052,
+    "fetched": "2026-11-27",
+    "celex": "32023R1770"
+  },
+  {
+    "id": "FAA-H-8083-25C",
+    "title_pl": "FAA Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C, 2023)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "format": "pdf",
+    "version": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C, 2023); plik pobrany z faa.gov przez asystenta 27.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C, 2023)",
+          "file": "faa-h-8083-25c.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "sha256": "247929cace0ab56b376e683eba540cc4c8f39f199ab35414e8b604e24f395cb7",
+          "bytes": 77598564
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "e85463f6e9da2636c3220b7d13c60b2d6ff23a36e60b92562f49450a587cfb39",
+    "bytes": 77598564,
+    "fetched": "2026-11-27"
+  },
+  {
+    "id": "FAA-H-8083-15B",
+    "title_pl": "FAA Instrument Flying Handbook (FAA-H-8083-15B)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf",
+    "format": "pdf",
+    "version": "Instrument Flying Handbook (FAA-H-8083-15B); plik pobrany z faa.gov przez asystenta 27.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "Instrument Flying Handbook (FAA-H-8083-15B)",
+          "file": "faa-h-8083-15b.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "sha256": "15cbf13fef6bf9810ad38d1f5bbff318133554a6ca118c4474bc1760ad9059d5",
+          "bytes": 68414993
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "b86e882cdb34d8e9872ccbeac5801788d052ef0dcaa4ac68d05c0fe4167381fc",
+    "bytes": 68414993,
+    "fetched": "2026-11-27"
+  },
+  {
+    "id": "FAA-H-8083-1",
+    "title_pl": "FAA Aircraft Weight and Balance Handbook (FAA-H-8083-1, 2016)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf",
+    "format": "pdf",
+    "version": "Aircraft Weight and Balance Handbook (FAA-H-8083-1, 2016); plik pobrany z faa.gov przez asystenta 27.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "Aircraft Weight and Balance Handbook (FAA-H-8083-1, 2016)",
+          "file": "faa-h-8083-1.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "sha256": "84015042cdf8f4ab46cfec8a55fd47e9c96cbe95b423f0f6cab14e4425079a10",
+          "bytes": 14879984
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "21812acb7cd1aa5ecdc503d75161976f66d221d3ca151b21f7edb3967acd3111",
+    "bytes": 14879984,
+    "fetched": "2026-11-27"
+  },
+  {
+    "id": "FAA-H-8083-30B",
+    "title_pl": "FAA Aviation Maintenance Technician Handbook–General (FAA-H-8083-30B, 2023)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amtg_handbook.pdf",
+    "format": "pdf",
+    "version": "Aviation Maintenance Technician Handbook–General (FAA-H-8083-30B, 2023); plik pobrany z faa.gov przez asystenta 27.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "Aviation Maintenance Technician Handbook–General (FAA-H-8083-30B, 2023)",
+          "file": "amtg_handbook.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "sha256": "0a39c01bbc454e77a49813cf27e2ef291756fa7111d9308bc290cd0eb71616fd",
+          "bytes": 92539602
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "65461f1c83461f53ab6a3bce6a7ae6cd948f4bb4d7927d5e8b22d11b2ca42e31",
+    "bytes": 92539602,
+    "fetched": "2026-11-27"
+  },
+  {
+    "id": "ICAO-ZAL-10-III",
+    "title_pl": "Załącznik 10 do Konwencji chicagowskiej – Łączność lotnicza, tom III Systemy łączności (część I – cyfrowa transmisja danych, część II – łączność głosowa), tekst polski",
+    "kind": "icao_pl",
+    "lang": "pl",
+    "status": "available",
+    "url": "https://dziennik.ulc.gov.pl/",
+    "format": "pdf",
+    "version": "Obwieszczenie nr 26/2025 Prezesa ULC z 17.12.2025 (Dz. Urz. ULC 2025); Załącznik 10 tom III, poprawka 93; plik dostarczony przez właściciela",
+    "internal_note": "[ПРОВЕРИТЬ владельцем: точный URL pozycji в Dzienniku ULC]",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940240083",
+    "terms_note": "Tekst urzędowy ogłoszony przez Prezesa ULC w Dzienniku Urzędowym ULC (art. 23 ust. 2 pkt 1 i art. 3 ust. 2 Prawa lotniczego) – urzędowy dokument, nie jest przedmiotem prawa autorskiego (art. 4 pkt 2 ustawy o prawie autorskim i prawach pokrewnych); cytujemy tylko ten polski tekst. Oryginał ICAO (Annex, wersje językowe ICAO) jest chroniony prawem autorskim ICAO i nie jest tu źródłem. [ПРОВЕРИТЬ владельцем: статус польского официального текста относительно прав ICAO]",
+    "legalState": "2025-12-17",
+    "fetch": {
+      "mode": "manual",
+      "dir": "OWNER-ICAO-PL",
+      "files": [
+        {
+          "section": "Załącznik 10 tom III",
+          "file": "Zalacznik-10-t3-PL-2025.pdf",
+          "lang": "pl",
+          "profile": "ulc-plain",
+          "obwieszczeniePage": 1,
+          "prefacePages": [
+            7,
+            10
+          ],
+          "bodyPage": 12,
+          "style": "caps",
+          "defStyle": "dot",
+          "head": [
+            "^(?:Część [IV]+ )?Załącznik 10 [-–] Łączność lotnicza(?: Tom III)?$"
+          ],
+          "foot": [
+            "^[IV]+ ?[-–] ?\\d{1,2}-\\d{1,3}$",
+            "^[IV]+ ?[-–] ?DOD-?[IV\\d-]*$",
+            "^\\([ivx]+\\)$"
+          ],
+          "imageOnly": "Tabele częstotliwości (tabela 4-1, 4-2) – wielokolumnowe, kolejność słów w wierszach zaburzona.",
+          "lenientSeq": true,
+          "sha256": "b702962907f46b682b7d745713cb1b04bdba664fd1e00466398955aeddb5a602",
+          "bytes": 3480091,
+          "parts": {
+            "re": "^CZĘŚĆ (II|I) [–—-] .*$",
+            "word": "część",
+            "plain": [
+              "I"
+            ]
+          }
+        }
+      ]
+    },
+    "sha256": "4124f0a24d780a1ba472916a962656aba14e328ac8f5a63b8c15099f2ca77bbb",
+    "bytes": 3480091,
+    "fetched": "2026-11-27"
+  },
+  {
+    "id": "ICAO-ZAL-10-I",
+    "title_pl": "Załącznik 10 do Konwencji chicagowskiej – Łączność lotnicza, tom I Pomoce radionawigacyjne, tekst polski",
+    "kind": "icao_pl",
+    "lang": "pl",
+    "status": "available",
+    "url": "https://dziennik.ulc.gov.pl/",
+    "format": "pdf",
+    "version": "Obwieszczenie nr 24/2025 Prezesa ULC z 25.11.2025 (Dz. Urz. ULC 2025); Załącznik 10 tom I, poprawka 94; plik dostarczony przez właściciela",
+    "internal_note": "[ПРОВЕРИТЬ владельцем: точный URL pozycji в Dzienniku ULC]",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940240083",
+    "terms_note": "Tekst urzędowy ogłoszony przez Prezesa ULC w Dzienniku Urzędowym ULC (art. 23 ust. 2 pkt 1 i art. 3 ust. 2 Prawa lotniczego) – urzędowy dokument, nie jest przedmiotem prawa autorskiego (art. 4 pkt 2 ustawy o prawie autorskim i prawach pokrewnych); cytujemy tylko ten polski tekst. Oryginał ICAO (Annex, wersje językowe ICAO) jest chroniony prawem autorskim ICAO i nie jest tu źródłem. [ПРОВЕРИТЬ владельцем: статус польского официального текста относительно прав ICAO]",
+    "legalState": "2025-12-17",
+    "fetch": {
+      "mode": "manual",
+      "dir": "OWNER-ICAO-PL",
+      "files": [
+        {
+          "section": "Załącznik 10 tom I",
+          "file": "Zalacznik-10-t1-PL-2025.pdf",
+          "lang": "pl",
+          "profile": "ulc-plain",
+          "obwieszczeniePage": 1,
+          "prefacePages": [
+            8,
+            11
+          ],
+          "bodyPage": 20,
+          "style": "title",
+          "defStyle": "dot",
+          "head": [
+            "^Załącznik 10 [-–] Łączność lotnicza(?: Tom I)?$"
+          ],
+          "foot": [
+            "^Załącznik 10 ?[-–] ?Tom I(?: ?[\\d-]+)?$",
+            "^\\d{1,2}-\\d{1,3}$",
+            "^\\([ivx]+\\)$"
+          ],
+          "imageOnly": "Tabele częstotliwości (tabela 4-1, 4-2) – wielokolumnowe, kolejność słów w wierszach zaburzona.",
+          "lenientSeq": true,
+          "sha256": "efa7aa84f408ba86b726e1987048d299a17ba98449528f5a9ee33f558a679868",
+          "bytes": 18574886
+        }
+      ]
+    },
+    "sha256": "024bda156e61a6aa25ce3786210341071bd5da49588f3c8124d50c64b766cd56",
+    "bytes": 18574886,
+    "fetched": "2026-11-27"
+  },
+  {
+    "id": "FAA-H-8083-13A",
+    "title_pl": "FAA Glider Flying Handbook (FAA-H-8083-13A)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook",
+    "format": "pdf",
+    "version": "Glider Flying Handbook (FAA-H-8083-13A); plik dostarczony przez właściciela",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "Glider Flying Handbook (FAA-H-8083-13A)",
+          "file": "faa-h-8083-13a.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "sha256": "63f7f139356d20b99f4e1d2532fd47d1f26c5e8a9de9173eb51d6e48bef79c11",
+          "bytes": 55940395,
+          "bodyPage": 12
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "43d403d01522a3941b46637f3d229dc1ad81734f3c9ebe2ec9f058b95d815a1a",
+    "bytes": 55940395,
+    "fetched": "2026-11-27"
+  },
+  {
+    "id": "ICAO-ZAL-04",
+    "title_pl": "Załącznik 4 do Konwencji chicagowskiej – Mapy lotnicze, tekst polski",
+    "kind": "icao_pl",
+    "lang": "pl",
+    "status": "available",
+    "url": "https://dziennik.ulc.gov.pl/",
+    "format": "pdf",
+    "version": "Obwieszczenie nr 18/2025 Prezesa ULC z 27.06.2025 (Dz. Urz. ULC 2025); Załącznik 4, zmiana 62; plik dostarczony przez właściciela",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940240083",
+    "terms_note": "Tekst urzędowy ogłoszony przez Prezesa ULC w Dzienniku Urzędowym ULC (art. 23 ust. 2 pkt 1 i art. 3 ust. 2 Prawa lotniczego) – urzędowy dokument, nie jest przedmiotem prawa autorskiego (art. 4 pkt 2 ustawy o prawie autorskim i prawach pokrewnych); cytujemy tylko ten polski tekst. Oryginał ICAO (Annex, wersje językowe ICAO) jest chroniony prawem autorskim ICAO i nie jest tu źródłem. [ПРОВЕРИТЬ владельцем: статус польского официального текста относительно прав ICAO]",
+    "legalState": "2025-05-30",
+    "fetch": {
+      "mode": "manual",
+      "dir": "OWNER-ICAO-PL",
+      "files": [
+        {
+          "section": "Załącznik 4",
+          "file": "Zalacznik-04-2025.pdf",
+          "profile": "ulc-annex",
+          "lang": "pl",
+          "imageOnly": "Grafika (w korpusie tylko podpisy i opisy): dodatek 1 pkt 4–6 – rysunki sygnałów manewrowania i ręcznych sygnałów (str. PDF 52–72; opisy znaczeń są tekstem); tabele sygnałów przechwytywania (dodatek 1 pkt 2.1, 2.3; tabela 2.1, tabela A-1) i tabela 3-1 – tekst wielokolumnowy, kolejność w wierszach zaburzona.",
+          "sha256": "3de3a85c5eec24ff48700228747b91e8967289f77fea9693ef70433bba3f4b49",
+          "bytes": 1115017
+        }
+      ]
+    },
+    "internal_note": "[ПРОВЕРИТЬ владельцем: точный URL pozycji в Dzienniku ULC]",
+    "sha256": "fd14fba33754c237be71718582fd4d64d78a77afee675f92d29d1205178622be",
+    "bytes": 1115017,
+    "fetched": "2026-11-27"
   }
 ]
