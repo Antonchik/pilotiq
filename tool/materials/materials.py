@@ -143,12 +143,21 @@ def build_inventory(ctx):
                     "licences": [], "ids": {}, "rawMixed": False,
                     "q_pl": q["q"]["pl"], "a_pl": a_pl,
                 }
-            if lic in e["ids"]:
-                raise SystemExit("в банке %s два вопроса с ключом %s: %s и %s" % (lic, key, e["ids"][lic], q["id"]))
+            if lic in e["ids"]:    # the same question twice in one bank (they differ only in the English text)
+                e.setdefault("dupIds", {}).setdefault(lic, []).append(q["id"])
+                continue
             e["licences"].append(lic)
             e["ids"][lic] = q["id"]
             e["rawMixed"] = e["rawMixed"] or is_raw_mixed(lic, q)
     return [entries[k] for k in sorted(entries)]
+
+
+def all_ids(e):
+    """(licence, question id) of the key, including the repeated questions of one bank."""
+    yield from e["ids"].items()
+    for lic, qids in e.get("dupIds", {}).items():
+        for qid in qids:
+            yield lic, qid
 
 
 def cmd_inventory(ctx, args):
@@ -598,7 +607,7 @@ def validate_all(ctx, no_corpus=False, check_asset=False):
             fresh[(lic, q["id"])] = question_key(q)
     have = {}
     for e in inv_list:
-        for lic, qid in e["ids"].items():
+        for lic, qid in all_ids(e):
             have[(lic, qid)] = e["key"]
     for k, key in sorted(fresh.items()):
         if k not in have:
@@ -893,7 +902,7 @@ def build_asset_text(ctx):
             target = key
         if target is None:
             continue
-        for lic, qid in e["ids"].items():
+        for lic, qid in all_ids(e):
             links[lic][qid] = target
 
     used = set()

@@ -138,6 +138,20 @@ class InventoryTest(Base):
         jdump(self.ctx.inventory, inv)
         self.assertTrue(any("не покрыт" in e for e in self.validate(no_corpus=True).errors))
 
+    def test_duplicate_question_in_one_bank_keeps_both_links(self):
+        bank = self.root / "assets" / "data" / "bank_ppla.json"
+        data = m.read_json(bank)
+        q = next(x for x in data["questions"] if x["number"] == "PL010-0001")
+        dup = dict(q, id=q["id"] + "dup")
+        data["questions"].append(dup)
+        jdump(bank, data)
+        self.run_cmd(m.cmd_inventory, stats=False)
+        k = self.key_of("PL010-0001")
+        self.put_src("P01", [self.rec(k)])
+        self.review("P01.r1.editor.json", [{"key": k, "verdict": "PASS", "note": ""}])
+        self.assertEqual(self.build()["links"]["ppla"][dup["id"]], k)
+        self.assertFalse(any("не покрыт" in e for e in self.validate(no_corpus=True).errors))
+
     def test_links_to_one_key_for_all_licences(self):
         k = self.key_of("PL010-0001")
         self.put_src("P01", [self.rec(k)])
