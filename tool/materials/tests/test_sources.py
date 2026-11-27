@@ -1594,6 +1594,20 @@ class ReviewSrc2R1Test(unittest.TestCase):
         self.assertIn("def Primary radar", a)
         self.assertIn("def Aircraft", a)
 
+    def test_faa_chapters_paragraphs_and_wrapped_numbers(self):
+        text = ("CHAPTER 5. ATMOSPHERIC PRESSURE\n5.1 Introduction. Pressure is force.\n5.2 Pressure Units. Units differ.\n"
+                "5.2.1 Millibars. One millibar is 100 pascals.\nof about\n5.5 percent per hour it falls.\n"
+                "5.3 Altimetry. An altimeter measures height.\nCHAPTER 6. WIND\n6.1 Wind. Air moves.\n")
+        a = ec.owner_anchors(text, {"profile": "faa-ac"})
+        self.assertEqual(["Chapter 5", "pkt 5.1", "pkt 5.2", "pkt 5.2.1", "pkt 5.3", "Chapter 6", "pkt 6.1"], list(a))
+        self.assertIn("Millibars", text[slice(*a["pkt 5.2"])])
+        self.assertNotIn("Altimetry", text[slice(*a["pkt 5.2"])])
+        self.assertIn("Altimetry", text[slice(*a["Chapter 5"])])
+        import materials as m
+        self.assertTrue(m.loc_valid("faa", "pkt 5.2.1"))
+        self.assertFalse(m.loc_valid("faa", "art. 5"))
+        self.assertEqual(["pkt 5.2", "Chapter 5"], m.loc_parents("pkt 5.2.1"))
+
     def test_easa_annex_definitions_and_article_paragraph_definitions(self):
         text = ("Article 2 Definitions\nRegulation (EU) No 139/2014\n(1) 'aerodrome’ means a defined area;\n(2) 'aeroplane’ means an aircraft;\n"
                 "ANNEX I — DEFINITIONS\nRegulation (EU) 2024/1400\n(1) ‘Acceptable Means of Compliance (AMC)’ means standards;\n"
@@ -1616,7 +1630,7 @@ class RealSourcesJsonTest(unittest.TestCase):
             for k in ("id", "title_pl", "kind", "url", "format", "version", "sha256", "fetched",
                       "reuse", "allowQuote"):
                 self.assertIn(k, s, "%s lacks %s" % (s.get("id"), k))
-            self.assertIn(s["kind"], ("statute", "eu_reg", "convention", "aip", "easa", "icao", "itu", "icao_pl"))
+            self.assertIn(s["kind"], ("statute", "eu_reg", "convention", "aip", "easa", "icao", "itu", "icao_pl", "faa"))
             self.assertIn(s["reuse"], ("public-domain", "eu-reuse", "reference-only"))
             if s["kind"] in ("aip", "easa") and (s.get("fetch") or {}).get("mode") != "manual":
                 self.assertFalse(s["allowQuote"], s["id"])

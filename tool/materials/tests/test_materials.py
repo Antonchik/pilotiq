@@ -147,12 +147,47 @@ class InventoryTest(Base):
             self.assertEqual(links[lic][qid], k)
 
 
+class SubjectTest(Base):
+    """Another subject has its own directory, inventory and asset; air_law is untouched."""
+
+    def setUp(self):
+        super().setUp()
+        self.met = m.Ctx(self.root, "meteorology")
+        jdump(self.met.ledger, {})
+
+    def test_paths_follow_the_subject(self):
+        self.assertEqual(self.met.inventory, self.root / "tool" / "materials" / "meteorology" / "inventory.json")
+        self.assertEqual(self.met.asset, self.root / "assets" / "materials" / "meteorology.json")
+        self.assertEqual(self.ctx.asset, self.root / "assets" / "materials" / "air_law.json")
+
+    def test_inventory_and_asset_of_the_other_subject(self):
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            self.assertEqual(m.cmd_inventory(self.met, type("A", (), {"stats": False})()), 0)
+            self.assertEqual(m.cmd_build(self.met, type("A", (), {})()), 0)
+        numbers = {e["number"] for e in m.read_json(self.met.inventory)}
+        self.assertEqual(numbers, {"PL040-0001"})
+        self.assertEqual(m.read_json(self.met.asset)["subject"], "meteorology")
+        self.assertFalse(any(n.startswith("PL010") for n in numbers))
+
+
 class BuildTest(Base):
     def test_empty_asset_valid(self):
         a = self.build()
         self.assertEqual(a["explanations"], {})
         self.assertEqual(a["links"], {l: {} for l in m.LICENCES})
         self.assertEqual(self.validate(no_corpus=True, check_asset=True).errors, [])
+
+    def test_source_without_legal_state_gives_no_date(self):
+        src = m.read_json(self.ctx.sources)
+        for x in src:
+            if x["id"] == "LAW":
+                x["noLegalState"] = True
+        jdump(self.ctx.sources, src)
+        k = self.key_of("PL010-0001")
+        self.put_src("P01", [self.rec(k)])
+        self.review("P01.r1.editor.json", [{"key": k, "verdict": "PASS", "note": ""}])
+        self.assertIsNone(self.build()["legalStateAsOf"])
 
     def test_draft_not_in_asset(self):
         k = self.key_of("PL010-0001")

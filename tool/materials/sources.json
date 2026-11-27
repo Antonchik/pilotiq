@@ -2252,5 +2252,118 @@
       ]
     },
     "bytes": 124377
+  },
+  {
+    "id": "ICAO-ZAL-03",
+    "title_pl": "Załącznik 3 do Konwencji chicagowskiej – Służba meteorologiczna dla międzynarodowej żeglugi powietrznej (wydanie dwudzieste pierwsze, sierpień 2025, zmiany 1–82), tekst polski",
+    "kind": "icao_pl",
+    "lang": "pl",
+    "status": "available",
+    "url": "https://dziennik.ulc.gov.pl/",
+    "format": "pdf",
+    "version": "Załącznik do obwieszczenia nr 4 Prezesa ULC z 16.01.2026; Załącznik 3, wydanie dwudzieste pierwsze (sierpień 2025), zmiany 1–82, stosowany od 27.11.2025; plik dostarczony przez właściciela",
+    "sha256": "3a53096df7041631b3b7cd8f10c1536f2d10b41af1b8915aedfc53e75b29f5f3",
+    "fetched": "2026-11-27",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940240083",
+    "terms_note": "Tekst urzędowy ogłoszony przez Prezesa ULC w Dzienniku Urzędowym ULC (art. 23 ust. 2 pkt 1 i art. 3 ust. 2 Prawa lotniczego) – urzędowy dokument, nie jest przedmiotem prawa autorskiego (art. 4 pkt 2 ustawy o prawie autorskim i prawach pokrewnych); cytujemy tylko ten polski tekst. Oryginał ICAO (Annex, wersje językowe ICAO) jest chroniony prawem autorskim ICAO i nie jest tu źródłem. [ПРОВЕРИТЬ владельцем: статус польского официального текста относительно прав ICAO]",
+    "legalState": "2026-01-16",
+    "bytes": 1868897,
+    "internal_note": "[ПРОВЕРИТЬ владельцем: точный URL и номер позиции Dz. Urz. ULC для obwieszczenia nr 4 z 16.01.2026]",
+    "fetch": {
+      "mode": "manual",
+      "dir": "OWNER-ICAO-PL",
+      "files": [
+        {
+          "section": "Załącznik 3",
+          "file": "Zalacznik-03-2026.pdf",
+          "profile": "ulc-annex",
+          "lang": "pl",
+          "sha256": "3a53096df7041631b3b7cd8f10c1536f2d10b41af1b8915aedfc53e75b29f5f3",
+          "bytes": 1868897
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-AC-00-6B",
+    "title_pl": "FAA AC 00-6B – Aviation Weather (2016)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_00-6B.pdf",
+    "format": "pdf",
+    "version": "FAA Advisory Circular 00-6B, Aviation Weather, 23.08.2016; plik pobrany z faa.gov przez asystenta za zgodą właściciela 27.11.2026",
+    "sha256": "c08b84f5f1409927dc6ee41620b17ed4f221e17830f4eb6b69df1ffbff60c6af",
+    "fetched": "2026-11-27",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "bytes": 11753037,
+    "fetch": {
+      "mode": "manual",
+      "dir": "OWNER-FAA",
+      "files": [
+        {
+          "section": "FAA AC 00-6B",
+          "file": "AC_00-6B.pdf",
+          "profile": "faa-ac",
+          "lang": "en",
+          "sha256": "c08b84f5f1409927dc6ee41620b17ed4f221e17830f4eb6b69df1ffbff60c6af",
+          "bytes": 11753037,
+          "head": [
+            "^\\d{1,2}/\\d{1,2}/\\d{2}\\s+AC 00-6B$"
+          ],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ]
+        }
+      ]
+    },
+    "noLegalState": true
+  },
+  {
+    "id": "FAA-AC-00-45H",
+    "title_pl": "FAA AC 00-45H – Aviation Weather Services (Change 1, 2018)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_00-45H_Chg_1.pdf",
+    "format": "pdf",
+    "version": "FAA Advisory Circular 00-45H, Aviation Weather Services, 14.11.2016, Change 1 z 8.01.2018; plik pobrany z faa.gov przez asystenta za zgodą właściciela 27.11.2026",
+    "sha256": "37280a51c0e5b5512e42e4d6c7bc1d4aaac097b98cbb595c3a2977da5314d0b9",
+    "fetched": "2026-11-27",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "bytes": 21360306,
+    "fetch": {
+      "mode": "manual",
+      "dir": "OWNER-FAA",
+      "files": [
+        {
+          "section": "FAA AC 00-45H",
+          "file": "AC_00-45H_Chg_1.pdf",
+          "profile": "faa-ac",
+          "lang": "en",
+          "sha256": "37280a51c0e5b5512e42e4d6c7bc1d4aaac097b98cbb595c3a2977da5314d0b9",
+          "bytes": 21360306,
+          "head": [
+            "^\\d{1,2}/\\d{1,2}/\\d{2}\\s+AC 00-45H( CHG 1)?$"
+          ],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ]
+        }
+      ]
+    },
+    "noLegalState": true
   }
 ]

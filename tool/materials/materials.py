@@ -14,7 +14,6 @@ import sys
 import unicodedata
 from pathlib import Path
 
-SUBJECT = "air_law"
 LICENCES = ["ppla", "pplh", "spl", "bpl"]
 STATUSES = ["none", "draft", "verified", "disputed", "unverified", "retired"]
 PUBLISHED = ("verified", "disputed")
@@ -33,11 +32,12 @@ ASSET_SCHEMA = 1
 class Ctx:
     """Пути проекта; корень можно подменить (тесты, --root)."""
 
-    def __init__(self, root):
+    def __init__(self, root, subject="air_law"):
         self.root = Path(root)
+        self.subject = subject
         self.banks = self.root / "assets" / "data"
         self.mat = self.root / "tool" / "materials"
-        self.air = self.mat / "air_law"
+        self.air = self.mat / subject
         self.inventory = self.air / "inventory.json"
         self.topics = self.air / "topics.json"
         self.src_dir = self.air / "src"
@@ -46,7 +46,7 @@ class Ctx:
         self.sources = self.mat / "sources.json"
         self.anchors = self.mat / "anchors"
         self.corpus = self.mat / "corpus"
-        self.asset = self.root / "assets" / "materials" / "air_law.json"
+        self.asset = self.root / "assets" / "materials" / (subject + ".json")
 
 
 # ---------------------------------------------------------------- ключ
@@ -111,13 +111,13 @@ def dump_compact(obj):
 
 
 def load_bank_questions(ctx):
-    """{licence: [question]} для предмета air_law."""
+    """{licence: [question]} для предмета ctx.subject."""
     out = {}
     for lic in LICENCES:
         data = read_json(ctx.banks / ("bank_%s.json" % lic))
         if data is None:
             continue
-        out[lic] = [q for q in data["questions"] if q.get("subject") == SUBJECT]
+        out[lic] = [q for q in data["questions"] if q.get("subject") == ctx.subject]
     return out
 
 
@@ -163,7 +163,7 @@ def cmd_inventory(ctx, args):
 
 def print_stats(ctx, inv):
     banks = load_bank_questions(ctx)
-    print("\nВопросов air_law по лицензиям:")
+    print("\nВопросов %s по лицензиям:" % ctx.subject)
     for lic in LICENCES:
         qs = banks.get(lic, [])
         tc = {}
@@ -320,6 +320,8 @@ LOC_EASA = re.compile(r"^((AMC|GM|CS)\d* )?[A-Z][A-Za-z]*([/-][A-Z][A-Za-z]*)?(\
 # Article 2, Article 2(12), Article 2(129a), GM1 Article 2(12), Appendix 4, Appendix 1 pkt 1.2.1
 # ICAO (Doc 7300 / Doc 4444): Article 5, Article 3 bis, Article 5(a); Chapter 5, Appendix 2, pkt 5.4.2.1, def Aerodrome control service
 LOC_ICAO = re.compile(r"^(Article \d+( bis| ter| quater)?(\([a-z]\))?|Chapter \d+|Appendix \d+|pkt \d+(\.\d+)+|def [A-Z][^\n]{0,90})$")
+# FAA Advisory Circulars (AC 00-6B, AC 00-45H; English, public domain): Chapter 5, Appendix A, pkt 5.4.2
+LOC_FAA = re.compile(r"^(Chapter \d+|Appendix [A-Z]|pkt \d+(\.\d+)+)$")
 # ITU Radio Regulations: Appendix 18, Appendix 18 channel 06, Appendix 18 channel AIS1, Appendix 18 note f
 LOC_ITU = re.compile(r"^Appendix \d+( channel (\d{2,4}|AIS\d|ASM\d)| note [a-z]{1,2})?$")
 # Polish ICAO Annex texts (Dz. Urz. ULC): rozdział 3, 3.1.2, 3.1.2 lit. a, definicja Faza alarmu, dodatek 1 pkt 2.1 lit. a,
@@ -346,6 +348,8 @@ def loc_valid(kind, loc):
         return bool(LOC_ICAO.match(loc))
     if kind == "itu":
         return bool(LOC_ITU.match(loc))
+    if kind == "faa":
+        return bool(LOC_FAA.match(loc))
     if kind == "icao_pl":
         return bool(LOC_ICAO_PL.match(loc))
     if kind == "easa":
@@ -901,10 +905,12 @@ def build_asset_text(ctx):
     # "Stan prawny na": the NEWEST legal state among the cited sources (legalState, else the date the text was fetched as the
     # current one). The oldest date would mislead: an unchanged old act (EU 376/2014, consolidated 2018) says nothing
     # about how fresh the materials are.
+    # A source with "noLegalState" (a textbook such as an FAA circular) says nothing about the state of the law.
     fetched = sorted((sources[s].get("legalState") or sources[s].get("fetched")) for s in used
-                     if s in sources and (sources[s].get("legalState") or sources[s].get("fetched")))
+                     if s in sources and not sources[s].get("noLegalState")
+                     and (sources[s].get("legalState") or sources[s].get("fetched")))
     asset = {
-        "schema": ASSET_SCHEMA, "subject": SUBJECT, "lang": "pl",
+        "schema": ASSET_SCHEMA, "subject": ctx.subject, "lang": "pl",
         "legalStateAsOf": fetched[-1] if fetched else None,
         "sources": {s: {"title": sources[s].get("title_pl", s), "version": sources[s].get("version"),
                         "kind": sources[s].get("kind")} for s in sorted(used) if s in sources},
@@ -1083,10 +1089,11 @@ def cmd_report(ctx, args):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--root", default=str(Path(__file__).resolve().parents[2]), help="корень проекта")
+    ap.add_argument("--subject", default="air_law", help="предмет (id как в assets/data/bank_*.json), по умолчанию air_law")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    p = sub.add_parser("inventory", help="собрать tool/materials/air_law/inventory.json")
+    p = sub.add_parser("inventory", help="собрать tool/materials/<предмет>/inventory.json")
     p.add_argument("--stats", action="store_true", help="напечатать числа инвентаризации")
-    sub.add_parser("build", help="собрать assets/materials/air_law.json")
+    sub.add_parser("build", help="собрать assets/materials/<предмет>.json")
     p = sub.add_parser("validate", help="проверить данные материалов")
     p.add_argument("--no-corpus", action="store_true", help="не сверять quote с корпусом")
     p.add_argument("--check", action="store_true", help="сверить ассет с результатом build")
@@ -1096,7 +1103,7 @@ def main(argv=None):
     p = sub.add_parser("report", help="сводка по статусам")
     p.add_argument("--src", help="список записей со ссылками на источник")
     args = ap.parse_args(argv)
-    ctx = Ctx(args.root)
+    ctx = Ctx(args.root, args.subject)
     return {"inventory": cmd_inventory, "build": cmd_build, "validate": cmd_validate,
             "apply-review": cmd_apply_review, "report": cmd_report}[args.cmd](ctx, args)
 

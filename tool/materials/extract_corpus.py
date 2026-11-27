@@ -2524,7 +2524,26 @@ def ulc_plain_lines(path, cfg):
     return ulc_dehyphenate(clean_lines(lines))
 
 
-_OWNER_PROFILES = {"icao7300": icao7300_lines, "icao4444": icao4444_lines, "itu-rr": itu_lines, "ulc-annex": ulc_annex_lines,
+def faa_ac_lines(path, cfg):
+    """FAA Advisory Circular (English): body from the page that carries the heading "CHAPTER 1."; running header and page
+    number of every page dropped by cfg head/foot."""
+    import pdfplumber
+
+    head, foot = cfg.get("head", []), cfg.get("foot", [])
+    lines = []
+    started = False
+    with pdfplumber.open(path) as pdf:
+        for page in pdf.pages:
+            rows = plain_page_rows([clean_line(ln["text"]) for ln in page.extract_text_lines()], head, foot)
+            if not started:
+                started = any(re.match(r"^CHAPTER 1\.\s", r) for r in rows)
+            if started:
+                lines.extend(rows)
+            page.flush_cache()
+    return lines
+
+
+_OWNER_PROFILES = {"faa-ac": faa_ac_lines, "icao7300": icao7300_lines, "icao4444": icao4444_lines, "itu-rr": itu_lines, "ulc-annex": ulc_annex_lines,
                    "ulc-pans": ulc_pans_lines, "ulc-plain": ulc_plain_lines,
                    "konwencja-isap": konwencja_lines, "nota-mp": konwencja_lines}
 
@@ -2623,6 +2642,28 @@ def owner_anchors(text, cfg):
                 if parent not in have and kids:
                     ps = add(parent, min(k.start for k in kids), n + 1)
                     ps.end = max(k.end if k.end is not None else len(text) for k in kids)
+    elif prof == "faa-ac":
+        chapter = None
+        for start, line in rows:
+            mh = re.match(r"^(?:CHAPTER (\d+)|APPENDIX ([A-Z]))\.\s", line)
+            if mh:
+                for sp in spans:
+                    if sp.end is None:
+                        sp.end = start
+                chapter = int(mh.group(1)) if mh.group(1) else None
+                add("Chapter %s" % mh.group(1) if mh.group(1) else "Appendix %s" % mh.group(2), start, 1)
+                continue
+            mp = re.match(r"^(\d{1,2}(?:\.\d{1,2})+)\s+[A-Z(]", line)
+            if not mp or chapter is None or int(mp.group(1).split(".")[0]) != chapter:
+                continue
+            parts = mp.group(1).split(".")
+            # a heading numbered "5.2" must follow "5" itself; "9.5 percent" at the start of a wrapped line must not match
+            if len(parts) > 2 and "pkt " + ".".join(parts[:-1]) not in have:
+                continue
+            for sp in spans:
+                if sp.level >= len(parts) and sp.end is None:
+                    sp.end = start
+            add("pkt " + mp.group(1), start, len(parts))
     elif prof == "itu-rr":
         root = None
         in_notes = False
@@ -2714,7 +2755,7 @@ def extract_one(src, sources_dir, corpus_dir, anchors_dir):
         write_text(os.path.join(corpus_dir, src["id"] + ".txt"), text)
         write_anchors(os.path.join(anchors_dir, src["id"] + ".json"), sha, anchors)
         return src["id"], len(text), len(anchors)
-    if (src.get("fetch") or {}).get("mode") == "manual" and src["kind"] in ("icao", "itu"):
+    if (src.get("fetch") or {}).get("mode") == "manual" and src["kind"] in ("icao", "itu", "faa"):
         text, cfg = build_owner_corpus(src, sources_dir)
         sha = hashlib.sha256(text.encode("utf-8")).hexdigest()
         anchors = owner_anchors(text, cfg)
