@@ -1,0 +1,232 @@
+{
+  "topic": "ME04",
+  "sections": [
+    {
+      "id": "ME04-1",
+      "status": "verified",
+      "heading": "Masy powietrza i fronty",
+      "body": [
+        "Masa powietrza to duża ilość powietrza o na ogół jednakowej temperaturze i wilgotności. Powstaje w rejonie źródłowym (od polarnych obszarów pokrytych śniegiem, przez pustynie, po tropikalne oceany); im dłużej tam zalega, tym bardziej prawdopodobne, że przejmie jego cechy.",
+        "Masy klasyfikuje się według temperatury i wilgotności rejonu źródłowego:",
+        "- temperatura: arktyczna (A) – bardzo głęboka i zimna, powstaje głównie zimą nad lodem i śniegiem Arktyki; polarna (P) – stosunkowo płytka, chłodna do zimnej, z wysokich szerokości; zwrotnikowa (T) – ciepła do gorącej, z niskich szerokości;",
+        "- wilgotność: kontynentalna (c) – sucha, nad lądem; morska (m) – wilgotna, nad wodą.",
+        "- z połączenia tych cech wynika pięć mas: kontynentalna arktyczna (cA) i kontynentalna polarna (cP) – zimne, suche; kontynentalna zwrotnikowa (cT) – gorąca, sucha; morska polarna (mP) – chłodna, wilgotna; morska zwrotnikowa (mT) – ciepła, wilgotna. Morska arktyczna (mA) praktycznie nie powstaje.",
+        "Front to granica lub strefa przejściowa między dwiema masami powietrza; nazywa się go według tego, która masa – zimna czy ciepła – wypiera drugą. Ciśnienie zwykle spada, gdy front się zbliża, i rośnie po jego przejściu."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1",
+          "quote": "An air mass is a large body of air with generally uniform temperature and"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1",
+          "quote": "humidity. The area from which an air mass originates is called a source region."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1",
+          "quote": "Air mass source regions range from extensive snow-covered polar areas to deserts"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1",
+          "quote": "to tropical oceans."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1",
+          "quote": "air mass stays over its source region, the more likely it will acquire the properties of the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1",
+          "quote": "Air masses are classified according to the temperature and"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1",
+          "quote": "moisture properties of their source regions (see Figure 10-1)."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.1",
+          "quote": "Arctic (A)—An extremely deep cold air mass which develops mostly"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.1",
+          "quote": "in winter over arctic surfaces of ice and snow."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.1",
+          "quote": "Polar (P)—A relatively shallow cool to cold air mass which develops over"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.1",
+          "quote": "high latitudes."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.1",
+          "quote": "Tropical (T)—A warm to hot air mass which develops over low latitudes."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.2",
+          "quote": "Continental (c)—A dry air mass which develops over land."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.2",
+          "quote": "Maritime (m)—A moist air mass which develops over water."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.3",
+          "quote": "Continental Arctic (cA)—Cold, dry."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.3",
+          "quote": "Continental Polar (cP)—Cold, dry."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.3",
+          "quote": "Continental Tropical (cT)—Hot, dry."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.3",
+          "quote": "Maritime Polar (mP)—Cool, moist."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.3",
+          "quote": "Maritime Tropical (mT)—Warm, moist."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.1.1.3",
+          "quote": "Note: Maritime Arctic (mA) is not listed since it seldom, if ever,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "at boundaries called fronts. A front is a boundary or transition zone between two air"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "masses. Fronts are classified by which type of air mass (cold or warm) is replacing the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "converge, or come together, at fronts; and pressure typically decreases as a front"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "approaches and increases after it passes."
+        }
+      ],
+      "questionKeys": [
+        "PL050-0020#8710db2f",
+        "PL050-0020#bbf97695",
+        "PL050-0025#3808c784",
+        "PL050-0025#3bd5e153",
+        "PL050-0085#6056b907",
+        "PL050-0085#dcbca677",
+        "PL050-0129#b750ad12",
+        "PL050-0129#d4eb8383"
+      ]
+    },
+    {
+      "id": "ME04-2",
+      "status": "verified",
+      "heading": "Front ciepły, chłodny i okluzja",
+      "body": [
+        "Front ma budowę pionową: nachyla się nad chłodniejszym, gęstszym powietrzem, a ciepłe powietrze wznosi się po jego powierzchni.",
+        "- Front chłodny ma strome nachylenie i gwałtownie unosi ciepłe powietrze; jeśli jest ono chwiejne, często powstaje wzdłuż frontu lub tuż przed nim wąski pas przelotnych opadów i burz.",
+        "- Front ciepły zwykle ma łagodne nachylenie, więc ciepłe powietrze wznosi się stopniowo (spokojny wślizg); jeśli jest ono stabilne, sprzyja to rozległym chmurom warstwowym i opadom wzdłuż frontu i przed nim.",
+        "- Front chłodny zwykle porusza się szybciej niż ciepły, więc z czasem go dogania. Gdy oba fronty się łączą, powstaje front okluzji: zimne powietrze wsuwa się pod cofające się chłodniejsze powietrze frontu ciepłego i unosi jeszcze wyżej ciepłe powietrze, które już się wznosiło.",
+        "Chmury i opady mogą występować wzdłuż okluzji, przed nią i za nią."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "the front slopes over the colder (denser) air mass. Cold fronts have a steep slope, and the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "warm air is forced upward abruptly (see Figure 10-5). This often leads to a narrow band"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "of showers and thunderstorms along, or just ahead of, the front if the warm rising air"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "is unstable. Warm fronts typically have a gentle slope, so the warm air rising along the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "frontal surface is gradual (see Figure 10-6). This favors the development of widespread"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "layered or stratiform cloudiness and precipitation along, and ahead of, the front if the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "warm rising air is stable."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "Cold fronts typically move faster than warm fronts, so in time they catch up to warm"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "fronts. As the two fronts merge, an occluded front forms (see Figure 10-8). At the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "occluded front, the cold air undercuts the retreating cooler air mass associated with the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "warm front, further lifting the already rising warm air. Clouds and precipitation can occur"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "in the areas of frontal lift along, ahead of, and behind the surface position of an occluded"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0033#3428a419",
+        "PL050-0033#55d7f8ea",
+        "PL050-0086#08cb6cae",
+        "PL050-0086#b3840840",
+        "PL050-0093#011cb6d5",
+        "PL050-0093#6820f244"
+      ]
+    }
+  ]
+}

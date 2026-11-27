@@ -1,0 +1,344 @@
+{
+  "topic": "ME02",
+  "sections": [
+    {
+      "id": "ME02-1",
+      "status": "verified",
+      "heading": "Temperatura i jej zmiany z wysokością",
+      "body": [
+        "Temperaturę powietrza mierzy się termometrem. Spadek temperatury z wysokością to gradient pionowy; w atmosferze standardowej wynosi on 6,5 °C na kilometr (3,57 °F na 1000 ft), lecz to wartość średnia, która rzadko występuje dokładnie: w troposferze temperatura bywa stała, a nawet rośnie z wysokością.",
+        "Inwersja to warstwa, w której temperatura rośnie z wysokością; jeśli jej podstawa leży przy ziemi, jest to inwersja przyziemna. Dlatego przy inwersji temperatura na wysokości 500 m może być wyższa niż przy ziemi. Izoterma to warstwa o stałej temperaturze z wysokością.",
+        "- Inwersja przyziemna z wypromieniowania powstaje nocą nad lądem przy bezchmurnym niebie i słabym wietrze: grunt wypromieniowuje ciepło i stygnie szybciej niż powietrze nad nim, powietrze przy ziemi się ochładza, a kilkaset stóp wyżej temperatura zmienia się bardzo mało.",
+        "- Inwersja z osiadania powstaje w wyżach: opadające powietrze spręża się i ogrzewa, a górna część warstwy opada dalej i ogrzewa się bardziej niż dolna. W podzwrotnikowych pasach wysokiego ciśnienia towarzyszą temu silne inwersje.",
+        "Warstwa inwersji jest wyraźnie stabilna, więc turbulencja prawie w niej nie występuje."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.5.1",
+          "quote": "A thermometer is an instrument used to measure temperature."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8",
+          "quote": "as a decrease in temperature with height."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8",
+          "quote": "decreases 6.5 °C/kilometer (3.57 °F/1,000 feet) in the standard atmosphere"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8",
+          "quote": "is an average, the exact value seldom exists. In fact, temperature in the troposphere"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8",
+          "quote": "sometimes remains constant or even increases with height."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8.2",
+          "quote": "temperature remains constant with height"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8.3",
+          "quote": "the temperature increases with altitude. If the base of the inversion is at the surface,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8.3",
+          "quote": "A surface-based inversion typically develops over land on clear nights when wind"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8.3",
+          "quote": "The ground radiates and cools much faster than the overlying air."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8.3",
+          "quote": "with the ground becomes cool, while the temperature a few hundred feet above changes"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8.3",
+          "quote": "very little. Thus, temperature increases with height."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8.3",
+          "quote": "The principal characteristic of an inversion layer is its marked stability, so that very little"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.4.2",
+          "quote": "winds diverge away from surface high pressure,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.4.2",
+          "quote": "causing the air to sink, compress, and warm, which favors the dissipation of clouds and"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.4.2",
+          "quote": "warms due to adiabatic compression. However, the upper part of the column sinks farther"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.4.2",
+          "quote": "and, thus, warms more than the bottom part. This process acts to decrease the temperature"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 21.1.1",
+          "quote": "around the globe. The belts would be areas of descending or subsiding air, and would"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 21.1.1",
+          "quote": "be characterized by strong temperature inversions and very little precipitation. However,"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0035#7cfaa96d",
+        "PL050-0035#928cfcee",
+        "PL050-0065#05d1b7d8",
+        "PL050-0065#aafa49ce",
+        "PL050-0089#7e77ce10",
+        "PL050-0089#9021601a",
+        "PL050-0151#64558352",
+        "PL050-0151#92af4461",
+        "PL050-0183#64558352",
+        "PL050-0183#92af4461"
+      ]
+    },
+    {
+      "id": "ME02-2",
+      "status": "verified",
+      "heading": "Wilgotność względna i punkt rosy",
+      "body": [
+        "Wilgotność względna to stosunek ilości pary wodnej w powietrzu do ilości, jaką to powietrze mogłoby pomieścić w danej temperaturze i ciśnieniu; wyraża się ją zwykle w procentach. Nie podaje rzeczywistej zawartości pary, lecz to, jak blisko nasycenia jest powietrze: 100 % oznacza powietrze nasycone, mniej niż 100 % – nienasycone.",
+        "Ilość pary, jaką powietrze może zawierać, rośnie z temperaturą, więc przy stałej zawartości pary wilgotność względna rośnie podczas ochładzania. Przykład: powietrze o temperaturze 30 °C może zawierać 27 g pary; przy 8 g wilgotność wynosi 30 %, a po ochłodzeniu do 10 °C – 100 %.",
+        "Temperatura punktu rosy to temperatura, do której trzeba ochłodzić powietrze (przy stałym ciśnieniu i stałej prężności pary wodnej), aby para wodna zaczęła się skraplać. Różnica między temperaturą powietrza a punktem rosy maleje podczas ochładzania; gdy spadnie do zera, wilgotność wynosi 100 % i powietrze jest nasycone.",
+        "Gdy temperatura powietrza obniża się do punktu rosy, para wodna się skrapla: powstają chmury, mgła, zamglenie, rosa lub szron. Mgła tworzy się, gdy temperatura i punkt rosy zrównują się (lub prawie), a widzialność poziomą zmniejsza poniżej 1 km."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.4",
+          "quote": "Relative humidity is the ratio, usually expressed as a percentage,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.4",
+          "quote": "air parcel could hold at a particular temperature and pressure."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.4",
+          "quote": "indicate the actual water vapor content of the air, but rather how close the air"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.4",
+          "quote": "is to saturation. An air parcel with 100 percent relative humidity is saturated, while"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.4",
+          "quote": "An air parcel’s capacity to hold water vapor (at a constant pressure) is directly related"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.4",
+          "quote": "at sea level at a temperature of 30 °C has the capacity to hold 27 grams of water vapor."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.4",
+          "quote": "If it actually held 8 grams, its relative humidity would be 30 percent, and it would"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.4",
+          "quote": "of water vapor it actually holds (8 grams), its relative humidity increases to 100 percent,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.5",
+          "quote": "Dewpoint is the temperature an air parcel must be cooled at constant pressure"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.5",
+          "quote": "and constant water vapor pressure to allow the water vapor in the parcel to condense into"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.6",
+          "quote": "temperature-dewpoint spread decreases while relative humidity increases."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.6",
+          "quote": "increases. When the spread decreases to zero, relative humidity is 100 percent, and the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.2.4",
+          "quote": "condensation may appear as clouds, fog, mist, dew,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1",
+          "quote": "Fog forms when the temperature and dewpoint of the air become identical (or nearly so)."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1",
+          "quote": "surface and reduces horizontal visibility to less than 5/8 statute mile (1 kilometer); unlike"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0034#0959e18e",
+        "PL050-0034#b402f1be",
+        "PL050-0097#0e015a67",
+        "PL050-0097#9790df96",
+        "PL050-0098#6dc73332",
+        "PL050-0098#99daedfc",
+        "PL050-0102#b1add3cf",
+        "PL050-0102#d7000876",
+        "PL050-0119#2f50642c",
+        "PL050-0119#97891d1b"
+      ]
+    },
+    {
+      "id": "ME02-3",
+      "status": "verified",
+      "heading": "Gradienty adiabatyczne i równowaga atmosfery",
+      "body": [
+        "Wznoszące się powietrze rozpręża się i ochładza bez wymiany ciepła z otoczeniem (proces adiabatyczny). Powietrze nienasycone ochładza się według gradientu suchoadiabatycznego: ok. 3 °C na 1000 ft, czyli 9,8 °C na kilometr (ok. 1 °C na 100 m). Po nasyceniu kondensacja uwalnia ciepło, więc powietrze ochładza się wolniej, według gradientu wilgotnoadiabatycznego: od ok. 1,2 °C na 1000 ft (4 °C na kilometr) dla bardzo ciepłego do 3 °C na 1000 ft dla bardzo zimnego powietrza.",
+        "O równowadze atmosfery decyduje gradient rzeczywisty (spadek temperatury z wysokością w otoczeniu) w porównaniu z adiabatycznym:",
+        "- równowaga chwiejna: gradient rzeczywisty jest większy od suchoadiabatycznego, a wychylone powietrze przyspiesza w kierunku wychylenia;",
+        "- równowaga obojętna: gradient jest równy adiabatycznemu (suchoadiabatycznemu w powietrzu nienasyconym, wilgotnoadiabatycznemu w nasyconym);",
+        "- równowaga stała: gradient jest mniejszy od wilgotnoadiabatycznego (to także izoterma i inwersja), a wzniesione powietrze jest chłodniejsze od otoczenia i opada;",
+        "- chwiejność warunkowa: gradient leży między wilgotno- a suchoadiabatycznym; wzniesione powietrze jest najpierw stabilne, a chwiejne staje się po wzniesieniu do pewnego poziomu.",
+        "Chmury kłębiaste, w tym Cu, powstają w konwekcji: nagrzane przy ziemi powietrze unosi się w warstwie chwiejnej i po ochłodzeniu do nasycenia tworzy chmurę. Cu są więc oznaką równowagi chwiejnej."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.2",
+          "quote": "The term adiabatic means that no heat transfer occurs into, or out of, the parcel."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.2",
+          "quote": "is approximately 3 °C per 1,000 feet (9.8 °C per kilometer). This is called the dry"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.3",
+          "quote": "heat release. Because the heat added during condensation offsets some of the cooling due"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.3",
+          "quote": "approximately 1.2 °C per 1,000 feet (4 °C per kilometer) for very warm saturated parcels"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.3",
+          "quote": "to 3 °C per 1,000 feet (9.8 °C per kilometer) for very cold saturated parcels."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.3",
+          "quote": "in the atmosphere when it has a superadiabatic lapse rate of temperature (i.e., greater than"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.3",
+          "quote": "the dry adiabatic lapse rate). An air parcel displaced vertically would be accelerated"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.2",
+          "quote": "is unsaturated, then neutral stability exists when its lapse rate of temperature equals the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.2",
+          "quote": "its lapse rate of temperature equals the moist adiabatic lapse rate."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.1",
+          "quote": "in the atmosphere when its lapse rate of temperature is less than the moist adiabatic lapse"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.1",
+          "quote": "rate. This includes both isothermal and inversion temperature profiles."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.1",
+          "quote": "upward would be colder (denser) than the surrounding environmental air and would tend"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.4",
+          "quote": "of unsaturated air in the atmosphere when its lapse rate of temperature is less than the dry"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.4",
+          "quote": "adiabatic lapse rate, but greater than the moist adiabatic lapse rate."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 12.3.4",
+          "quote": "upward would be initially stable, but at some point above its Lifted Condensation Level"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "Heated air at the surface creates a shallow, absolutely unstable layer within which"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "If it cools to saturation, a cumuliform cloud forms."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "signposts in the sky indicating convective turbulence."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.1",
+          "quote": "are known as fair weather cumulus. Over land, on clear mornings, cumulus may form as the sun rapidly heats"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0011#a189de50",
+        "PL050-0011#c2fef39c",
+        "PL050-0052#4001a601",
+        "PL050-0052#537947ef",
+        "PL050-0081#15be8947",
+        "PL050-0081#e4208088",
+        "PL050-0091#42a964f6",
+        "PL050-0091#65cdfc6b",
+        "PL050-0131#375703d8",
+        "PL050-0146#f87fca30"
+      ]
+    }
+  ]
+}

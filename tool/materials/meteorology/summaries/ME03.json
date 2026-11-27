@@ -1,0 +1,375 @@
+{
+  "topic": "ME03",
+  "sections": [
+    {
+      "id": "ME03-1",
+      "status": "verified",
+      "heading": "Izobary, izohipsy i mapy ciśnienia",
+      "body": [
+        "Ciśnienie ze stacji leżących na różnych wysokościach przelicza się na średni poziom morza (MSL), aby można je było porównać. Linie łączące punkty o jednakowym ciśnieniu zredukowanym do średniego poziomu morza to izobary; mapa przyziemna jest więc analizą izobaryczną.",
+        "Na wyższych poziomach mapy rysuje się nie dla stałej wysokości, lecz dla powierzchni stałego ciśnienia (izobarycznej): ciśnienie jest na niej wszędzie jednakowe, a zmienia się jej wysokość. Linie jednakowej wysokości tej powierzchni to izohipsy; mapa 700 hPa jest więc mapą wysokości powierzchni 700 hPa.",
+        "Niż to minimum ciśnienia na zamkniętych izobarach (na mapie stałego ciśnienia – minimum wysokości na zamkniętych izohipsach), a wyż – maksimum.",
+        "- 850 hPa to w przybliżeniu 5000 ft (1500 m), 700 hPa – 10 000 ft (3000 m), 500 hPa – 18 000 ft (5500 m); hPa i mb są równoważne.",
+        "- W zapisie FAA wysokość podaje się w setkach stóp, więc FL050 to ok. 5000 ft: wiatry górne dla FL050 bierze się z mapy 850 hPa, a dla FL180 – z mapy 500 hPa."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.5",
+          "quote": "comparable, we adjust them to some common level. Mean sea level (MSL) is the most"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.5.1",
+          "quote": "pressure on a surface chart, lines are drawn connecting points of equal"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.5.1",
+          "quote": "sea level pressure. These lines of equal pressure are isobars. Hence, the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.5.1",
+          "quote": "surface chart is an isobaric analysis showing identifiable, organized pressure"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.5.1",
+          "quote": "Low A minimum of atmospheric pressure in two dimensions"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.5.1",
+          "quote": "(closed isobars) on a surface chart, or a minimum of height"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.5.1",
+          "quote": "(closed contours) on a constant pressure chart. Also known"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.5.1",
+          "quote": "High A maximum of atmospheric pressure in two dimensions"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6",
+          "quote": "atmospheric pressure is everywhere equal at a given instant. For instance, the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6",
+          "quote": "on it. The height (altitude) of a constant pressure surface varies primarily due"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "of equal height. These lines are called height contours. What is a height"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "is a contour map of the heights of the 700 millibar pressure surface. While the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "500 mb 18,000 ft 5,500 m"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "700 mb 10,000 ft 3,000 m"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "850 mb 5,000 ft 1,500 m"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.2",
+          "quote": "term millibars, while others use hectopascals (which are equivalent). The unit inch"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 6.5",
+          "quote": "so it does not represent a surface of constant altitude/height (i.e., the 500 millibar level"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.2.1.4",
+          "quote": "The altitude/flight level (/FL) is the altitude in hundreds of feet MSL where"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0036#adeabed3",
+        "PL050-0036#fdfbf99e",
+        "PL050-0037#1db1d822",
+        "PL050-0037#6aaa07fc",
+        "PL050-0039#46c997c8",
+        "PL050-0039#4c8203f6",
+        "PL050-0116#cb4626ee",
+        "PL050-0116#f8967a83",
+        "PL050-0160#19cbd769",
+        "PL050-0160#ecf6196d",
+        "PL050-0164#5b850e99"
+      ]
+    },
+    {
+      "id": "ME03-2",
+      "status": "disputed",
+      "heading": "Wiatr względem izobar i izohips",
+      "body": [
+        "Wiatr nazywa się od kierunku, z którego wieje: zachodni to 270°, północny 360°, wschodni 90°, południowy 180°.",
+        "Siła gradientu ciśnienia jest prostopadła do izobar (izohips) i skierowana od wyższego do niższego ciśnienia; im gęściej leżą izobary, tym silniejszy wiatr. Siła Coriolisa odchyla powietrze na półkuli północnej w prawo.",
+        "- Powyżej warstwy tarcia (najniższe kilka tysięcy stóp) siła Coriolisa równoważy gradient, wiatr skręca o 90° i wieje równolegle do izohips: to wiatr geostroficzny.",
+        "- Przy ziemi tarcie osłabia wiatr, a z nim siłę Coriolisa; silniejszy gradient skręca wiatr przez izobary ku niższemu ciśnieniu, o ok. 10° nad wodą i nawet do 45° nad terenem nierównym.",
+        "- Dlatego na półkuli północnej wiatr przy ziemi krąży wokół wyżu zgodnie z ruchem wskazówek zegara, skręcając na zewnątrz ku niższemu ciśnieniu, a wokół niżu przeciwnie do ruchu wskazówek zegara, skręcając do środka niżu.",
+        "Tarcie słabnie z wysokością, więc w dolnej atmosferze prędkość wiatru zwykle rośnie z wysokością.",
+        "Klucz ULC w pytaniach o wiatr w niżu (0113, 0114) przyjmuje wiatr przy ziemi, ze skrętem ku środkowi niżu; równolegle do izohips wieje dopiero wiatr powyżej warstwy tarcia (pkt 7.4)."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.2",
+          "quote": "Wind is named according to the direction from which"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.2",
+          "quote": "direction from which the wind is blowing. For example, north winds come from 360°,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.2",
+          "quote": "east from 90°, south from 180°, and west from 270°."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.3.1",
+          "quote": "PGF is directed from higher height/pressure to lower height/pressure and is perpendicular"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.3.1",
+          "quote": "Closely spaced contours/isobars indicate strong winds, while"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.3.2",
+          "quote": "Coriolis force deflects moving objects to the right of their path in the Northern Hemisphere and to the left of their"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.3.3",
+          "quote": "Friction between the wind and the terrain surface slows the wind."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.3.3",
+          "quote": "The frictional drag of the ground normally decreases with height and becomes"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.3.3",
+          "quote": "insignificant above the lowest few thousand feet. However, this may vary somewhat"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.4",
+          "quote": "In the atmosphere above the friction layer (lowest few thousand feet),"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.4",
+          "quote": "Soon the wind is deflected a full 90° and is parallel to the contours. At this time, Coriolis"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.4",
+          "quote": "remain parallel to contours. This is called the geostrophic wind."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.5",
+          "quote": "force slows the wind speed, Coriolis force decreases. However, friction does not affect"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.5",
+          "quote": "at an angle across the isobars toward lower pressure until the three forces balance,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.5",
+          "quote": "The angle of surface wind to isobars is about 10° over water, increasing to as high as 45°"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.5",
+          "quote": "over rugged terrain. The end result is, in the Northern Hemisphere, the surface wind"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 7.5",
+          "quote": "spirals clockwise and outward from high pressure, and counterclockwise and inward into"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0027#a26b9fd4",
+        "PL050-0027#f304e4d1",
+        "PL050-0084#4f22a5b5",
+        "PL050-0084#575f177b",
+        "PL050-0084#ca43a5a5",
+        "PL050-0113#ee66154d",
+        "PL050-0113#f47da348",
+        "PL050-0114#8b34cfea",
+        "PL050-0114#bc15b2d2",
+        "PL050-0115#1943397e",
+        "PL050-0115#ca75f9ff",
+        "PL050-0188#9ce0e450"
+      ],
+      "disputeNote": "Klucz ULC w pytaniach o wiatr w niżu (0113, 0114) przyjmuje wiatr przy ziemi, ze skrętem ku środkowi niżu (pkt 7.5); według pkt 7.4 powyżej warstwy tarcia wiatr wieje równolegle do izohips, co wspiera dystraktor „wzdłuż izobar”. Na egzaminie ULC zaliczana jest odpowiedź z klucza."
+    },
+    {
+      "id": "ME03-3",
+      "status": "disputed",
+      "heading": "Bryza i prądy strumieniowe",
+      "body": [
+        "Wiatry lokalne napędza dobowe nagrzewanie i ochładzanie podłoża. Ciśnienie jest wyższe nad chłodniejszą powierzchnią, niższe nad cieplejszą, a wiatr wieje od chłodnej do ciepłej. Siła Coriolisa jest pomijalna, bo zjawisko jest zbyt małe i krótkotrwałe.",
+        "- Bryza morska powstaje na wybrzeżu: wieje z morza na ląd, gdy morze jest chłodniejsze od lądu; występuje zwykle w pogodne, letnie dni.",
+        "- Bryza lądowa wieje z lądu na morze, gdy morze jest cieplejsze od lądu; występuje nocą i nad ranem i jest słabsza od morskiej.",
+        "- Taki sam mechanizm daje bryzę jeziorną nad dużymi jeziorami oraz bryzę dolinną (w dzień w górę doliny) i górską (nocą w dół zboczy).",
+        "Klucz ULC w pytaniu o zjawisko „bryza” przyjmuje rejon brzegu morskiego; źródło nazywa „breeze” także wiatry jeziorne, dolinne i górskie (pkt 9.5, 9.6, 9.8).",
+        "Prądy strumieniowe to względnie wąskie pasma silnego wiatru w górnych warstwach atmosfery. Wieją z zachodu na wschód i często meandrują. Występują na granicy ciepłego i zimnego powietrza, w strefie największych zmian temperatury (prąd polarny na szerokościach 50°–60°), a najsilniejsze są w zimie danej półkuli. Granica między dwiema masami powietrza to front, więc prąd polarny leży w strefie frontu polarnego."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.1",
+          "quote": "Local winds are small-scale wind field systems driven by diurnal heating"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.1",
+          "quote": "gradients develop with higher pressure over the cooler, denser air, and lower pressure"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.1",
+          "quote": "life span (less than 12 hours) are too short for significant Coriolis deflection. Thus, the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.1",
+          "quote": "wind generally blows from a high-pressure cool surface to a low-pressure warm surface."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.3",
+          "quote": "A sea breeze (see Figure 9-2) is a coastal local wind that blows from sea"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.3",
+          "quote": "to land, and caused by temperature differences when the sea surface is colder than the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.3",
+          "quote": "adjacent land. Sea breezes usually blow on relatively calm, sunny, summer days."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.4",
+          "quote": "A land breeze (see Figure 9-5) is a coastal breeze blowing from land to sea"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.4",
+          "quote": "caused by the temperature difference when the sea surface is warmer than the adjacent"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.4",
+          "quote": "land. Land breezes usually occur at night and during early morning."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.4",
+          "quote": "to the water. The land breeze is usually weaker than the sea breeze. The air rises over"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.5",
+          "quote": "A lake breeze (see Figure 9-6) is a local wind that blows from the surface"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.5",
+          "quote": "is similar in origin to the sea breeze, and is common in the Great Lakes. Both occur"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.6",
+          "quote": "A valley breeze (see Figure 9-8) is a wind that ascends a mountain valley"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.6",
+          "quote": "during the day. Air in contact with the sloping terrain becomes warmer (less dense) than"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 9.8",
+          "quote": "A mountain breeze (see Figure 9-10) is the nightly downslope winds"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 8.3.1",
+          "quote": "Jet streams are relatively narrow bands of strong wind in the upper levels"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 8.3.1",
+          "quote": "of the atmosphere. The winds blow from west to east in jet streams, but the flow often"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 8.3.1",
+          "quote": "hot and cold air. Since these hot and cold air boundaries are most pronounced in winter,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 8.3.1",
+          "quote": "jet streams are the strongest for both the Northern and Southern Hemisphere winters."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 8.3.3",
+          "quote": "around 30° N/S and 50°-60° N/S are areas where temperature changes are the greatest."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 8.3.3",
+          "quote": "The 50°-60° N/S region is where the polar jet is located with the subtropical jet located"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "at boundaries called fronts. A front is a boundary or transition zone between two air"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0127#02e2acea",
+        "PL050-0127#37fc5081",
+        "PL050-0127#cd1df844",
+        "PL050-0163#317d6e06"
+      ],
+      "disputeNote": "Klucz ULC w pytaniu o zjawisko „bryza” przyjmuje rejon brzegu morskiego; źródło nazywa „breeze” także wiatry jeziorne, dolinne i górskie (pkt 9.5, 9.6, 9.8). Na egzaminie ULC zaliczana jest odpowiedź z klucza."
+    }
+  ]
+}

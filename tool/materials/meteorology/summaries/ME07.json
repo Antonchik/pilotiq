@@ -1,0 +1,224 @@
+{
+  "topic": "ME07",
+  "sections": [
+    {
+      "id": "ME07-1",
+      "status": "verified",
+      "heading": "Termika z chmurami kłębiastymi",
+      "body": [
+        "Termika powstaje w ciągu słonecznego dnia. Słońce nagrzewa grunt nierównomiernie, a ciepło przechodzi z gruntu do powietrza tuż nad nim. Ogrzane powietrze rozszerza się, staje się rzadsze od otoczenia i unosi się jako bąbel ciepłego powietrza, a chłodniejsze, gęstsze opada na jego miejsce. Konwekcja jest najbardziej aktywna w ciepłe letnie popołudnia przy słabym wietrze.",
+        "W termice z chmurami, czyli konwekcji z chmurami kłębiastymi, unoszące się powietrze ochładza się przez rozprężanie; jeśli ochłodzi się do nasycenia, powstaje chmura kłębiasta. Chmury kłębiaste, takie jak Cu, widywane zwykle nad lądem w słoneczne popołudnia, są oznaką konwekcji i turbulencji, a wierzchołek chmury zwykle wyznacza górną granicę prądu wznoszącego. Gdy konwekcja sięga bardzo wysoko, rozwijają się wypiętrzone chmury Cu (TCu) i Cb, a Cb ostrzega przed gwałtowną turbulencją konwekcyjną.",
+        "- Pod chmurami i w chmurach pilot może spodziewać się turbulencji, a nad chmurami powietrze jest zwykle spokojne.",
+        "Gdy powietrze jest zbyt suche na chmury kłębiaste, konwekcja trwa nadal: FAA nazywa ją konwekcją suchą (thermals), a pilot ma niewiele wskazówek jej obecności lub nie ma ich wcale, dopóki nie napotka turbulencji."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 4.3.1",
+          "quote": "On warm sunny days, the Earth’s surface is heated by incoming solar radiation"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 4.3.1",
+          "quote": "or insolation. However, the heating is somewhat uneven because certain areas of the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 4.3.1",
+          "quote": "relatively warm ground to the cooler overlying air, which warms a shallow layer of air"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 4.3.1",
+          "quote": "The heated air expands, becomes less dense than the surrounding cooler"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 4.3.1",
+          "quote": "air, and rises. Through this process, a large bubble of warm air called a thermal rises and"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 4.3.1",
+          "quote": "transfers heat energy upwards (see Figure 4-3). Cooler, denser air sinks toward the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "Convective currents are most active on warm summer afternoons when winds are light."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "As air moves upward, it cools by expansion. A convective current continues upward until"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "If it cools to saturation, a cumuliform cloud forms."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "Billowy cumuliform clouds, usually seen over land during sunny afternoons, are"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "signposts in the sky indicating convective turbulence. The cloud top usually marks the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "approximate upper limit of the convective current. A pilot can expect to encounter"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "turbulence beneath or in the clouds, while above the clouds, air generally is smooth"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "(see Figure 17-1). When convection extends to great heights, it develops larger towering"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "cumulus clouds and cumulonimbus with anvil-like tops. The cumulonimbus gives visual"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "warning of violent convective turbulence."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "When the air is too dry for cumuliform clouds to form, convective currents can still"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "be active. This is called dry convection, or thermals (see Figure 17-2). A pilot has little"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "or no indication of their presence until encountering the turbulence."
+        }
+      ],
+      "questionKeys": [
+        "PL050-0073#35b74b5d",
+        "PL050-0073#46b3ceeb",
+        "PL050-0076#188aa4d8",
+        "PL050-0076#bb1faada",
+        "PL050-0103#a8be3bea",
+        "PL050-0103#db5c9b31"
+      ]
+    },
+    {
+      "id": "ME07-2",
+      "status": "disputed",
+      "heading": "Ruchy falowe i chmury lenticularis",
+      "body": [
+        "Ruchy falowe powstają, gdy stabilne powietrze przepływa nad górą lub grzbietem górskim. Fale pozostają prawie nieruchome, a wiatr wieje szybko przez nie; mogą sięgać 1000 km (600 mil) lub więcej z wiatrem od pasma górskiego. Fale górskie często powodują silną do ekstremalnej turbulencję, a tuż za pasmem po stronie zawietrznej bywają gwałtowne prądy zstępujące.",
+        "Gdy w napływającym powietrzu jest dość wilgoci, na grzbietach fal powstają chmury lenticularis, czyli soczewkowate lub migdałowate (ACSL: Altocumulus Standing Lenticular). Elementy chmury tworzą się na nawietrznym brzegu i wyparowują na zawietrznym, więc cała chmura zwykle stoi w miejscu lub porusza się wolno. Pokazują położenie grzbietów fal, lecz niekoniecznie siłę turbulencji ani prądów pionowych. W bardzo suchym powietrzu chmur może nie być, nawet gdy fala jest silna.",
+        "Klucz ULC w pytaniu o ruchy falowe (0147) przyjmuje góry (pkt 17.2.2.1); źródło dodaje, że chmury wywołane ruchami falowymi często widuje się w terenie górzystym lub pagórkowatym i że mogą je wyzwolić wzgórza wysokie zaledwie na kilka tysięcy stóp (pkt 13.4.2.1.1)."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.2.1",
+          "quote": "wave disturbance formed when stable air flow passes over a mountain"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.2.1",
+          "quote": "stationary while the wind blows rapidly through them. The waves may extend"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.2.1",
+          "quote": "600 miles (1,000 kilometers) or more downwind from the mountain range."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.2.1",
+          "quote": "Mountain waves frequently produce severe to extreme turbulence. Location"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.2.1",
+          "quote": "Mountain waves often produce violent downdrafts on the immediate leeward"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.2.1",
+          "quote": "of mountain waves and occupies the crests of the waves. The most distinctive"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.2.1",
+          "quote": "are the sharp-edged, lens-, or almond-shaped lenticular clouds. When"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.2.1",
+          "quote": "sufficient moisture is present in the upstream flow, mountain waves produce"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "as Altocumulus Standing Lenticular (ACSL) (see Figure 13-5), are"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "of almonds or wave clouds. These formations are caused by wave motions"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "in the atmosphere and are frequently seen in mountainous or hilly areas. They"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "may be triggered off by hills only a few thousand feet high and may extend"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "at the windward edge of the cloud and are carried to the downwind edge"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "where they evaporate. The cloud as a whole is usually stationary or slow"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "The ACSL clouds indicate the position of the wave crests, but they do not"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "necessarily give an indication on the intensity of turbulence or strength"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1.1",
+          "quote": "when the environment is very dry, even if the wave is intense."
+        }
+      ],
+      "questionKeys": [
+        "PL050-0145#a7e320a1",
+        "PL050-0145#f7ec098e",
+        "PL050-0147#730ad533"
+      ],
+      "disputeNote": "Klucz ULC w pytaniu o ruchy falowe (0147) przyjmuje góry (pkt 17.2.2.1); według pkt 13.4.2.1.1 chmury wywołane ruchami falowymi często widuje się w terenie górzystym lub pagórkowatym, a mogą je wyzwolić wzgórza wysokie zaledwie na kilka tysięcy stóp, więc odpowiedź o terenach pagórkowatych bywa obronna. Na egzaminie ULC zaliczana jest odpowiedź z klucza."
+    }
+  ]
+}

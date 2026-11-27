@@ -1,0 +1,5 @@
+[
+{"key":"PL050-0158#87ab44e9","verdict":"PASS","note":"Writer usunął disputeNote i ref FAA 5.13, tekst bez zmian. Klucz „prognozę pogody dla lotniska” wynika wprost z pkt 6.2.1.3 (prognoza dla lotniska wydawana jako TAF, lista elementów a–e) i pkt 6.2.1.2 („warunków meteorologicznych na lotnisku, na określony okres”). Cytaty są dosłowne (wiersze 1825–1826), loc najwęższe."},
+{"key":"PL050-0165#3fff24a5","verdict":"PASS","note":"Nowy ref 4.4.2 („Komunikaty z obserwacji specjalnych są wydawane jako:”, wiersz 1523) leży w zdaniu wstępnym 4.4.2, przed lit. a, więc loc jest najwęższe. Pułapka „obserwacje specjalne podaje SPECI” ma teraz pełne oparcie, symetryczne do 4.3.2 dla METAR."},
+{"key":"PL050-0182#c47aced2","verdict":"PASS","note":"Oba cytaty definicji SIGMET to całe wiersze 818 i 819, a leżą w kotwicy „rozdział 1” [49676, 69911]. Walidator (materials.py, wiersze 581–583) zgłosi tylko ostrzeżenie o węższej kotwicy „definicja Centrum pogody kosmicznej”, a nie błąd. Treść jest zgodna z definicją i z uwagą wewnątrz 7.4.1.7, a termin poprawiono na „zjawiskach meteorologicznych”."}
+]
