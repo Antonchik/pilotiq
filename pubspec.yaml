@@ -3,7 +3,7 @@ description: Application for preparation to theoretical exam on PPL at Polish UL
 
 publish_to: 'none'
 
-version: 2.0.0+15
+version: 2.0.0+16
 
 environment:
   sdk: ^3.14.0
