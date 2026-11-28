@@ -149,6 +149,7 @@ void main() {
         SubjectId.aircraftGeneralKnowledge,
         SubjectId.principlesOfFlight,
         SubjectId.operationalProcedures,
+        SubjectId.humanPerformance,
       ]) {
         expect(materialsSubjects, contains(subject), reason: subject.id);
         final real = parseMaterials(
@@ -157,7 +158,10 @@ void main() {
         );
         expect(real.explanations, isNotEmpty, reason: subject.id);
       }
-      expect(materialsSubjects, isNot(contains(SubjectId.humanPerformance)));
+    });
+
+    test('every subject of the catalogue has materials', () {
+      expect(materialsSubjects, SubjectId.values.toSet());
     });
 
     test('study notes are offered only where they exist', () {
@@ -256,13 +260,6 @@ void main() {
       expect(identical(await a, await b), isTrue);
       await repo.load(SubjectId.airLaw);
       expect(bundle.materialReads, 1);
-    });
-
-    test('a subject without materials reads nothing', () async {
-      final bundle = MaterialsBundle();
-      final repo = materialsRepository(bundle);
-      expect(await repo.load(SubjectId.humanPerformance), isNull);
-      expect(bundle.reads, isEmpty);
     });
 
     test('a missing asset means no materials and is logged', () async {

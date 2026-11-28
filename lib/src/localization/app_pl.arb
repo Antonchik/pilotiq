@@ -1634,7 +1634,7 @@
       }
     }
   },
-  "paywallBenefitMaterials": "Objaśnienia do pytań z ośmiu przedmiotów i konspekty (prawo lotnicze, meteorologia)",
+  "paywallBenefitMaterials": "Objaśnienia do pytań z dziewięciu przedmiotów i konspekty (prawo lotnicze, meteorologia)",
   "@paywallBenefitMaterials": {
     "description": "Benefit: explanations and study notes"
   },

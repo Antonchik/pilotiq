@@ -17,6 +17,7 @@ const Set<SubjectId> materialsSubjects = {
   SubjectId.aircraftGeneralKnowledge,
   SubjectId.principlesOfFlight,
   SubjectId.operationalProcedures,
+  SubjectId.humanPerformance,
 };
 
 /// Subjects whose asset also has study notes (the others only explanations).

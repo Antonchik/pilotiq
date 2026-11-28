@@ -1483,7 +1483,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get paywallBenefitMaterials =>
-      'Explanations of the questions in eight subjects and study notes (air law, meteorology)';
+      'Explanations of the questions in nine subjects and study notes (air law, meteorology)';
 
   @override
   String practiceProgress(int current, int total) {
