@@ -1,0 +1,22 @@
+[
+ {
+  "key": "PL040-0086#12ee90e5",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL040-0087#624c156c",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL040-0280#4db507f9",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL040-0281#b6161b1c",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS."
+ }
+]

@@ -492,7 +492,12 @@
         "pl": "Pierwsza pomoc i urazy",
         "en": "First aid and injuries"
       },
-      "sources": [],
+      "sources": [
+        "ERC-2025-BROSZURA",
+        "FAA-H-8083-11A",
+        "FAA-H-8083-25C",
+        "FAA-CAMI-BROCHURES"
+      ],
       "complete": false,
       "order": [
         "PL040-0086#12ee90e5",

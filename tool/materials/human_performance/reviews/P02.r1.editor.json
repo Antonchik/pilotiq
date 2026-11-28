@@ -1,0 +1,57 @@
+[
+ {
+  "key": "PL040-0086#12ee90e5",
+  "verdict": "FIX",
+  "note": "Zdanie 2: „odpowiada odpowiedzi ULC o braku oddechu i tętna” sugeruje potwierdzenie tętna; napisać, że ERC potwierdza tylko brak reakcji i brak prawidłowego oddechu, a o tętnie nie mówi (§3); disputeNote niepotrzebne."
+ },
+ {
+  "key": "PL040-0087#624c156c",
+  "verdict": "FIX",
+  "note": "Jak PL040-0086#12ee90e5."
+ },
+ {
+  "key": "PL040-0128#e55df8d7",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne, klucz „nerwowego” potwierdzony."
+ },
+ {
+  "key": "PL040-0276#97e88152",
+  "verdict": "PASS",
+  "note": "Zgodne z korpusem ERC (BEZPIECZEŃSTWO)."
+ },
+ {
+  "key": "PL040-0280#4db507f9",
+  "verdict": "FIX",
+  "note": "Zdanie 2: nie pisać „tylko przy hiperwentylacji” — źródło po prostu nie wymienia zwolnienia oddechu w leczeniu niedotlenienia; sformułować jako brak w źródle."
+ },
+ {
+  "key": "PL040-0305#e76cee2b",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne, klucz potwierdzony; sameAs 0306#2487d806 poprawne."
+ },
+ {
+  "key": "PL040-0306#0a65c4e1",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne; sameAs 0307#938a5267 poprawne."
+ },
+ {
+  "key": "PL040-0129#979b9246",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0281#b6161b1c",
+  "verdict": "FIX",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0306#2487d806",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0307#938a5267",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ }
+]

@@ -86,5 +86,93 @@
   "round": 2,
   "textSha": "b8e845b23491701d",
   "verdict": "PASS"
+ },
+ "PL040-0086#12ee90e5": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "08a1494f3c7727cf",
+  "verdict": "PASS"
+ },
+ "PL040-0087#624c156c": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "08a1494f3c7727cf",
+  "verdict": "PASS"
+ },
+ "PL040-0128#e55df8d7": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, klucz „nerwowego” potwierdzony.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "a5ae755d0dec09fb",
+  "verdict": "PASS"
+ },
+ "PL040-0129#979b9246": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "14af62989c169213",
+  "verdict": "PASS"
+ },
+ "PL040-0276#97e88152": {
+  "date": "2026-11-28",
+  "note": "Zgodne z korpusem ERC (BEZPIECZEŃSTWO).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "3923731576b2aaee",
+  "verdict": "PASS"
+ },
+ "PL040-0280#4db507f9": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "304ff345256c377a",
+  "verdict": "PASS"
+ },
+ "PL040-0281#b6161b1c": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "c651051f22260f80",
+  "verdict": "PASS"
+ },
+ "PL040-0305#e76cee2b": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, klucz potwierdzony; sameAs 0306#2487d806 poprawne.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "962b6e3bc3b75003",
+  "verdict": "PASS"
+ },
+ "PL040-0306#0a65c4e1": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne; sameAs 0307#938a5267 poprawne.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "2ee17dc1cf215fb9",
+  "verdict": "PASS"
+ },
+ "PL040-0306#2487d806": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "1618b6ab65db2df3",
+  "verdict": "PASS"
+ },
+ "PL040-0307#938a5267": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "0fb1f9c89eb3f50a",
+  "verdict": "PASS"
  }
 }
