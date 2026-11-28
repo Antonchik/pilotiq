@@ -159,12 +159,84 @@
   "textSha": "486bf27144cc968f",
   "verdict": "PASS"
  },
+ "PL090-0016#131e866a": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "0752eafb0bbd18a8",
+  "verdict": "PASS"
+ },
+ "PL090-0016#c5643e10": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "27d433ddc4bcbc4c",
+  "verdict": "PASS"
+ },
+ "PL090-0017#41b50fd5": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "024a16037b40f0ea",
+  "verdict": "PASS"
+ },
+ "PL090-0017#d11c1ef6": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "1d13ac3835c512fc",
+  "verdict": "PASS"
+ },
+ "PL090-0018#33c054ab": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "fcdfbea8b1de4939",
+  "verdict": "PASS"
+ },
+ "PL090-0018#f75f6db8": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "01ce49fbe1444793",
+  "verdict": "PASS"
+ },
+ "PL090-0022#78592087": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "3831b5e736358698",
+  "verdict": "PASS"
+ },
  "PL090-0046#d480ad09": {
   "date": "2026-11-27",
   "note": "Dodatek 3 pkt 2.5.3.2.1 Doc 4444 to objaśnienie przykładowej depeszy SPL, a nie przepis. Dosłownie nazywa jednak 121,5 MHz „międzynarodową częstotliwością niebezpieczeństwa”, a normatywne pkt 5.2.2.1.3 i 5.3.1.5 Zał. 10 potwierdzają rolę tej częstotliwości. Jako oparcie faktu nazewniczego jest to dopuszczalne. Nieobowiązkowo: zamiast „Zgodnie z dodatkiem 3 … jest” napisać „PANS-ATM (dodatek 3 pkt 2.5.3.2.1) nazywa 121,5 MHz…”. Można też dodać Zał. 10 pkt 5.3.2.1.1, Uwaga 1 a) („nasłuch na częstotliwości niebezpieczeństwa”), ale ekstraktor wrzucił tę Uwagę do kotwicy „5.3.2.1.1 lit. b”, a „lit. c” tej kotwicy to już c) Uwagi.",
   "portion": "P01",
   "round": 1,
   "textSha": "20f2af5efe2537d8",
+  "verdict": "PASS"
+ },
+ "PL090-0047#168fd7a1": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "86e562f105c58113",
+  "verdict": "PASS"
+ },
+ "PL090-0047#31aa5bdc": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "c2c886d0c000733f",
   "verdict": "PASS"
  },
  "PL090-0050#02d2ac08": {
@@ -205,6 +277,118 @@
   "portion": "P01",
   "round": 3,
   "textSha": "d4e5b36de7f364a3",
+  "verdict": "PASS"
+ },
+ "PL090-0055#caf0edeb": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "014313dced3bf816",
+  "verdict": "PASS"
+ },
+ "PL090-0057#6c0e19ba": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "78de8415d17806a4",
+  "verdict": "PASS"
+ },
+ "PL090-0057#f01e9676": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "221d0d6bb6d52727",
+  "verdict": "PASS"
+ },
+ "PL090-0058#0d85c91a": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "2858c51d00cda81e",
+  "verdict": "PASS"
+ },
+ "PL090-0058#4f89fb74": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "3840ffb04f3bc050",
+  "verdict": "PASS"
+ },
+ "PL090-0062#b7c02408": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "310a647da8342f7a",
+  "verdict": "PASS"
+ },
+ "PL090-0066#19eebf4a": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "6c5d38fc2623b281",
+  "verdict": "PASS"
+ },
+ "PL090-0066#b96e1c33": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f6bbf27a9910fa8f",
+  "verdict": "PASS"
+ },
+ "PL090-0070#8f4c3b92": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "eb19f8bf58a4e1e6",
+  "verdict": "PASS"
+ },
+ "PL090-0070#a947731b": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "579b6778a5d32dd9",
+  "verdict": "PASS"
+ },
+ "PL090-0071#c12767df": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f7d80dcd299f86ae",
+  "verdict": "PASS"
+ },
+ "PL090-0072#1860917f": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "3a2c41636b68cd63",
+  "verdict": "PASS"
+ },
+ "PL090-0073#210712a7": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "cfa6ad78be540555",
+  "verdict": "PASS"
+ },
+ "PL090-0073#76fbf254": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "736433dfdc988f25",
   "verdict": "PASS"
  }
 }
