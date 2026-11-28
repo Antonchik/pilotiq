@@ -687,6 +687,38 @@
   "textSha": "b504f8f13a55a5d7",
   "verdict": "PASS"
  },
+ "PL040-0111#0cf2fa2c": {
+  "date": "2026-11-28",
+  "note": "disputeNote zasadny wg §4: źródło mówi tylko „probably more common during ascent”.",
+  "portion": "P07",
+  "round": 2,
+  "textSha": "fc55c5a71a90c7e5",
+  "verdict": "DISPUTED"
+ },
+ "PL040-0111#58f909e6": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "2a3f283b29d96f63",
+  "verdict": "PASS"
+ },
+ "PL040-0113#22e279f5": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny.",
+  "portion": "P07",
+  "round": 2,
+  "textSha": "4edc66c86e3c2940",
+  "verdict": "PASS"
+ },
+ "PL040-0113#f89873b0": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "c3ae1bb3494e298b",
+  "verdict": "PASS"
+ },
  "PL040-0114#1af55db4": {
   "date": "2026-11-28",
   "note": "ok",
@@ -717,6 +749,14 @@
   "portion": "P06",
   "round": 1,
   "textSha": "016a7644ff024f7a",
+  "verdict": "PASS"
+ },
+ "PL040-0118#98023747": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "e8c65cf34a4c3543",
   "verdict": "PASS"
  },
  "PL040-0119#eb58f110": {
@@ -759,6 +799,22 @@
   "textSha": "19993e75d4020f01",
   "verdict": "PASS"
  },
+ "PL040-0127#45962bda": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "b3cea326e17f62fb",
+  "verdict": "PASS"
+ },
+ "PL040-0127#f2f9580c": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "25d06a6bf307c777",
+  "verdict": "PASS"
+ },
  "PL040-0128#e55df8d7": {
   "date": "2026-11-28",
   "note": "Cytaty dosłowne, klucz „nerwowego” potwierdzony.",
@@ -773,6 +829,38 @@
   "portion": "P02",
   "round": 1,
   "textSha": "14af62989c169213",
+  "verdict": "PASS"
+ },
+ "PL040-0130#0bfcc41d": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "a163efde0793e4a8",
+  "verdict": "PASS"
+ },
+ "PL040-0130#3d2301ae": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "22cad96247e4ce7f",
+  "verdict": "PASS"
+ },
+ "PL040-0131#1f39a492": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "c32e67d2d1486524",
+  "verdict": "PASS"
+ },
+ "PL040-0132#e2779f1d": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "c177ea295592428f",
   "verdict": "PASS"
  },
  "PL040-0133#f905b6f0": {
@@ -797,6 +885,14 @@
   "portion": "P06",
   "round": 2,
   "textSha": "b755ed0d656ebe17",
+  "verdict": "PASS"
+ },
+ "PL040-0137#162373a1": {
+  "date": "2026-11-28",
+  "note": "Poprawka z r1 wprowadzona; cytaty dosłowne.",
+  "portion": "P07",
+  "round": 2,
+  "textSha": "877b9fd65a43f164",
   "verdict": "PASS"
  },
  "PL040-0138#2c8b9983": {
@@ -855,6 +951,30 @@
   "textSha": "ccd30d9f30625686",
   "verdict": "PASS"
  },
+ "PL040-0156#3c81f1eb": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "5ca24de16a6ee2b9",
+  "verdict": "PASS"
+ },
+ "PL040-0156#ef9fcd50": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "4b8f703d9d6f11a4",
+  "verdict": "PASS"
+ },
+ "PL040-0157#30d8b72b": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "566875f6966d8dc1",
+  "verdict": "PASS"
+ },
  "PL040-0159#a256fc0c": {
   "date": "2026-11-28",
   "note": "ok",
@@ -909,6 +1029,30 @@
   "portion": "P06",
   "round": 1,
   "textSha": "86ac55c573d8d259",
+  "verdict": "PASS"
+ },
+ "PL040-0191#e63dcd25": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "24f73a940c16a3a6",
+  "verdict": "PASS"
+ },
+ "PL040-0194#be25fdc6": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (FM 4-25.11 Chapter 2); zastrzeżenie uczciwe.",
+  "portion": "P07",
+  "round": 2,
+  "textSha": "ab4d6a3da2b0eac9",
+  "verdict": "PASS"
+ },
+ "PL040-0199#b14a5ac5": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "c99df340063f8892",
   "verdict": "PASS"
  },
  "PL040-0201#bdfa10fe": {
@@ -999,6 +1143,14 @@
   "textSha": "cb5bf18506783bae",
   "verdict": "PASS"
  },
+ "PL040-0275#6248382a": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "7bd5a899ad18a556",
+  "verdict": "PASS"
+ },
  "PL040-0276#97e88152": {
   "date": "2026-11-28",
   "note": "Zgodne z korpusem ERC (BEZPIECZEŃSTWO).",
@@ -1021,6 +1173,14 @@
   "portion": "P02",
   "round": 2,
   "textSha": "c651051f22260f80",
+  "verdict": "PASS"
+ },
+ "PL040-0284#06a63ee8": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (FM 4-25.11 Chapter 4).",
+  "portion": "P07",
+  "round": 2,
+  "textSha": "cfff08b62a880ddc",
   "verdict": "PASS"
  },
  "PL040-0285#1ffb778d": {
@@ -1046,6 +1206,14 @@
   "round": 1,
   "textSha": "1bd72652a1fe4761",
   "verdict": "PASS"
+ },
+ "PL040-0302#418ce3cd": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne; disputeNote zasadny: broszura podaje 8 h minimum, 24 h jako zalecenie.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "9628296c3ffe6651",
+  "verdict": "DISPUTED"
  },
  "PL040-0305#e76cee2b": {
   "date": "2026-11-28",

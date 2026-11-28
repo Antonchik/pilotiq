@@ -751,6 +751,86 @@
   "textSha": "592446e123b9ee1f",
   "verdict": "PASS"
  },
+ "PL060-0069#6a8165c8": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne w Chapter 16. Klucz NM/h rozpoznawalny.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "1c50bad0dfd02def",
+  "verdict": "PASS"
+ },
+ "PL060-0069#82d4b76c": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "d823c19610e27c60",
+  "verdict": "PASS"
+ },
+ "PL060-0069#cc97a4f3": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny (rawMixed).",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "d823c19610e27c60",
+  "verdict": "PASS"
+ },
+ "PL060-0070#232bd447": {
+  "date": "2026-11-28",
+  "note": "Poprawka z rundy 1 wykonana; cytaty dosłowne, rachunki poprawne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "35e2f8edfe7f8dd2",
+  "verdict": "PASS"
+ },
+ "PL060-0070#31792189": {
+  "date": "2026-11-28",
+  "note": "Poprawka z rundy 1 wykonana; cytaty dosłowne, rachunki poprawne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "a453b2abc0459c5b",
+  "verdict": "PASS"
+ },
+ "PL060-0071#92ebefa3": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne; wniosek własny oznaczony.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "7bbdf03915e3d4cd",
+  "verdict": "PASS"
+ },
+ "PL060-0071#b0072e02": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "db54e7a013dadedc",
+  "verdict": "PASS"
+ },
+ "PL060-0071#df6f18b6": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "db54e7a013dadedc",
+  "verdict": "PASS"
+ },
+ "PL060-0072#973954b6": {
+  "date": "2026-11-28",
+  "note": "Rachunek poprawny: 15×3,6=54 km/h, 54/1,852≈29,2 kt.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "8062fb2dbf41543f",
+  "verdict": "PASS"
+ },
+ "PL060-0072#c73fd6e4": {
+  "date": "2026-11-28",
+  "note": "Poprawka z rundy 1 wykonana; cytaty dosłowne, rachunki poprawne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "3ab291e84672e808",
+  "verdict": "PASS"
+ },
  "PL060-0075#4d34c903": {
   "date": "2026-11-28",
   "note": "Editor.",
@@ -1047,6 +1127,22 @@
   "textSha": "d059f37521e83001",
   "verdict": "PASS"
  },
+ "PL060-0130#bc3a403a": {
+  "date": "2026-11-28",
+  "note": "Poprawka z rundy 1 wykonana; cytaty dosłowne, rachunki poprawne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "aab1fff7780fed7b",
+  "verdict": "PASS"
+ },
+ "PL060-0130#e9e10525": {
+  "date": "2026-11-28",
+  "note": "sameAs zasadny.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "b3c5bc9a914347f2",
+  "verdict": "PASS"
+ },
  "PL060-0133#0d559e4a": {
   "date": "2026-11-28",
   "note": "runda: poprawki przyjęte",
@@ -1077,6 +1173,30 @@
   "portion": "P02",
   "round": 1,
   "textSha": "2cbad55a5ecb754c",
+  "verdict": "PASS"
+ },
+ "PL060-0151#6b850a75": {
+  "date": "2026-11-28",
+  "note": "2×10000 cm=200 m; cytat dosłowny.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "893b756e943f4ad0",
+  "verdict": "PASS"
+ },
+ "PL060-0152#76543ebd": {
+  "date": "2026-11-28",
+  "note": "Rachunek poprawny: 54 km / (1/3 h) = 162 km/h.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "522ff1b747f81c66",
+  "verdict": "PASS"
+ },
+ "PL060-0153#cabef529": {
+  "date": "2026-11-28",
+  "note": "20×10000 cm=2 km.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "eb1b7a97f52e4fd2",
   "verdict": "PASS"
  },
  "PL060-0155#dd62834a": {
@@ -1325,6 +1445,38 @@
   "portion": "P04",
   "round": 1,
   "textSha": "112d1e44e5b96891",
+  "verdict": "PASS"
+ },
+ "PL060-0246#911a1232": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne; tłumaczenie ADF=radiokompas zaznaczone.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "efe440ff15541958",
+  "verdict": "PASS"
+ },
+ "PL060-0247#e1e074ee": {
+  "date": "2026-11-28",
+  "note": "Poprawka z rundy 1 wykonana; cytaty dosłowne, rachunki poprawne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "fdeb0d39fb6177cf",
+  "verdict": "PASS"
+ },
+ "PL060-0248#f1ede734": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne; pułapka dotyczy błędnej odpowiedzi.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "abefd4b9e80bd777",
+  "verdict": "PASS"
+ },
+ "PL060-0249#383b0c42": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne; wniosek własny oznaczony.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "3ca129d0594664d1",
   "verdict": "PASS"
  },
  "PL060-0251#7de08135": {

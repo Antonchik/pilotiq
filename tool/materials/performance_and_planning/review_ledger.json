@@ -479,6 +479,14 @@
   "textSha": "38057ea952c0bb20",
   "verdict": "PASS"
  },
+ "PL030-0091#b165391e": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne w Chapter 6 (3C) i Chapter 11 (25C); zastrzeżenie uczciwe; klucz rozpoznawalny.",
+  "portion": "P05b",
+  "round": 1,
+  "textSha": "1cb7b79ec85c925b",
+  "verdict": "PASS"
+ },
  "PL030-0094#e05d470d": {
   "date": "2026-11-28",
   "note": "ok",
@@ -503,12 +511,52 @@
   "textSha": "1c860914550a1c9e",
   "verdict": "PASS"
  },
+ "PL030-0107#034c23c4": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (3C Ch12, Ch14). Zastrzeżenie o braku danych o rozbiegu jest uczciwe.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "49fa5eb4d4421f24",
+  "verdict": "PASS"
+ },
  "PL030-0110#5f5fa384": {
   "date": "2026-11-28",
   "note": "ok",
   "portion": "P04",
   "round": 1,
   "textSha": "31e27fb839984742",
+  "verdict": "PASS"
+ },
+ "PL030-0111#bef7d61b": {
+  "date": "2026-11-28",
+  "note": "Trzy cytaty dosłowne w FAA-H-8083-1 Chapter 3. Obliczenie 10 000 / 11 000 = 0,909 ≈ 0,91 m poprawne; zastrzeżenie o rachunku własnym uczciwe.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "86bf7f6cbf14fb9c",
+  "verdict": "PASS"
+ },
+ "PL030-0120#e88c1868": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne w 15B Chapter 4. Pułapka dla odpowiedzi 2 zgodna ze źródłem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "62f7efece0318c9a",
+  "verdict": "PASS"
+ },
+ "PL030-0222#abb94929": {
+  "date": "2026-11-28",
+  "note": "sameAs: ten sam fp co PL030-0021#abb94929, oryginał ma PASS.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "2e65a1527a1205a7",
+  "verdict": "PASS"
+ },
+ "PL030-0223#8ae9b9e4": {
+  "date": "2026-11-28",
+  "note": "sameAs: ten sam fp co PL030-0020#8ae9b9e4, oryginał ma PASS.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "10b3935d8bf8745e",
   "verdict": "PASS"
  },
  "PL030-0224#1f2a3ca4": {

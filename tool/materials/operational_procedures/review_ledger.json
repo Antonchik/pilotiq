@@ -455,6 +455,22 @@
   "textSha": "11f7f3deda82ec75",
   "verdict": "FIX"
  },
+ "PL070-0066#9557ecf4": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne; spór zasadny, uwagi z rundy 1 uwzględnione.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "14598bc19d326747",
+  "verdict": "DISPUTED"
+ },
+ "PL070-0067#31bcc08a": {
+  "date": "2026-11-28",
+  "note": "Poprawka z rundy 1 wykonana; alternatywa pole widzenia/łączność uwzględniona.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "c126300ce2a1b741",
+  "verdict": "PASS"
+ },
  "PL070-0069#648818ba": {
   "date": "2026-11-27",
   "note": "NCO.GEN.105(c) dosłownie przyznaje to uprawnienie pilotowi dowódcy. Rozróżnienie „pilot dowódca (w pytaniu dowódca statku powietrznego)” jest uczciwie zaznaczone.",
@@ -477,6 +493,14 @@
   "portion": "P01",
   "round": 1,
   "textSha": "af57ab3a5d31bcad",
+  "verdict": "PASS"
+ },
+ "PL070-0074#234e41cc": {
+  "date": "2026-11-28",
+  "note": "disputeNote usunięty; cytaty dosłowne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "db4e0887c84997aa",
   "verdict": "PASS"
  },
  "PL070-0075#b4d5dc8c": {
@@ -599,6 +623,14 @@
   "textSha": "b1a619c10bce43ff",
   "verdict": "PASS"
  },
+ "PL100-0041#c108e503": {
+  "date": "2026-11-28",
+  "note": "sameAs: oryginał PL070-0030#c108e503 ma PASS.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "10de67578f0816ee",
+  "verdict": "PASS"
+ },
  "PL100-0042#1295a643": {
   "date": "2026-11-27",
   "note": "Pytanie i poprawna odpowiedź są identyczne z PL070-0031#dc422ecc, różnią się tylko kropki.",
@@ -606,6 +638,22 @@
   "round": 1,
   "textSha": "d2d4fd3bf9fdb458",
   "verdict": "PASS"
+ },
+ "PL100-0046#f368e5d5": {
+  "date": "2026-11-28",
+  "note": "sameAs: oryginał PL070-0035#f368e5d5 ma PASS.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "3347d38fdf88446e",
+  "verdict": "PASS"
+ },
+ "PL100-0050#4dae563b": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne; spór zasadny wg §4: Doc 4444 16.3.1 kieruje meldunek do ATS, 376/2014 dopuszcza alternatywne systemy; żadne nie wskazuje osoby z instrukcji operacyjnej.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "5504f2e05eeae62b",
+  "verdict": "DISPUTED"
  },
  "PL100-0061#fd7739ec": {
   "date": "2026-11-28",
@@ -621,6 +669,22 @@
   "portion": "P03t",
   "round": 1,
   "textSha": "7756a4a8794e6484",
+  "verdict": "PASS"
+ },
+ "PL100-0070#ff8007ca": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne w ICAO-ZAL-12 (dodatek pkt 3.1 lit. a, 3.2). Klucz rozpoznawalny.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "7fb242d7b457f6be",
+  "verdict": "PASS"
+ },
+ "PL100-0071#db75d764": {
+  "date": "2026-11-28",
+  "note": "Poprawka z rundy 1 wykonana; cytaty dosłowne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "4f19c9631dfdca15",
   "verdict": "PASS"
  }
 }
