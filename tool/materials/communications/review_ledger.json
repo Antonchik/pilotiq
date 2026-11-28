@@ -423,12 +423,68 @@
   "textSha": "3840ffb04f3bc050",
   "verdict": "PASS"
  },
+ "PL090-0059#f4d7b64d": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "c0143e45ca477ed9",
+  "verdict": "PASS"
+ },
+ "PL090-0061#35644867": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "070b5f33f4618260",
+  "verdict": "PASS"
+ },
+ "PL090-0061#85f6ace1": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "ac41fed3c100ea27",
+  "verdict": "PASS"
+ },
  "PL090-0062#b7c02408": {
   "date": "2026-11-28",
   "note": "Editor runda 2: PASS.",
   "portion": "P02",
   "round": 2,
   "textSha": "310a647da8342f7a",
+  "verdict": "PASS"
+ },
+ "PL090-0063#76622ade": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "18e0cc4f24d97dd0",
+  "verdict": "PASS"
+ },
+ "PL090-0064#04a496a3": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "fda6927d00f1bc17",
+  "verdict": "PASS"
+ },
+ "PL090-0065#072af39d": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "314b254f0a9f5187",
+  "verdict": "PASS"
+ },
+ "PL090-0065#20ab70d0": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "708185d3d7ca09ee",
   "verdict": "PASS"
  },
  "PL090-0066#19eebf4a": {
@@ -501,6 +557,30 @@
   "portion": "P02",
   "round": 1,
   "textSha": "736433dfdc988f25",
+  "verdict": "PASS"
+ },
+ "PL090-0074#e8685c2d": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "04ff2dc76613b0d8",
+  "verdict": "PASS"
+ },
+ "PL090-0075#8298efe9": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "aba835420ca9e0ba",
+  "verdict": "PASS"
+ },
+ "PL090-0075#cf00eb68": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "953cc1b3e470675e",
   "verdict": "PASS"
  },
  "PL090-0076#a6b32238": {
