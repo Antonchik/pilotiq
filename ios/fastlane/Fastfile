@@ -1,0 +1,44 @@
+default_platform(:ios)
+
+# Ключ App Store Connect лежит вне репозитория (~/keys/api-key.json).
+KEY = File.expand_path(ENV.fetch("ASC_API_KEY_PATH", "~/keys/api-key.json"))
+VERSION = "2.0.0"
+
+platform :ios do
+  desc "Проверка метаданных на соответствие правилам App Store (ничего не меняет)"
+  lane :check do
+    precheck(api_key_path: KEY, app_identifier: "antonchik.anton.pilotiq", include_in_app_purchases: false)
+  end
+
+  desc "Заполнить черновик версии 2.0.0 текстами из metadata/ (без сборки, скриншотов и отправки на проверку)"
+  lane :metadata do
+    deliver(
+      api_key_path: KEY,
+      app_identifier: "antonchik.anton.pilotiq",
+      app_version: VERSION,
+      metadata_path: "fastlane/metadata",
+      skip_binary_upload: true,
+      skip_screenshots: true,
+      submit_for_review: false,
+      automatic_release: false,
+      force: true,
+      precheck_include_in_app_purchases: false,
+    )
+  end
+
+  desc "Загрузить скриншоты из screenshots/ в черновик версии (без отправки на проверку)"
+  lane :screenshots do
+    deliver(
+      api_key_path: KEY,
+      app_identifier: "antonchik.anton.pilotiq",
+      app_version: VERSION,
+      screenshots_path: "fastlane/screenshots",
+      skip_binary_upload: true,
+      skip_metadata: true,
+      submit_for_review: false,
+      automatic_release: false,
+      overwrite_screenshots: true,
+      force: true,
+    )
+  end
+end
