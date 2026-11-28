@@ -1,0 +1,82 @@
+[
+ {
+  "key": "PL020-0018#a9e943ad",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL020-0066#41b2feb1",
+  "verdict": "FIX",
+  "note": "Usunąć dopowiedzenie „w przeciwieństwie do wału rozrządu, korbowodu i sworznia tłoka” (cytat o nich nie mówi; §1.3/§1.6) albo zastąpić jedną pułapką z cytatem 32B."
+ },
+ {
+  "key": "PL020-0067#e859ff96",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL020-0204#3abaf966",
+  "verdict": "FIX",
+  "note": "Wpisać słowo klucza „przestawialne” w zdaniu 1; pułapka: regulowane tylko na ziemi (ground adjustable) = nastawialne, oznaczyć jako tłumaczenie terminów; nie opierać pułapki na samym „adjustable-pitch”."
+ },
+ {
+  "key": "PL020-0205#435874d4",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL020-0206#7e89568c",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL020-0087#ac3cd549",
+  "verdict": "FIX",
+  "note": "Zaznaczyć, że źródło opisuje akumulator niklowo-kadmowy; zdanie 2 podać jako wniosek z odwracalności reakcji („skoro rozładowanie odwraca reakcję ładowania, ładowanie zamienia…”)."
+ },
+ {
+  "key": "PL020-0088#81664d50",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL020-0115#f9a8b8b8",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL020-0126#b892d374",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL020-0144#9892428f",
+  "verdict": "FIX",
+  "note": "Cytaty 25C to lista odbiorników prądu, nie podział świateł; oprzeć na FAA-H-8083-31B sekcja „Exterior Lights” l. 30935–30937 (loc Chapter 9 — sprawdzić kotwicę), cytat „Position, anticollision, landing, and taxi lights are common”; usunąć wniosek o podziale zewn./wewn. z 25C."
+ },
+ {
+  "key": "PL025-0008#856ce842",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL025-0010#c76efaa6",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL021-0004#050d22b8",
+  "verdict": "DISPUTED",
+  "note": "Spór zasadny (organ TPNL vs art. 46 ust. 2 pkt 1; 21.B.326(a))."
+ },
+ {
+  "key": "PL021-0005#db08b410",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL021-0006#5cc0d41e",
+  "verdict": "PASS",
+  "note": "ok"
+ }
+]

@@ -95,6 +95,14 @@
   "textSha": "6d2f059b7b3725ce",
   "verdict": "PASS"
  },
+ "PL020-0018#a9e943ad": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "f3e5ee26a669c644",
+  "verdict": "PASS"
+ },
  "PL020-0026#2a2cd946": {
   "date": "2026-11-28",
   "note": "Cytaty dosłowne (Ch7); opcjonalnie: prawidłowa praca to umiarkowane wychylenie na plus, pełne = usterka regulatora.",
@@ -127,6 +135,22 @@
   "textSha": "aac30dbf1239bd10",
   "verdict": "PASS"
  },
+ "PL020-0066#41b2feb1": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "e949f8af2cf6f851",
+  "verdict": "PASS"
+ },
+ "PL020-0067#e859ff96": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "6ffb2710a3a9ac19",
+  "verdict": "PASS"
+ },
  "PL020-0069#9350164c": {
   "date": "2026-11-28",
   "note": "Cytaty dosłowne (Ch7); opcjonalnie lepszy pierwszy cytat (tekst główny, nie podpis rysunku).",
@@ -143,6 +167,22 @@
   "textSha": "065a28398e9b33b1",
   "verdict": "PASS"
  },
+ "PL020-0087#ac3cd549": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "69fa9d58052bbdc7",
+  "verdict": "PASS"
+ },
+ "PL020-0088#81664d50": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "a419d003638931a0",
+  "verdict": "PASS"
+ },
  "PL020-0099#905f653b": {
   "date": "2026-11-28",
   "note": "Editor: PASS.",
@@ -151,12 +191,36 @@
   "textSha": "1493833718414279",
   "verdict": "PASS"
  },
+ "PL020-0115#f9a8b8b8": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "6dcac8bdcf10f8e9",
+  "verdict": "PASS"
+ },
  "PL020-0117#7daf1805": {
   "date": "2026-11-28",
   "note": "Editor: PASS.",
   "portion": "P02",
   "round": 1,
   "textSha": "5e7e1852dbcc9f48",
+  "verdict": "PASS"
+ },
+ "PL020-0126#b892d374": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "8fcd6e0490f39634",
+  "verdict": "PASS"
+ },
+ "PL020-0144#9892428f": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "40c258175da6ae87",
   "verdict": "PASS"
  },
  "PL020-0168#a1f8a9ff": {
@@ -173,6 +237,30 @@
   "portion": "P02",
   "round": 1,
   "textSha": "0ba2981fed50c132",
+  "verdict": "PASS"
+ },
+ "PL020-0204#3abaf966": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "e70cdb43986d74d9",
+  "verdict": "PASS"
+ },
+ "PL020-0205#435874d4": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "f68194aeda85b718",
+  "verdict": "PASS"
+ },
+ "PL020-0206#7e89568c": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "3b0ca9c80d5d4c08",
   "verdict": "PASS"
  },
  "PL020-0207#40523598": {
@@ -215,6 +303,30 @@
   "textSha": "9ffd86460b745834",
   "verdict": "DISPUTED"
  },
+ "PL021-0004#050d22b8": {
+  "date": "2026-11-28",
+  "note": "Spór zasadny (organ TPNL vs art. 46 ust. 2 pkt 1; 21.B.326(a)).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "59ced208db8c65cc",
+  "verdict": "DISPUTED"
+ },
+ "PL021-0005#db08b410": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "5d12375b9185ad6f",
+  "verdict": "PASS"
+ },
+ "PL021-0006#5cc0d41e": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "252acffcafe3cfb6",
+  "verdict": "PASS"
+ },
  "PL025-0002#6bf060d0": {
   "date": "2026-11-28",
   "note": "Editor runda 2: PASS.",
@@ -253,6 +365,22 @@
   "portion": "P02",
   "round": 1,
   "textSha": "89a92258fe82e070",
+  "verdict": "PASS"
+ },
+ "PL025-0008#856ce842": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "6e74c5d6075eca30",
+  "verdict": "PASS"
+ },
+ "PL025-0010#c76efaa6": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d78b5a35ba977946",
   "verdict": "PASS"
  }
 }
