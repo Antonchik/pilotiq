@@ -9,6 +9,23 @@ void main() {
   final manifest = File('android/app/src/main/AndroidManifest.xml')
       .readAsStringSync();
 
+  group('notification icon', () {
+    test('is a monochrome vector used as the plugin default icon', () {
+      final icon = File('android/app/src/main/res/drawable/ic_stat_notification.xml')
+          .readAsStringSync();
+      final colors = RegExp(r'fillColor="(#[0-9A-Fa-f]+)"')
+          .allMatches(icon)
+          .map((m) => m.group(1)!.toUpperCase());
+      expect(colors, isNotEmpty);
+      expect(colors.toSet(), {'#FFFFFFFF'});
+      expect(
+        File('lib/src/notifications/local_notification_service.dart')
+            .readAsStringSync(),
+        contains("AndroidInitializationSettings('@drawable/ic_stat_notification')"),
+      );
+    });
+  });
+
   group('AndroidManifest.xml', () {
     test('declares the notification permissions', () {
       expect(manifest, contains('android.permission.POST_NOTIFICATIONS'));
