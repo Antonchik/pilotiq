@@ -139,7 +139,9 @@
         "pl": "Balony: planowanie i udźwig",
         "en": "Balloons: planning and lift"
       },
-      "sources": [],
+      "sources": [
+        "FAA-H-8083-11A"
+      ],
       "complete": false,
       "order": [
         "PL030-0227#f72d741d",
