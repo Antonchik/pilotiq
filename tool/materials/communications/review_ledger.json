@@ -215,6 +215,38 @@
   "textSha": "3831b5e736358698",
   "verdict": "PASS"
  },
+ "PL090-0044#45f3ebd5": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "b867d97d79d68b52",
+  "verdict": "PASS"
+ },
+ "PL090-0044#c6d7af97": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "b867d97d79d68b52",
+  "verdict": "PASS"
+ },
+ "PL090-0045#433733a8": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "9a83088e04299018",
+  "verdict": "PASS"
+ },
+ "PL090-0045#4ed1d5b5": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "1796b82a4beb3244",
+  "verdict": "PASS"
+ },
  "PL090-0046#d480ad09": {
   "date": "2026-11-27",
   "note": "Dodatek 3 pkt 2.5.3.2.1 Doc 4444 to objaśnienie przykładowej depeszy SPL, a nie przepis. Dosłownie nazywa jednak 121,5 MHz „międzynarodową częstotliwością niebezpieczeństwa”, a normatywne pkt 5.2.2.1.3 i 5.3.1.5 Zał. 10 potwierdzają rolę tej częstotliwości. Jako oparcie faktu nazewniczego jest to dopuszczalne. Nieobowiązkowo: zamiast „Zgodnie z dodatkiem 3 … jest” napisać „PANS-ATM (dodatek 3 pkt 2.5.3.2.1) nazywa 121,5 MHz…”. Można też dodać Zał. 10 pkt 5.3.2.1.1, Uwaga 1 a) („nasłuch na częstotliwości niebezpieczeństwa”), ale ekstraktor wrzucił tę Uwagę do kotwicy „5.3.2.1.1 lit. b”, a „lit. c” tej kotwicy to już c) Uwagi.",
@@ -239,6 +271,38 @@
   "textSha": "c2c886d0c000733f",
   "verdict": "PASS"
  },
+ "PL090-0048#4f414e81": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "4ff55ddfc767bfb1",
+  "verdict": "PASS"
+ },
+ "PL090-0048#9a4f0ff3": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "0c78eee8a576aee9",
+  "verdict": "PASS"
+ },
+ "PL090-0049#6b9f5dec": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "bda8a5099f8b8a62",
+  "verdict": "PASS"
+ },
+ "PL090-0049#7a9feedb": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "e9184869ce4bdf37",
+  "verdict": "PASS"
+ },
  "PL090-0050#02d2ac08": {
   "date": "2026-11-27",
   "note": "Definicja w pkt 1.7 wspiera klucz, a różnicę między „siecią radiotelefoniczną” a „organem ATS” uczciwie zaznaczono w nawiasie. Nieobowiązkowo: zamiast zdania o częstotliwości zapasowej dać pułapkę (123,450 MHz to Interpilot, 121,5 MHz to częstotliwość niebezpieczeństwa) z refs.",
@@ -255,12 +319,36 @@
   "textSha": "abead72af6df18c6",
   "verdict": "PASS"
  },
+ "PL090-0051#0164a0ff": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "816777fe7c24e636",
+  "verdict": "PASS"
+ },
+ "PL090-0051#1e24a6d2": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "431c88f008f08668",
+  "verdict": "PASS"
+ },
  "PL090-0052#f8fdac19": {
   "date": "2026-11-27",
   "note": "Pkt 5.2.1.7.3.2.6 (123,45 MHz) i 5.1.8.8 dosłownie wspierają klucz, przeliczenie na 123,450 jest poprawne. Nieobowiązkowo: według definicji w pkt 1.3 Interpilot służy głównie lotom poza zasięgiem naziemnych stacji VHF.",
   "portion": "P01",
   "round": 1,
   "textSha": "7c0f904e9d4e4ed0",
+  "verdict": "PASS"
+ },
+ "PL090-0053#3d1ff8ff": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "fc387c80e24fac94",
   "verdict": "PASS"
  },
  "PL090-0054#014a8d7b": {
@@ -285,6 +373,22 @@
   "portion": "P02",
   "round": 1,
   "textSha": "014313dced3bf816",
+  "verdict": "PASS"
+ },
+ "PL090-0056#2fc29c57": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d64a88361cfb97fc",
+  "verdict": "PASS"
+ },
+ "PL090-0056#88d211ba": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "81f0c64e6c337d49",
   "verdict": "PASS"
  },
  "PL090-0057#6c0e19ba": {
@@ -343,6 +447,14 @@
   "textSha": "f6bbf27a9910fa8f",
   "verdict": "PASS"
  },
+ "PL090-0069#a54ff98e": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "c8b7636723b1d7e5",
+  "verdict": "PASS"
+ },
  "PL090-0070#8f4c3b92": {
   "date": "2026-11-28",
   "note": "Editor.",
@@ -389,6 +501,30 @@
   "portion": "P02",
   "round": 1,
   "textSha": "736433dfdc988f25",
+  "verdict": "PASS"
+ },
+ "PL090-0076#a6b32238": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d52a5b943c45a83d",
+  "verdict": "PASS"
+ },
+ "PL090-0077#7449ef1e": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "33fe22e8e8f7b63d",
+  "verdict": "PASS"
+ },
+ "PL090-0077#c0a68876": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "f2ec786f3be3cb8a",
   "verdict": "PASS"
  }
 }
