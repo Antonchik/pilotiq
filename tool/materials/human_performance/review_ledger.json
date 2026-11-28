@@ -1,0 +1,50 @@
+{
+ "PL040-0002#b6a37b82": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "7ab9a6a058b9f41d",
+  "verdict": "PASS"
+ },
+ "PL040-0005#e129d5d5": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "7ab9a6a058b9f41d",
+  "verdict": "PASS"
+ },
+ "PL040-0008#c9adcfd9": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (11A Ch9, 25C Ch17); opcjonalnie „orzeczenie lekarskie (medical certificate)” i odpowiedź ULC w zdaniu 1.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "e7a0babe1928360a",
+  "verdict": "PASS"
+ },
+ "PL040-0009#6db3e0d4": {
+  "date": "2026-11-28",
+  "note": "Jak PL040-0008#c9adcfd9.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "e7a0babe1928360a",
+  "verdict": "PASS"
+ },
+ "PL040-0010#28db4f1f": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "a239ad82dea4ee62",
+  "verdict": "PASS"
+ },
+ "PL040-0025#05f19be9": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "b8e845b23491701d",
+  "verdict": "PASS"
+ }
+}
