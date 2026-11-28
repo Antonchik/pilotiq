@@ -190,6 +190,11 @@
 - [ ] В Xcode: Archive → Generate Privacy Report → отчёт сверен с `ios/Runner/PrivacyInfo.xcprivacy` и манифестами плагинов, включая RevenueCat и `objective_c.framework`. Манифест приложения объявляет «без отслеживания, данные не собираются»; у плагина `purchases_flutter` своего манифеста нет, его приносит нативный SDK RevenueCat. [ПРОВЕРИТЬ: согласуется ли итоговый отчёт с ответами в анкете App Privacy — см. раздел 8.2.]
 - [ ] В аккаунте разработчика Apple для App ID включена возможность In-App Purchase, а в App Store Connect действует соглашение Paid Applications. Отдельный файл entitlements для покупок не нужен.
 
+### 5.4. Apple Vision Pro
+
+- [x] *28.11.2026 владелец отключил доступность на Apple Vision Pro в App Store Connect (Pricing and Availability).*
+- [ ] В следующей сборке отключить и в коде: добавить в `ios/Runner.xcodeproj/project.pbxproj` для `Runner` параметр `SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO` (Debug, Release, Profile). [ПРОВЕРИТЬ: имя параметра в используемой версии Xcode; Xcode → Runner → General → Supported Destinations, пункт «Apple Vision (Designed for iPad)».]
+
 ## 6. RevenueCat и продукты в магазинах
 
 Без ключей RevenueCat приложение собирается и работает, но пэйвол показывает «Purchases are not available in this build of the app.» / «Zakupy nie są dostępne w tej wersji aplikacji.» (покупки недоступны в этой сборке). Все проверки покупок возможны только после настройки ниже.
