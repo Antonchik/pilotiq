@@ -95,7 +95,8 @@ PREMIUM
 • „Moje błędy”: ćwiczenie pytań, w których popełniono błąd.
 • Powtórki w odstępach dla pytań do powtórzenia.
 • Szczegółowa gotowość z każdego przedmiotu.
-• Objaśnienia do pytań i konspekty z prawa lotniczego (po polsku), z odwołaniami do przepisów. W darmowej wersji dostępna jest próbka.
+• Objaśnienia do pytań ze wszystkich dziewięciu przedmiotów (po polsku), z odwołaniami do źródeł, oraz konspekty z prawa lotniczego i meteorologii. W darmowej wersji dostępna jest próbka.
+• Pytania, do których nie ma jeszcze sprawdzonego objaśnienia, są oznaczone i uzupełniane w kolejnych wersjach.
 
 PLANY
 • Na zawsze: jednorazowa płatność, bez odnawiania.
@@ -133,7 +134,8 @@ PREMIUM
 • "My mistakes": practise the questions you answered wrongly.
 • Spaced repetition for questions due for review.
 • Detailed readiness for every subject.
-• Explanations for questions and study notes for air law (in Polish), with references to the regulations. A free sample is included.
+• Explanations for questions in all nine subjects (in Polish), with references to the sources, and study notes for air law and meteorology. A free sample is included.
+• Questions without a verified explanation yet are marked and are filled in in later versions.
 
 PLANS
 • Lifetime: one-time payment, no renewal.
@@ -161,7 +163,7 @@ Wersja 2.0:
 • Aktualna baza pytań ULC dla PPL(A), PPL(H), SPL i BPL.
 • Symulacje egzaminu dla każdego przedmiotu, historia podejść i orientacyjna gotowość.
 • Powtórki w odstępach i „Moje błędy”.
-• Objaśnienia i konspekty z prawa lotniczego (po polsku).
+• Objaśnienia do pytań ze wszystkich przedmiotów oraz konspekty z prawa lotniczego i meteorologii (po polsku).
 • Data egzaminu, dzienny cel, seria i przypomnienia.
 • Nowy sposób obsługi płatności: plany Na zawsze, 3 miesiące i 1 miesiąc.
 ```
@@ -173,9 +175,33 @@ Version 2.0:
 • Current ULC question bank for PPL(A), PPL(H), SPL and BPL.
 • Exam simulations for every subject, attempt history and approximate readiness.
 • Spaced repetition and "My mistakes".
-• Explanations and study notes for air law (in Polish).
+• Explanations for questions in all subjects, and study notes for air law and meteorology (in Polish).
 • Exam date, daily goal, streak and reminders.
 • New payment handling: Lifetime, 3-month and 1-month plans.
 ```
 *357 / 500*
 
+
+
+## Анкеты о данных (черновик ответов)
+
+Подготовлено по коду 28.11.2026; перед отправкой сверьте с политикой конфиденциальности и документацией RevenueCat. Аналитики, рекламы, сбора сбоев и входа в аккаунт в приложении нет (`pubspec.yaml`: только `purchases_flutter` ходит в сеть; прогресс хранится на устройстве в Hive).
+
+### Google Play: Data safety
+- Собирает или передаёт данные: **да** (покупки через RevenueCat).
+- Типы данных: история покупок и идентификатор пользователя (анонимный ID RevenueCat). Назначение: функциональность приложения (проверка Premium), не реклама, не аналитика. Данные шифруются при передаче. Пользователь может запросить удаление через владельца приложения (политика).
+- Данные не передаются для рекламы и не продаются. Местоположение, контакты, фото, аудио, файлы, сообщения, здоровье, финансовые данные (карты) приложение не получает.
+- [ПРОВЕРИТЬ: в документации RevenueCat (раздел Privacy / Data safety) точный список полей, которые SDK отправляет, включая IP-адрес и тип устройства, и отразить их.]
+- Права Android: `INTERNET`, `BILLING`, `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED`, `VIBRATE` — декларация по ним не требует сбора данных.
+
+### App Store: App Privacy
+- Tracking: **нет** (`NSPrivacyTracking` = false, домены слежения не заданы).
+- Данные, связанные с пользователем: Purchases (история покупок) и Identifiers (User ID), назначение — App Functionality. Не используются для слежения.
+- Остальные категории (контакты, местоположение, использование, диагностика, финансовая информация) — «не собираются».
+- [ПРОВЕРИТЬ: `ios/Runner/PrivacyInfo.xcprivacy` объявляет `NSPrivacyCollectedDataTypes` пустым; SDK RevenueCat несёт собственный манифест. Сверить анкету с отчётом Privacy Report из Xcode (раздел 5.3 чек-листа).]
+
+### Возрастной рейтинг и прочее
+- Контент: учебный, без насилия, азартных игр и пользовательского контента. Рейтинг 4+ / Everyone (ответы по анкете консоли).
+- Категория: Education.
+- Экспорт-шифрование (iOS): стандартное HTTPS; приложение не содержит собственной криптографии.
+- Политика конфиденциальности должна упоминать RevenueCat как обработчика данных о покупках (раздел 8.3 чек-листа) — это действие владельца.
