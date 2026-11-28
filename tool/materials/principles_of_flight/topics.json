@@ -7,7 +7,9 @@
         "en": "Atmosphere and airflow"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
@@ -81,7 +83,9 @@
         "en": "Airfoil, wing and aerodynamic forces"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
@@ -305,7 +309,9 @@
         "en": "Stall, spin and high-lift devices"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
@@ -350,7 +356,9 @@
         "en": "Static and dynamic stability"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
@@ -456,7 +464,9 @@
         "en": "Controls, ailerons and balancing"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
@@ -611,7 +621,9 @@
         "en": "Turns, load factor and characteristic speeds"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
@@ -654,7 +666,9 @@
         "en": "Performance, glide ratio and polar"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
@@ -681,7 +695,9 @@
         "en": "Propeller and powerplant"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
@@ -765,7 +781,10 @@
         "pl": "Balony: aerostatyka",
         "en": "Balloons: aerostatics"
       },
-      "sources": [],
+      "sources": [
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
+      ],
       "complete": false,
       "order": [
         "PL080-0677#d0734642",
@@ -795,7 +814,9 @@
         "en": "Basic physics and axes"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-H-8083-3C",
+        "US-NAVY-AERO-1960"
       ],
       "complete": false,
       "order": [
