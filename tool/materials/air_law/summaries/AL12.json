@@ -6,13 +6,20 @@
       "status": "verified",
       "heading": "Sygnały świetlne z lotniska",
       "body": [
-        "Tabela AP1-1 w pkt 3.1.1 dodatku 1 do rozporządzenia 923/2012 podaje sygnały świetlne kierowane z kontroli lotniska do statku powietrznego. Przy awarii łączności radiowej statek powietrzny w ruchu lotniskowym na lotnisku kontrolowanym śledzi instrukcje wydawane za pomocą sygnałów wzrokowych (SERA.14083 lit. c) ppkt 1). Pilot dowódca, który zauważył lub odebrał sygnał, podejmuje działania wynikające z jego znaczenia (SERA.3301 lit. a)). Ten sam sygnał znaczy co innego w locie i na ziemi:",
-        "- ciągłe zielone: w locie – zezwala się lądować; na ziemi – zezwala się startować;",
-        "- seria błysków zielonych: w locie – wracać do lądowania; na ziemi – zezwala się kołować;",
-        "- ciągłe czerwone: w locie – dać pierwszeństwo drogi innym statkom powietrznym i kontynuować krążenie; na ziemi – zatrzymać się;",
-        "- seria błysków czerwonych: w locie – lotnisko nie jest bezpieczne, nie lądować; na ziemi – kołować poza polem wzlotów będącym w użyciu;",
-        "- seria błysków białych: w locie – lądować na tym lotnisku i kołować do płyty postojowej; na ziemi – wracać do punktu wyjściowego na lotnisku.",
-        "Światło ciągłe i seria błysków tego samego koloru znaczą co innego: ciągłe zielone zezwala na lądowanie lub start, a błyski zielone każą wracać do lądowania albo zezwalają na kołowanie."
+        "Pkt 3.1.1 dodatku 1 do rozporządzenia 923/2012 podaje sygnały świetlne i pirotechniczne kierowane z kontroli lotniska do statku powietrznego. W razie awarii łączności radiowej statek powietrzny w ruchu lotniskowym na lotnisku kontrolowanym śledzi instrukcje wydawane sygnałami wzrokowymi (SERA.14083 lit. c) ppkt 1). Pilot dowódca, który zauważył lub odebrał sygnał, podejmuje działania wynikające z jego znaczenia (SERA.3301 lit. a)). Znaczenie zależy od tego, czy statek powietrzny jest w locie, czy na ziemi.",
+        "Statek powietrzny w locie:",
+        "- ciągłe zielone – zezwala się lądować;",
+        "- ciągłe czerwone – dać pierwszeństwo drogi innym statkom powietrznym i kontynuować krążenie;",
+        "- seria błysków zielonych – wracać do lądowania;",
+        "- seria błysków czerwonych – lotnisko nie jest bezpieczne, nie lądować;",
+        "- seria błysków białych – lądować na tym lotnisku i kołować do płyty postojowej;",
+        "- czerwone pirotechniczne – bez względu na jakiekolwiek poprzednie instrukcje na razie nie lądować.",
+        "Statek powietrzny na ziemi:",
+        "- ciągłe zielone – zezwolenie na start;",
+        "- ciągłe czerwone – zatrzymać się;",
+        "- seria błysków zielonych – zezwala się kołować;",
+        "- seria błysków czerwonych – kołować poza polem wzlotów będącym w użyciu;",
+        "- seria błysków białych – wracać do punktu wyjściowego na lotnisku."
       ],
       "refs": [
         {
@@ -44,6 +51,11 @@
           "src": "EU-923-2012",
           "loc": "dodatek 1 pkt 3.1.1",
           "quote": "Seria błysków białych\nLądować na tym lotnisku i kołować do płyty postojowej\nWracać do punktu wyjściowego na lotnisku"
+        },
+        {
+          "src": "EU-923-2012",
+          "loc": "dodatek 1 pkt 3.1.1",
+          "quote": "Czerwone pirotechniczne\nBez względu na jakiekolwiek poprzednie instrukcje na razie nie lądować"
         },
         {
           "src": "EU-923-2012",

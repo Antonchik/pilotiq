@@ -16,11 +16,11 @@
   "verdict": "PASS"
  },
  "PL020-0003#fe996417": {
-  "date": "2026-11-28",
-  "note": "Cytaty dosłowne (dodatek 1 pkt 3.1.1, tabela AP1-1); loc najwęższy.",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Sygnał zgodny z tabelą AP1-1; brak ślepego odwołania; cytaty dosłowne.",
+  "portion": "P01t",
   "round": 1,
-  "textSha": "49fb567327ab3af3",
+  "textSha": "c4a0ad11c2f10a98",
   "verdict": "PASS"
  },
  "PL020-0004#d6812622": {

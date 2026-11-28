@@ -768,11 +768,11 @@
   "verdict": "DISPUTED"
  },
  "AL11-3": {
-  "date": "2026-11-24",
-  "note": "FIX z rundy 1 wykonany: lista zawiera teraz 1250, 1450, 1550 i 1750 m; sprawdzone z dodatkiem 3 pkt 1.1 (poziomy VFR 1050/1350/1700/2000 m, IFR 1200/1500/1850 m) – żadna z tych wysokości nie występuje. Pozostała treść, refs (SERA.5005(g), ENR 1.2 pkt 10, dodatek 3 pkt 1.1, SERA.5005(f)) i disputeNote zgodne z korpusem; sekcja sporna, bo klucze serii przeczą warunkowi „powyżej 900 m nad terenem” lub dopuszczają kilka odpowiedzi.",
-  "portion": "P01",
-  "round": 2,
-  "textSha": "e6cf0c12c22b53ae",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
+  "round": 1,
+  "textSha": "441d474cd1962358",
   "verdict": "DISPUTED"
  },
  "AL11-4": {
@@ -784,17 +784,17 @@
   "verdict": "PASS"
  },
  "AL11-5": {
-  "date": "2026-11-25",
-  "note": "Tabela S5-1 (SERA.5001) sprawdzona: 8 km/1500 m/300 m od 3050 m AMSL, 5 km/1500 m/300 m poniżej, F i G na małych wysokościach 5 km, z dala od chmur i z widocznością ziemi; FL 100 przy niższej wysokości przejściowej; rachunek 1350−300=1050 m poprawny. „B–E” zamiast „A–E” dopuszczalne: w klasie A VFR niedozwolony (SERA.6001 lit. a) ppkt 1), a minima VMC w klasie A tabela nazywa tylko wskazówką. 197 słów (limit 200). Zgodne z 13 zweryfikowanymi wpisami P20 i z AL11-1…4.",
-  "portion": "K06",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
-  "textSha": "face873e4116f96f",
+  "textSha": "002d1508043326b1",
   "verdict": "PASS"
  },
  "AL11-6": {
-  "date": "2026-11-25",
-  "note": "Treść zgodna z SERA.5001 lit. a) ppkt 1–2 i lit. b) oraz § 7 pkt 1 rozporządzenia w sprawie przepisów ruchu lotniczego (dzień, klasa G, na i poniżej 900 m AMSL/300 m nad terenem, ≥1500 m; 800 m tylko śmigłowce). Zdanie sporne neutralne, disputeNote zgodny z disputed 0143#070f66d2 i 0519#295670a5 (odpowiedź „>5 km” zgodna z tabelą S5-1). Każdy pkt z disputeNote jest w refs.",
-  "portion": "K06",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
   "textSha": "2bad4416c113653a",
   "verdict": "DISPUTED"
@@ -816,19 +816,19 @@
   "verdict": "PASS"
  },
  "AL11-9": {
-  "date": "2026-11-25",
-  "note": "SERA.5005 lit. c) ppkt 3 (i)–(iii) i ppkt 5 (ii) sprawdzone: pułap ≥450 m, bez obniżenia widzialności z lit. a)/b), kontakt wzrokowy z ziemią w B–G, 300 m nad przeszkodą w promieniu 8 km. Zdanie sporne i disputeNote zgodne z disputed 0524#ae7ee2fc, neutralne. Drobna uwaga bez wymogu zmiany: AIP ENR 1.2 pkt 7 (iii) wymienia tylko klasy C, D i G, więc „te same wymagania” to uproszczenie; dopuszczalne.",
-  "portion": "K06",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
   "textSha": "0719c669b1131f44",
   "verdict": "DISPUTED"
  },
  "AL12-1": {
-  "date": "2026-11-25",
-  "note": "Zdanie o pytaniach ULC zastąpione treścią SERA.14083 lit. c) ppkt 1 (ref z cytatem zgodnym z korpusem), „Łatwo pomylić” zastąpione neutralnym sformułowaniem. Tabela AP1-1 bez zmian i poprawna. 199 słów; sekcja nadaje się jako bezpłatny przegląd.",
-  "portion": "K06",
+  "date": "2026-11-29",
+  "note": "Runda 2: poprawki wprowadzone, zgodne z tabelą AP1-1 i SERA.14083; 80–200 słów.",
+  "portion": "P20t",
   "round": 2,
-  "textSha": "52b6188381e88313",
+  "textSha": "8056b88cae039b16",
   "verdict": "PASS"
  },
  "AL12-2": {
@@ -1224,11 +1224,11 @@
   "verdict": "PASS"
  },
  "PL010-0003#feb9a6a3": {
-  "date": "2026-11-24",
-  "note": "Seria błysków czerwonych w locie = „Lotnisko nie jest bezpieczne, nie lądować” (AP1-1); SERA.3301(a) poprawnie zacytowany. Klucz zgodny z tabelą AP1-1 (dodatek 1 pkt 3.1.1 do 923/2012); cytaty dosłowne, lokator najwęższy (brak podkotwic tabeli). Tabela dotyczy sygnałów „Z kontroli lotniska”, a pytanie mówi o informatorze AFIS — brak przepisu w korpusie, który by AFIS tego zabraniał lub nadawał sygnałom inne znaczenie; SERA.3301(a) wiąże pilota znaczeniem sygnału z dodatku 1 bez względu na nadawcę. Klucz nie jest sprzeczny z normą, inna odpowiedź nie jest obronna → bez disputeNote. Literówki korpusu („tatku”) nie cytowane.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "8e0718d376e02524",
+  "textSha": "fd7721309905d5d3",
   "verdict": "PASS"
  },
  "PL010-0004#809f9cbb": {
@@ -1696,27 +1696,27 @@
   "verdict": "PASS"
  },
  "PL010-0052#1d7f97fc": {
-  "date": "2026-11-24",
-  "note": "Ciągłe zielone w locie = „Zezwala się lądować” (AP1-1). Wątpliwość: AFIS nie wydaje zezwoleń (SERA.8015 lit. eb) ppkt 5 — w kotwicach błędnie jako SERA.8015(e)(6)(iii) — oraz ATS.TR.125 lit. b) 2017/373 odróżniają „zezwolenie na lądowanie” od „informacji o dostępności drogi startowej do lądowania na lotniskach AFIS”), ale to niedokładność przesłanki pytania, nie sprzeczność klucza: jedynym sygnałem o znaczeniu „zezwala się lądować” jest ciągłe zielone, żadna inna odpowiedź nie jest obronna. Inaczej niż w P01 0438 (VFR w klasie A — przesłanka niemożliwa) → disputeNote niepotrzebny. Cytat „Zezwala się starować” to dosłowna literówka korpusu — dopuszczalne w quote; w text poprawnie nie powtórzona. Trap zgodny z tabelą.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "6f0b83ce99b7e373",
+  "textSha": "6a5b891c41a7ae42",
   "verdict": "PASS"
  },
  "PL010-0053#96adbe92": {
-  "date": "2026-11-24",
-  "note": "Seria błysków czerwonych w locie; pułapki (białe = lądować i kołować do płyty postojowej, ciągłe zielone = zezwolenie) zgodne z AP1-1 i odpowiadają dystraktorom. Klucz zgodny z tabelą AP1-1 (dodatek 1 pkt 3.1.1 do 923/2012); cytaty dosłowne, lokator najwęższy (brak podkotwic tabeli). Tabela dotyczy sygnałów „Z kontroli lotniska”, a pytanie mówi o informatorze AFIS — brak przepisu w korpusie, który by AFIS tego zabraniał lub nadawał sygnałom inne znaczenie; SERA.3301(a) wiąże pilota znaczeniem sygnału z dodatku 1 bez względu na nadawcę. Klucz nie jest sprzeczny z normą, inna odpowiedź nie jest obronna → bez disputeNote.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "7883db262915c817",
+  "textSha": "da99ecc0d5f06655",
   "verdict": "PASS"
  },
  "PL010-0054#578e8f54": {
-  "date": "2026-11-24",
-  "note": "Ciągłe zielone w locie = „Zezwala się lądować”; pułapka zgodna z AP1-1. Klucz zgodny z tabelą AP1-1 (dodatek 1 pkt 3.1.1 do 923/2012); cytaty dosłowne, lokator najwęższy (brak podkotwic tabeli). Tabela dotyczy sygnałów „Z kontroli lotniska”, a pytanie mówi o informatorze AFIS — brak przepisu w korpusie, który by AFIS tego zabraniał lub nadawał sygnałom inne znaczenie; SERA.3301(a) wiąże pilota znaczeniem sygnału z dodatku 1 bez względu na nadawcę. Klucz nie jest sprzeczny z normą, inna odpowiedź nie jest obronna → bez disputeNote.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "f21ac5d27dd21d03",
+  "textSha": "7ff9bc7e0c44b783",
   "verdict": "PASS"
  },
  "PL010-0056#00b19b3f": {
@@ -2656,67 +2656,67 @@
   "verdict": "DISPUTED"
  },
  "PL010-0144#8920eace": {
-  "date": "2026-11-24",
-  "note": "Nie sporne dzięki „tylko”: „z dala od chmur i z widocznością powierzchni ziemi” = tabela S5-1 (F G), a „tylko przy widzialności >5 km” jest fałszywe (dozwolone 5 km i zmniejszenie do 1500 m wg § 7). Pułapka 250 kt IAS = SERA.6001(a)(7).",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "33d5456bcdafe732",
+  "textSha": "f4bdc8ba69cd54c2",
   "verdict": "PASS"
  },
  "PL010-0146#8418c2c3": {
-  "date": "2026-11-24",
-  "note": "Klucz 300 m pionowo w klasie C poniżej FL 100 = tabela S5-1 (oba przedziały A–E/A–G), uwaga o FL 100 z tabeli. Tabela S5-1 (SERA.5001) zgodna z korpusem, lokatory i cytaty poprawne.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "c6381a0c90526c6c",
+  "textSha": "c5dd708d1eb6de2f",
   "verdict": "PASS"
  },
  "PL010-0147#bd2debc1": {
-  "date": "2026-11-24",
-  "note": "Klucz 1500 m poziomo = tabela S5-1. Tabela S5-1 (SERA.5001) zgodna z korpusem, lokatory i cytaty poprawne.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "40355325d9db6d1d",
+  "textSha": "1169fefa07717a80",
   "verdict": "PASS"
  },
  "PL010-0148#8bc50331": {
-  "date": "2026-11-24",
-  "note": "Klucz 5 km = tabela S5-1; pułapka 8 km (na i powyżej 3050 m AMSL) zgodna z tabelą. Tabela S5-1 (SERA.5001) zgodna z korpusem, lokatory i cytaty poprawne.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "6ad116c333525d72",
+  "textSha": "9d4061bb0830c21a",
   "verdict": "PASS"
  },
  "PL010-0150#9448007a": {
-  "date": "2026-11-24",
-  "note": "Klucz 300 m pionowo w klasie G powyżej 900 m AMSL/300 m AGL = wiersz A–G tabeli S5-1; pułapka „z dala od chmur” (F G na i poniżej) poprawna.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "6bd9909a2ffa92d4",
+  "textSha": "2e06573e93261d0e",
   "verdict": "PASS"
  },
  "PL010-0151#d4863966": {
-  "date": "2026-11-24",
-  "note": "Klucz 1500 m poziomo = wiersz A–G tabeli S5-1; pułapka poprawna.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "94949f65d032a1bb",
+  "textSha": "dbe617920e0964d3",
   "verdict": "PASS"
  },
  "PL010-0152#cdf8bd49": {
-  "date": "2026-11-24",
-  "note": "Klucz 5 km = wiersz A–G tabeli S5-1; pułapka 1500 m poparta § 7 (tylko na i poniżej 900 m AMSL/300 m AGL, w dzień).",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "53c4c455a2586ba1",
+  "textSha": "cb3e7fa709d8ff0f",
   "verdict": "PASS"
  },
  "PL010-0153#d39df1ba": {
-  "date": "2026-11-24",
-  "note": "Klucz 450 m (1500 ft) = SERA.5005(c)(3)(i) i ENR 1.2 pkt 7 3)(i); wyjątek (ii) poprawnie oddany; pułapka 300 m = (c)(5)(ii).",
-  "portion": "P20",
-  "round": 1,
-  "textSha": "8ccd53f0a46fa84f",
+  "date": "2026-11-29",
+  "note": "Runda 2: pułapka zgodna z SERA.5005(c)(5); nowy ref dosłowny.",
+  "portion": "P20t",
+  "round": 2,
+  "textSha": "5d997b25ac3af574",
   "verdict": "PASS"
  },
  "PL010-0154#be6d0021": {
@@ -2928,17 +2928,17 @@
   "verdict": "DISPUTED"
  },
  "PL010-0179#08a0068a": {
-  "date": "2026-11-24",
-  "note": "Seria błysków zielonych w locie = „Wracać do lądowania” = nakaz powrotu do lądowania; pułapka zgodna z tabelą. Klucz zgodny z tabelą AP1-1 (dodatek 1 pkt 3.1.1 do 923/2012); cytaty dosłowne, lokator najwęższy (brak podkotwic tabeli). Tabela dotyczy sygnałów „Z kontroli lotniska”, a pytanie mówi o informatorze AFIS — brak przepisu w korpusie, który by AFIS tego zabraniał lub nadawał sygnałom inne znaczenie; SERA.3301(a) wiąże pilota znaczeniem sygnału z dodatku 1 bez względu na nadawcę. Klucz nie jest sprzeczny z normą, inna odpowiedź nie jest obronna → bez disputeNote.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "296dedb297ef1f98",
+  "textSha": "4d173eef0a390564",
   "verdict": "PASS"
  },
  "PL010-0179#6b04ef69": {
-  "date": "2026-11-24",
-  "note": "sameAs poprawny: różnica tylko w literówce dystraktora („czerwony”/„czerwonych”), pytanie i klucz identyczne; pułapka oryginału nie dotyczy tego dystraktora.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
   "textSha": "bfd59b72d8771e6f",
   "verdict": "PASS"
@@ -2976,11 +2976,11 @@
   "verdict": "PASS"
  },
  "PL010-0187#d6728b02": {
-  "date": "2026-11-24",
-  "note": "Seria błysków zielonych w locie = „Wracać do lądowania”; pułapka (ciągłe zielone, seria czerwonych) zgodna z AP1-1. Sygnał nadany z miejsca kierowania lotami — zgodne z nagłówkiem tabeli.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "ab36bb6f7cf43a25",
+  "textSha": "7390042dc972cac9",
   "verdict": "PASS"
  },
  "PL010-0188#ad4d889e": {
@@ -3328,19 +3328,19 @@
   "verdict": "PASS"
  },
  "PL010-0222#fe56b5e8": {
-  "date": "2026-11-24",
-  "note": "Seria błysków białych w locie = „Lądować na tym lotnisku i kołować do płyty postojowej”; pułapka zgodna z tabelą. Klucz zgodny z tabelą AP1-1 (dodatek 1 pkt 3.1.1 do 923/2012); cytaty dosłowne, lokator najwęższy (brak podkotwic tabeli). Tabela dotyczy sygnałów „Z kontroli lotniska”, a pytanie mówi o informatorze AFIS — brak przepisu w korpusie, który by AFIS tego zabraniał lub nadawał sygnałom inne znaczenie; SERA.3301(a) wiąże pilota znaczeniem sygnału z dodatku 1 bez względu na nadawcę. Klucz nie jest sprzeczny z normą, inna odpowiedź nie jest obronna → bez disputeNote.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "349882028af6a489",
+  "textSha": "966c52aeff67fafa",
   "verdict": "PASS"
  },
  "PL010-0223#dfb21faf": {
-  "date": "2026-11-24",
-  "note": "Ciągłe czerwone w locie = „Dać pierwszeństwo drogi … i kontynuować krążenie”; pułapka zgodna. Klucz zgodny z tabelą AP1-1 (dodatek 1 pkt 3.1.1 do 923/2012); cytaty dosłowne, lokator najwęższy (brak podkotwic tabeli). Tabela dotyczy sygnałów „Z kontroli lotniska”, a pytanie mówi o informatorze AFIS — brak przepisu w korpusie, który by AFIS tego zabraniał lub nadawał sygnałom inne znaczenie; SERA.3301(a) wiąże pilota znaczeniem sygnału z dodatku 1 bez względu na nadawcę. Klucz nie jest sprzeczny z normą, inna odpowiedź nie jest obronna → bez disputeNote.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "80e00d104bdbd9b6",
+  "textSha": "f012b69a7265442b",
   "verdict": "PASS"
  },
  "PL010-0224#41c9ad34": {
@@ -4368,11 +4368,11 @@
   "verdict": "PASS"
  },
  "PL010-0350#1e07d083": {
-  "date": "2026-11-24",
-  "note": "Klucz 8 km na i powyżej 3050 m AMSL = tabela S5-1; pułapka 5 km poprawna.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "6aa1aa06d43ba981",
+  "textSha": "d8d400bb85717621",
   "verdict": "PASS"
  },
  "PL010-0352#a60b9a4c": {
@@ -4416,11 +4416,11 @@
   "verdict": "PASS"
  },
  "PL010-0355#3433e35e": {
-  "date": "2026-11-24",
-  "note": "Klucz 1500 m = wiersz A–G tabeli S5-1; 1350 m AMSL nad terenem 300 m = 1050 m AGL > 900 m, więc lot jest powyżej obu granic (900 m AMSL i 300 m AGL) – rachunek poprawny.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "4a25ca2d7d474c5a",
+  "textSha": "50ef30682f922d47",
   "verdict": "PASS"
  },
  "PL010-0356#5678e240": {
@@ -4688,19 +4688,19 @@
   "verdict": "PASS"
  },
  "PL010-0389#39c051b7": {
-  "date": "2026-11-24",
-  "note": "Seria błysków białych w locie; pułapka (ciągłe zielone / ciągłe czerwone) zgodna z AP1-1 i odpowiada dystraktorom.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "83dfc9e35c1b1946",
+  "textSha": "c017f12172477aaf",
   "verdict": "PASS"
  },
  "PL010-0390#e6e5f5fe": {
-  "date": "2026-11-24",
-  "note": "Ciągłe czerwone w locie; pułapka (seria czerwonych = nie lądować) zgodna z AP1-1.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "96cfd24fd74feec2",
+  "textSha": "1838fe3ddfe8fc3a",
   "verdict": "PASS"
  },
  "PL010-0392#5cb2858f": {
@@ -5176,11 +5176,11 @@
   "verdict": "PASS"
  },
  "PL010-0438#02c3f09c": {
-  "date": "2026-11-24",
-  "note": "Sporne: klucz 300 m AMSL dopuszczalny wg SERA.5005(g)/ENR 1.2 pkt 10 tylko przy nisko położonym terenie; granica 900 m liczona od ziemi, więc nad terenem >350 m także 1250 m AMSL nie wymaga poziomu z tabeli. Ten sam NUMER w innym wariancie ma klucz „wysokość względna 300 m” (0439#b05b7b8e). Rachunek w disputeNote sprawdzony.",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
-  "textSha": "52247b44eed2503a",
+  "textSha": "3aafae5a9159d674",
   "verdict": "DISPUTED"
  },
  "PL010-0438#79564ffc": {
@@ -5192,11 +5192,11 @@
   "verdict": "DISPUTED"
  },
  "PL010-0439#b05b7b8e": {
-  "date": "2026-11-24",
-  "note": "Nie sporne: 300 m AGL zawsze < 900 m nad terenem (SERA.5005(g), ENR 1.2 pkt 10), jedyna odpowiedź zgodna niezależnie od terenu. Pułapka sprawdzona z dodatkiem 3: poziomy VFR 1050/1350/1700/2000 m – 1250/1450/1750 nie występują.",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
-  "textSha": "dfdcac29cf03c5af",
+  "textSha": "4ab08d071c502e83",
   "verdict": "PASS"
  },
  "PL010-0439#cfb8f724": {
@@ -5208,11 +5208,11 @@
   "verdict": "PASS"
  },
  "PL010-0440#89ac2b47": {
-  "date": "2026-11-24",
-  "note": "Jak 0439#b05b7b8e; „powinien” oddane ostrożnie („jest zgodny z przepisami”) – przepis dopuszcza, nie nakazuje 300 m, ale wśród odpowiedzi tylko ta jest zgodna bez względu na teren, więc nie sporne.",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
-  "textSha": "1efd8d0db236d074",
+  "textSha": "f0705427eaaa4134",
   "verdict": "PASS"
  },
  "PL010-0440#c40de77d": {
@@ -5232,11 +5232,11 @@
   "verdict": "PASS"
  },
  "PL010-0441#b323e4a1": {
-  "date": "2026-11-24",
-  "note": "Sporne: 600 m AMSL (dystraktor) też jest < 900 m nad terenem, więc nie wymaga poziomu z tabeli; co więcej w PL010-1337#bbcc07b5 ULC uznaje właśnie 600 m AMSL za klucz. disputeNote trafny (przy warunku pytania o zachowaniu minimów).",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
-  "textSha": "f8ca94821ff6e00c",
+  "textSha": "9afaf6bd1cf42532",
   "verdict": "DISPUTED"
  },
  "PL010-0442#43e561f0": {
@@ -5248,19 +5248,19 @@
   "verdict": "PASS"
  },
  "PL010-0442#bcc6166e": {
-  "date": "2026-11-24",
-  "note": "Sporne: 300 i 500 m AMSL obie < 900 m nad terenem (SERA.5005(g)); różnica zależy tylko od wzniesienia terenu (SERA.5005(f)(2)). disputeNote poprawny.",
-  "portion": "P01",
-  "round": 1,
-  "textSha": "d3e824177ce41839",
+  "date": "2026-11-29",
+  "note": "Runda 2: disputeNote skrócony do <400 znaków (usunięto odsyłacz do konspektu i „rozporządzenia 923/2012”), zgodnie z poleceniem redaktora z rundy 1; spór zasadny.",
+  "portion": "P01t",
+  "round": 2,
+  "textSha": "78b3fccf97684da7",
   "verdict": "DISPUTED"
  },
  "PL010-0443#37e90a68": {
-  "date": "2026-11-24",
-  "note": "Sporne jak 0442#bcc6166e (dystraktor 150 m AMSL); disputeNote poprawny, punkty w refs.",
-  "portion": "P01",
-  "round": 1,
-  "textSha": "b7769ca550a20faa",
+  "date": "2026-11-29",
+  "note": "Runda 2: disputeNote skrócony do <400 znaków (usunięto odsyłacz do konspektu i „rozporządzenia 923/2012”), zgodnie z poleceniem redaktora z rundy 1; spór zasadny.",
+  "portion": "P01t",
+  "round": 2,
+  "textSha": "37892121116d9978",
   "verdict": "DISPUTED"
  },
  "PL010-0443#bdaa0840": {
@@ -5272,11 +5272,11 @@
   "verdict": "PASS"
  },
  "PL010-0444#85cd0b8b": {
-  "date": "2026-11-24",
-  "note": "Sporne jak 0442#bcc6166e (dystraktor 450 m AMSL); disputeNote poprawny.",
-  "portion": "P01",
-  "round": 1,
-  "textSha": "4e10756243657746",
+  "date": "2026-11-29",
+  "note": "Runda 2: disputeNote skrócony do <400 znaków (usunięto odsyłacz do konspektu i „rozporządzenia 923/2012”), zgodnie z poleceniem redaktora z rundy 1; spór zasadny.",
+  "portion": "P01t",
+  "round": 2,
+  "textSha": "510b1a7115f24687",
   "verdict": "DISPUTED"
  },
  "PL010-0444#e7118e07": {
@@ -5288,11 +5288,11 @@
   "verdict": "PASS"
  },
  "PL010-0445#6c38a9d5": {
-  "date": "2026-11-24",
-  "note": "Sporne: zależność od terenu jak 0438#02c3f09c, a „powinien” – przepis jedynie dopuszcza 300 m. Pułapka 1250/1450/1550 sprawdzona z dodatkiem 3.",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
-  "textSha": "578b43d151fd7b2e",
+  "textSha": "beab23c464c1ab41",
   "verdict": "DISPUTED"
  },
  "PL010-0445#b1f3de67": {
@@ -5312,11 +5312,11 @@
   "verdict": "PASS"
  },
  "PL010-0446#b66d2091": {
-  "date": "2026-11-24",
-  "note": "Sporne: warunek „powyżej 900 m nad terenem” + SERA.5005(g)/ENR 1.2 pkt 10 wymagają poziomu z dodatku 3; 300 m AMSL przeczy warunkowi, a 1250/1450/1550 nie są poziomami tabeli – żadna odpowiedź nie jest zgodna z przepisem.",
-  "portion": "P01",
-  "round": 1,
-  "textSha": "8101173697893a02",
+  "date": "2026-11-29",
+  "note": "Runda 2: disputeNote skrócony do <400 znaków (usunięto odsyłacz do konspektu i „rozporządzenia 923/2012”), zgodnie z poleceniem redaktora z rundy 1; spór zasadny.",
+  "portion": "P01t",
+  "round": 2,
+  "textSha": "f78716bc5c2ffe73",
   "verdict": "DISPUTED"
  },
  "PL010-0447#01d2fbb0": {
@@ -5328,9 +5328,9 @@
   "verdict": "PASS"
  },
  "PL010-0447#b66d2091": {
-  "date": "2026-11-24",
-  "note": "sameAs poprawny: identyczne pytanie i odpowiedzi jak 0446#b66d2091; status sporny dziedziczy po oryginale (PASS tylko potwierdza tożsamość).",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
   "textSha": "4e323cf68b3869fb",
   "verdict": "PASS"
@@ -5344,19 +5344,19 @@
   "verdict": "PASS"
  },
  "PL010-0448#b66d2091": {
-  "date": "2026-11-24",
-  "note": "sameAs poprawny: identyczne pytanie i odpowiedzi jak 0446#b66d2091; sporność dziedziczona po oryginale.",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
   "textSha": "4e323cf68b3869fb",
   "verdict": "PASS"
  },
  "PL010-0449#4fd0f873": {
-  "date": "2026-11-24",
-  "note": "Sporne jak 0446#b66d2091 (wariant „powinien”).",
-  "portion": "P01",
-  "round": 1,
-  "textSha": "8101173697893a02",
+  "date": "2026-11-29",
+  "note": "Runda 2: disputeNote skrócony do <400 znaków (usunięto odsyłacz do konspektu i „rozporządzenia 923/2012”), zgodnie z poleceniem redaktora z rundy 1; spór zasadny.",
+  "portion": "P01t",
+  "round": 2,
+  "textSha": "f78716bc5c2ffe73",
   "verdict": "DISPUTED"
  },
  "PL010-0449#e9d33179": {
@@ -5368,11 +5368,11 @@
   "verdict": "PASS"
  },
  "PL010-0450#1698d78b": {
-  "date": "2026-11-24",
-  "note": "Sporne jak 0446#b66d2091 (klasa G, warunek „powyżej 900 m nad terenem”).",
-  "portion": "P01",
-  "round": 1,
-  "textSha": "8101173697893a02",
+  "date": "2026-11-29",
+  "note": "Runda 2: disputeNote skrócony do <400 znaków (usunięto odsyłacz do konspektu i „rozporządzenia 923/2012”), zgodnie z poleceniem redaktora z rundy 1; spór zasadny.",
+  "portion": "P01t",
+  "round": 2,
+  "textSha": "f78716bc5c2ffe73",
   "verdict": "DISPUTED"
  },
  "PL010-0450#ea197bbb": {
@@ -5384,9 +5384,9 @@
   "verdict": "PASS"
  },
  "PL010-0451#1698d78b": {
-  "date": "2026-11-24",
-  "note": "sameAs poprawny: identyczne pytanie i odpowiedzi jak 0450#1698d78b; sporność dziedziczona po oryginale.",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
   "textSha": "1453ad9b1dc8dac0",
   "verdict": "PASS"
@@ -5408,11 +5408,11 @@
   "verdict": "DISPUTED"
  },
  "PL010-0452#fb09d002": {
-  "date": "2026-11-24",
-  "note": "Sporne jak 0446#b66d2091: przy „powyżej 900 m nad terenem” 300 m AMSL przeczy warunkowi, 1250/1450/1550 nie są poziomami z dodatku 3. Brak w pytaniu zastrzeżenia o minimach nie zmienia oceny.",
-  "portion": "P01",
-  "round": 1,
-  "textSha": "8101173697893a02",
+  "date": "2026-11-29",
+  "note": "Runda 2: disputeNote skrócony do <400 znaków (usunięto odsyłacz do konspektu i „rozporządzenia 923/2012”), zgodnie z poleceniem redaktora z rundy 1; spór zasadny.",
+  "portion": "P01t",
+  "round": 2,
+  "textSha": "f78716bc5c2ffe73",
   "verdict": "DISPUTED"
  },
  "PL010-0454#cfe42ec0": {
@@ -5960,11 +5960,11 @@
   "verdict": "PASS"
  },
  "PL010-0514#5de0da8e": {
-  "date": "2026-11-24",
-  "note": "Klucz 1,5 km = SERA.5010(b)(2) i ENR 1.2 pkt 14 b) 2); „wyłącznie w ciągu dnia” z AIP (SERA.5010(a) z zastrzeżeniem organu) – zgodnie z cytowanym AIP. Pułapka 5 km z tabeli S5-1.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "097a21ccb7951505",
+  "textSha": "f8db35f36ecaae71",
   "verdict": "PASS"
  },
  "PL010-0515#091b6d5e": {
@@ -5992,11 +5992,11 @@
   "verdict": "PASS"
  },
  "PL010-0520#010a0ea1": {
-  "date": "2026-11-24",
-  "note": "Klucz 300 m pionowo na i powyżej 3050 m AMSL = tabela S5-1; uwaga o FL 100 poprawna.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "6b54ef225f0da594",
+  "textSha": "913c78bcb712ce97",
   "verdict": "PASS"
  },
  "PL010-0521#52863112": {
@@ -6008,11 +6008,11 @@
   "verdict": "PASS"
  },
  "PL010-0522#5f4bec9a": {
-  "date": "2026-11-24",
-  "note": "Klucz 1500 m poziomo na i powyżej 3050 m AMSL = tabela S5-1.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "2d06736ff5e57553",
+  "textSha": "2e9d327c660b2014",
   "verdict": "PASS"
  },
  "PL010-0523#86288683": {
@@ -6024,11 +6024,11 @@
   "verdict": "PASS"
  },
  "PL010-0524#ae7ee2fc": {
-  "date": "2026-11-24",
-  "note": "Runda 2: „co odpowiada” zmienione na „na tym opiera się klucz ULC”; disputeNote (tabela S5-1 przez SERA.5005(c)(3): „z dala od chmur” tylko F/G nisko, C/D 1500 m/300 m, brak „świateł w terenie”) zgodny z korpusem, punkty w refs, 400 znaków (na granicy limitu).",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Spór nadal zasadny; formuła o kluczu obecna.",
+  "portion": "P20t",
   "round": 2,
-  "textSha": "7f2204bfa8df8489",
+  "textSha": "cc1aef74a0e172b8",
   "verdict": "DISPUTED"
  },
  "PL010-0525#0fd8d734": {
@@ -6376,43 +6376,43 @@
   "verdict": "PASS"
  },
  "PL010-0566#60598c74": {
-  "date": "2026-11-24",
-  "note": "Ciągłe czerwone na ziemi = „Zatrzymać się”; pułapka (seria czerwonych = kołować poza polem wzlotów) zgodna z AP1-1.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "f2dc3dcf98fcd9ef",
+  "textSha": "1b961886d236eb3e",
   "verdict": "PASS"
  },
  "PL010-0567#e7947d9e": {
-  "date": "2026-11-24",
-  "note": "Seria błysków czerwonych na ziemi = „Kołować poza polem wzlotów będącym w użyciu”; pułapka zgodna z AP1-1.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "ab344e576d54d67f",
+  "textSha": "b4519c66192dcf23",
   "verdict": "PASS"
  },
  "PL010-0568#cb6d47cf": {
-  "date": "2026-11-24",
-  "note": "Seria błysków białych na ziemi = „Wracać do punktu wyjściowego na lotnisku”; pułapka zgodna.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "cae685342aa7f20f",
+  "textSha": "f50642d200050549",
   "verdict": "PASS"
  },
  "PL010-0569#f8093bce": {
-  "date": "2026-11-24",
-  "note": "Seria błysków zielonych na ziemi = „Zezwala się kołować”; ciągłe zielone na ziemi = start (cytat z literówką korpusu „starować” — dosłownie, w text poprawnie „zezwolenie na start”).",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "080ab73e0079fc45",
+  "textSha": "d3e43ef4f3e9abf8",
   "verdict": "PASS"
  },
  "PL010-0570#b0141dfb": {
-  "date": "2026-11-24",
-  "note": "Ciągłe zielone na ziemi = zezwolenie na start (w korpusie literówka „starować”, cytat dosłowny, text słusznie omija literówkę); pułapka zgodna.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "d50af10c80d6ce84",
+  "textSha": "d1c3c37620d3b64f",
   "verdict": "PASS"
  },
  "PL010-0571#387ff122": {
@@ -6536,43 +6536,43 @@
   "verdict": "PASS"
  },
  "PL010-0584#69c9bb65": {
-  "date": "2026-11-24",
-  "note": "Seria błysków białych na ziemi = „Wracać do punktu wyjściowego”; pułapka (ciągłe czerwone = zatrzymać się, seria zielonych = kołować) zgodna i trafia w dystraktory.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "88d3939b6e4519c8",
+  "textSha": "f7118f5356d9cae7",
   "verdict": "PASS"
  },
  "PL010-0585#6296f1d5": {
-  "date": "2026-11-24",
-  "note": "Seria błysków czerwonych na ziemi = „Kołować poza polem wzlotów będącym w użyciu” (klucz ma „w użytku” zamiast „w użyciu” — to samo znaczenie). Pułapka o płycie postojowej (tylko seria białych w locie) zgodna z całą tabelą AP1-1.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "8cb8cab9ad43e57e",
+  "textSha": "a3ffc1eaa6c07286",
   "verdict": "PASS"
  },
  "PL010-0586#2b24784c": {
-  "date": "2026-11-24",
-  "note": "Seria błysków zielonych na ziemi = „Zezwala się kołować”; pułapka zgodna.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "9934fd5521847b6c",
+  "textSha": "f3f20e58ccc3f869",
   "verdict": "PASS"
  },
  "PL010-0587#fe996417": {
-  "date": "2026-11-24",
-  "note": "Ciągłe czerwone na ziemi = „Zatrzymać się”; pułapka zgodna.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "0c9e0f51a62d4eb5",
+  "textSha": "74ca4c0a9d6d799a",
   "verdict": "PASS"
  },
  "PL010-0588#767cc98c": {
-  "date": "2026-11-24",
-  "note": "Ciągłe zielone na ziemi = start; pułapka (seria białych = powrót do punktu wyjściowego) zgodna.",
-  "portion": "P21",
+  "date": "2026-11-29",
+  "note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne.",
+  "portion": "P21t",
   "round": 1,
-  "textSha": "6158427c5328714d",
+  "textSha": "88417964d89a41eb",
   "verdict": "PASS"
  },
  "PL010-0589#c67cd8d3": {
@@ -6656,19 +6656,19 @@
   "verdict": "PASS"
  },
  "PL010-0597#77740433": {
-  "date": "2026-11-24",
-  "note": "Klucz 300 m pionowo = wiersz A–G tabeli S5-1; rachunek 1050 m AGL poprawny; pułapka poprawna.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "cb1ea6ee1be1a5d3",
+  "textSha": "d0cece7cb9048a7c",
   "verdict": "PASS"
  },
  "PL010-0598#43478e3d": {
-  "date": "2026-11-24",
-  "note": "Klucz 5 km = wiersz A–G tabeli S5-1; pułapka 8 km poprawna.",
-  "portion": "P20",
+  "date": "2026-11-29",
+  "note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne.",
+  "portion": "P20t",
   "round": 1,
-  "textSha": "6f6a9a6a728f0882",
+  "textSha": "748a9631886ab43b",
   "verdict": "PASS"
  },
  "PL010-0599#83afc9ca": {
@@ -6904,11 +6904,11 @@
   "verdict": "PASS"
  },
  "PL010-1337#bbcc07b5": {
-  "date": "2026-11-24",
-  "note": "Sporne: klucz 600 m AMSL dopuszczalny tylko nad nisko położonym terenem; nad terenem >350 m 1250 m AMSL też jest < 900 m AGL. Sprzeczność z 0441#b323e4a1 (tam 600 m AMSL jest dystraktorem) potwierdza sporność.",
-  "portion": "P01",
+  "date": "2026-11-29",
+  "note": "Wartości z tabeli poprawne; bez uwag blokujących.",
+  "portion": "P01t",
   "round": 1,
-  "textSha": "64a28c497b9552d4",
+  "textSha": "5b86e11f04d599cc",
   "verdict": "DISPUTED"
  },
  "PL010-1532#90cd052e": {
