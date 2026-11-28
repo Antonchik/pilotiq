@@ -1,0 +1,62 @@
+[
+ {
+  "key": "PL070-0025#55def041",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0028#9e1698e5",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0075#b4d5dc8c",
+  "verdict": "FIX",
+  "note": "Pytanie o pilota: CAT.OP.MPA.225(a)(2) i NCO.GEN.105(f)(1) przeczą kluczowi (pas przez cały lot) — dodać disputeNote wg §4 i NCO.GEN.105(f)(1) do refs; tekst wyjaśnia klucz wg (a)(1); sprawdzić §8."
+ },
+ {
+  "key": "PL070-0109#78d53070",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0117#452e3e39",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0118#2891822b",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0038#04bb179f",
+  "verdict": "FIX",
+  "note": "Klucz SPL: Part-NCO nie obejmuje szybowców — dodać SAO.GEN.130(b) (2018/1976) i oznaczyć NCO.GEN.105(a)(2) jako przepis dla samolotów/śmigłowców."
+ },
+ {
+  "key": "PL070-0048#683da903",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0052#fb312950",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0025#627b8b92",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0028#fb537884",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0038#742ee4e6",
+  "verdict": "FIX",
+  "note": "sameAs."
+ }
+]
