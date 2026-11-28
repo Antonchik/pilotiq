@@ -8,7 +8,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-30B"
+        "FAA-H-8083-30B",
+        "FAA-H-8083-31B"
       ],
       "complete": false,
       "order": [
@@ -76,7 +77,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-30B"
+        "FAA-H-8083-30B",
+        "FAA-H-8083-31B"
       ],
       "complete": false,
       "order": [
@@ -96,7 +98,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-30B"
+        "FAA-H-8083-30B",
+        "FAA-H-8083-32B"
       ],
       "complete": false,
       "order": [
@@ -171,7 +174,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-30B"
+        "FAA-H-8083-30B",
+        "FAA-H-8083-32B"
       ],
       "complete": false,
       "order": [
@@ -195,7 +199,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-30B"
+        "FAA-H-8083-30B",
+        "FAA-H-8083-31B"
       ],
       "complete": false,
       "order": [
@@ -232,7 +237,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-30B"
+        "FAA-H-8083-30B",
+        "FAA-H-8083-31B"
       ],
       "complete": false,
       "order": [
@@ -257,7 +263,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-30B"
+        "FAA-H-8083-30B",
+        "FAA-H-8083-31B"
       ],
       "complete": false,
       "order": [
@@ -389,7 +396,9 @@
         "pl": "Balony",
         "en": "Balloons"
       },
-      "sources": [],
+      "sources": [
+        "FAA-H-8083-11A"
+      ],
       "complete": false,
       "order": [
         "PL024-0001#c4c1ccc5",
@@ -430,12 +439,13 @@
         "pl": "Śmigłowce",
         "en": "Helicopters"
       },
-      "sources": [],
+      "sources": [
+        "FAA-H-8083-21B"
+      ],
       "complete": false,
       "order": [
         "PL021-0001#54303ebc",
         "PL021-0002#38f6b605",
-        "PL021-0003#e86f50c2",
         "PL021-0004#050d22b8",
         "PL021-0005#db08b410",
         "PL021-0006#5cc0d41e",
@@ -454,7 +464,8 @@
         "PL021-0019#b8394b96",
         "PL021-0020#a834b3c2",
         "PL021-0021#d2e2b996",
-        "PL021-0022#88e4a508"
+        "PL021-0022#88e4a508",
+        "PL021-0003#e86f50c2"
       ]
     },
     {
@@ -471,9 +482,9 @@
       "order": [
         "PL020-0013#ea8cfd8d",
         "PL020-0220#8f4a9bdf",
-        "PL020-0230#9a4c9ed1",
         "PL020-0239#093274ac",
-        "PL020-0207#40523598"
+        "PL020-0207#40523598",
+        "PL020-0230#9a4c9ed1"
       ]
     }
   ]

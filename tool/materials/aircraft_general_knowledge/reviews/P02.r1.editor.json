@@ -1,0 +1,97 @@
+[
+ {
+  "key": "PL020-0012#fd00beba",
+  "verdict": "FIX",
+  "note": "Klapka odciążająca = balance tab (nie trymer): oprzeć na FAA-H-8083-31B Chapter 1 l. 1193 „Balance tabs Reduces the force needed to move a primary control surface.” i l. 1317–1321; pułapka: wyważenie samolotu to zadanie trymera."
+ },
+ {
+  "key": "PL020-0168#a1f8a9ff",
+  "verdict": "FIX",
+  "note": "Logika: zakładanie włączonego zapłonu bierze się z możliwości uszkodzonego wyłącznika (l. 898–901), a nie z zasady zwarcia do masy; oprzeć zdanie 1 na procedurze „Fuel on, switch off, throttle closed, brakes on” (l. 888, 890)."
+ },
+ {
+  "key": "PL020-0239#093274ac",
+  "verdict": "FIX",
+  "note": "BŁĄD KLUCZA: klucz ULC to pierwsza odpowiedź („Może wykonywać obsługę techniczną łącznie z usuwaniem usterek, gdy posiada licencję mechanika obsługi”); tekst i disputeNote omawiają drugą. Napisać od nowa na podstawie przepisów z EU-1321-2014 (np. uprawnienia personelu poświadczającego); M.A.803/ML.A.803 tylko jako pułapka lub podstawa sporu."
+ },
+ {
+  "key": "PL020-0014#f98e40dc",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0015#98bbcafa",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0197#27d469e8",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0215#bffa551b",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0057#3ee01b38",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0117#7daf1805",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0085#cd13b8fb",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0099#905f653b",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0047#a6c4b098",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0007#3fa1a8b6",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL020-0008#d39a5eb8",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL025-0005#4974c7df",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL025-0006#8665aa84",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL025-0007#c3c008e4",
+  "verdict": "PASS",
+  "note": "Editor: PASS."
+ },
+ {
+  "key": "PL021-0003#e86f50c2",
+  "verdict": "DISPUTED",
+  "note": "Spór zasadny (21.A.181(a) czas nieokreślony vs art. 49 ust. 2; disputeNote zgodny z §4)."
+ },
+ {
+  "key": "PL020-0230#9a4c9ed1",
+  "verdict": "DISPUTED",
+  "note": "Spór zasadny, jak PL021-0003."
+ }
+]
