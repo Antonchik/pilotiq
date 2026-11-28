@@ -9,7 +9,8 @@
       "sources": [
         "FAA-H-8083-25C",
         "FAA-H-8083-11A",
-        "FAA-CAMI-BROCHURES"
+        "FAA-CAMI-BROCHURES",
+        "NASA-SP-3006-BIOASTRO"
       ],
       "complete": false,
       "order": [
@@ -125,7 +126,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-CAMI-BROCHURES"
+        "FAA-CAMI-BROCHURES",
+        "NASA-SP-3006-BIOASTRO"
       ],
       "complete": false,
       "order": [
@@ -243,7 +245,8 @@
       "sources": [
         "FAA-H-8083-25C",
         "FAA-H-8083-13A",
-        "FAA-CAMI-BROCHURES"
+        "FAA-CAMI-BROCHURES",
+        "NASA-SP-3006-BIOASTRO"
       ],
       "complete": false,
       "order": [
@@ -334,7 +337,8 @@
         "FAA-H-8083-25C",
         "FAA-H-8083-13A",
         "FAA-H-8083-9B",
-        "FAA-CAMI-BROCHURES"
+        "FAA-CAMI-BROCHURES",
+        "NASA-SP-3006-BIOASTRO"
       ],
       "complete": false,
       "order": [
@@ -414,7 +418,8 @@
       "sources": [
         "FAA-H-8083-25C",
         "PL-ROZP-BADANIA-LEKARSKIE-2020",
-        "FAA-CAMI-BROCHURES"
+        "FAA-CAMI-BROCHURES",
+        "NASA-SP-3006-BIOASTRO"
       ],
       "complete": false,
       "order": [
@@ -702,7 +707,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-CAMI-BROCHURES"
+        "FAA-CAMI-BROCHURES",
+        "NASA-SP-3006-BIOASTRO"
       ],
       "complete": false,
       "order": [

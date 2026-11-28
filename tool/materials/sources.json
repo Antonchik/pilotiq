@@ -3328,5 +3328,44 @@
     "sha256": "8764b2ee39f1834a5c4556af4a2fa40a93e481d127877154f63f7870fb00b0e9",
     "bytes": 18885112,
     "fetched": "2026-11-28"
+  },
+  {
+    "id": "NASA-SP-3006-BIOASTRO",
+    "title_pl": "NASA SP-3006 Bioastronautics Data Book, 2. wyd. (1973): fizjologia, wzrok, słuch, przeciążenia, termoregulacja",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://archive.org/details/NASA_NTRS_Archive_19730006364",
+    "format": "pdf",
+    "version": "NASA SP-3006, Bioastronautics Data Book, 2nd ed., 1973; kopia z NTRS/archive.org, warstwa tekstowa OCR (z błędami), pobrano 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Publikacja NASA (rząd USA), publiczna domena; angielski tekst z OCR zawierającym błędy (sklejone wyrazy). Cytujemy tylko fragmenty angielskie; objaśnienia po polsku własnymi słowami. Dane z lat 70. — traktować ostrożnie.",
+    "fetch": {
+      "mode": "manual",
+      "dir": "US-GOV-MANUALS",
+      "files": [
+        {
+          "section": "NASA SP-3006 Bioastronautics Data Book",
+          "file": "nasa-bioastronautics-data-book-1973.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 11,
+          "sha256": "31e08f0ec6d50be3fde2329f0bc33b6ae458892ab7b47f5ff5bb25db81f3b448",
+          "bytes": 34683436
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "0d80addcdb20897cb629552bfa662e1fb64e9c11f6523283edb6b71373ab2be5",
+    "bytes": 34683436,
+    "fetched": "2026-11-28"
   }
 ]
