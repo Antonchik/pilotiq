@@ -2579,7 +2579,19 @@ def faa_hb_lines(path, cfg):
     return lines
 
 
-_OWNER_PROFILES = {"faa-hb": faa_hb_lines, "faa-ac": faa_ac_lines, "icao7300": icao7300_lines, "icao4444": icao4444_lines, "itu-rr": itu_lines, "ulc-annex": ulc_annex_lines,
+def faa_leaflet_lines(path, cfg):
+    """One FAA leaflet (a CAMI brochure): the whole text after a line "Brochure: <name>"."""
+    import pdfplumber
+
+    lines = ["Brochure: %s" % cfg["name"]]
+    with pdfplumber.open(path) as pdf:
+        for page in pdf.pages:
+            lines.extend(plain_page_rows([clean_line(r) for r in faa_hb_page_rows(page.extract_words(), page.width)], [], []))
+            page.flush_cache()
+    return lines
+
+
+_OWNER_PROFILES = {"faa-leaflet": faa_leaflet_lines, "faa-hb": faa_hb_lines, "faa-ac": faa_ac_lines, "icao7300": icao7300_lines, "icao4444": icao4444_lines, "itu-rr": itu_lines, "ulc-annex": ulc_annex_lines,
                    "ulc-pans": ulc_pans_lines, "ulc-plain": ulc_plain_lines,
                    "konwencja-isap": konwencja_lines, "nota-mp": konwencja_lines}
 
@@ -2587,11 +2599,14 @@ _OWNER_PROFILES = {"faa-hb": faa_hb_lines, "faa-ac": faa_ac_lines, "icao7300": i
 def build_owner_corpus(src, sources_dir):
     base = os.path.join(sources_dir, src["fetch"].get("dir", src["id"]))
     f = src["fetch"]["files"][0]
-    path = os.path.join(base, f["file"])
-    if not os.path.exists(path):
-        raise ExtractError("%s: %s not found (place it into %s)" % (src["id"], f["file"], base))
-    lines = clean_lines(_OWNER_PROFILES[f["profile"]](path, f))
-    return "\n".join(lines) + "\n", f
+    lines = []
+    # leaflets: every file of the source is one brochure, joined into one corpus
+    for g in (src["fetch"]["files"] if f["profile"] == "faa-leaflet" else [f]):
+        path = os.path.join(base, g["file"])
+        if not os.path.exists(path):
+            raise ExtractError("%s: %s not found (place it into %s)" % (src["id"], g["file"], base))
+        lines += _OWNER_PROFILES[g["profile"]](path, g)
+    return "\n".join(clean_lines(lines)) + "\n", f
 
 
 def owner_anchors(text, cfg):
@@ -2700,6 +2715,14 @@ def owner_anchors(text, cfg):
                 if sp.level >= len(parts) and sp.end is None:
                     sp.end = start
             add("pkt " + mp.group(1), start, len(parts))
+    elif prof == "faa-leaflet":
+        for start, line in rows:
+            ml = re.match(r"^Brochure: (\S.*)$", line)
+            if ml:
+                for sp in spans:
+                    if sp.end is None:
+                        sp.end = start
+                add("Brochure " + ml.group(1), start, 1)
     elif prof == "faa-hb":
         for start, line in rows:
             mh = re.match(r"^(?:Chapter (\d+)(?:, Section I|: .+)?|Appendix ([A-Z]))$", line)

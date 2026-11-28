@@ -1613,6 +1613,16 @@ class ReviewSrc2R1Test(unittest.TestCase):
         self.assertIn("More text", text[slice(*a["Chapter 1"])])
         self.assertNotIn("Text two", text[slice(*a["Chapter 1"])])
 
+    def test_faa_leaflets_are_one_anchor_each(self):
+        text = "Brochure: Hypoxia\nWhat is hypoxia.\nBrochure: Vision\nEyes see.\n"
+        a = ec.owner_anchors(text, {"profile": "faa-leaflet"})
+        self.assertEqual(["Brochure Hypoxia", "Brochure Vision"], list(a))
+        self.assertIn("What is hypoxia", text[slice(*a["Brochure Hypoxia"])])
+        self.assertNotIn("Eyes see", text[slice(*a["Brochure Hypoxia"])])
+        import materials as m
+        self.assertTrue(m.loc_valid("faa", "Brochure Hypoxia"))
+        self.assertFalse(m.loc_valid("faa", "Brochure"))
+
     def test_faa_handbook_two_column_page_is_read_column_by_column(self):
         words = [dict(text="L1", x0=10, x1=40, top=10, bottom=20), dict(text="R1", x0=110, x1=140, top=10, bottom=20),
                  dict(text="L2", x0=10, x1=40, top=30, bottom=40), dict(text="R2", x0=110, x1=140, top=30, bottom=40)]
