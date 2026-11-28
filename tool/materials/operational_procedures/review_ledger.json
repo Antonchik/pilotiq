@@ -87,12 +87,68 @@
   "textSha": "13da1cc00e9e7208",
   "verdict": "PASS"
  },
+ "PL070-0008#71855893": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "25c3c71ced84b7b6",
+  "verdict": "PASS"
+ },
+ "PL070-0008#d6fc76fc": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "154516623726cb67",
+  "verdict": "PASS"
+ },
+ "PL070-0009#14528711": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f9f1b33527b654e4",
+  "verdict": "DISPUTED"
+ },
+ "PL070-0009#512d95b7": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "88668f45dbdfe150",
+  "verdict": "DISPUTED"
+ },
+ "PL070-0010#bb4e9c62": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "875ebf9fc6fb45bd",
+  "verdict": "PASS"
+ },
+ "PL070-0010#d5d0f392": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "8595e40188760823",
+  "verdict": "PASS"
+ },
  "PL070-0016#d3f2ca9f": {
   "date": "2026-11-27",
   "note": "Pkt NCO.GEN.105(a)(8) dosłownie mówi o odnotowywaniu usterek „w dzienniku technicznym statku powietrznego lub dzienniku podróży”, więc klucz jest rozpoznawalny, a zdanie o dystraktorach wynika z tego punktu.",
   "portion": "P01",
   "round": 1,
   "textSha": "68e9123fcddb4d79",
+  "verdict": "PASS"
+ },
+ "PL070-0017#22c8deb8": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "0f4e3e9ea67aaba2",
   "verdict": "PASS"
  },
  "PL070-0018#2466e740": {
@@ -125,6 +181,38 @@
   "portion": "P01",
   "round": 1,
   "textSha": "fd08a3106fdb5554",
+  "verdict": "PASS"
+ },
+ "PL070-0035#f368e5d5": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "18ce52d1a8d18c16",
+  "verdict": "PASS"
+ },
+ "PL070-0036#55f8642e": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "ea7342f78593045f",
+  "verdict": "PASS"
+ },
+ "PL070-0036#a74def59": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "1e5fd1788e6c43c5",
+  "verdict": "PASS"
+ },
+ "PL070-0042#06179f71": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "04245c403033fc00",
   "verdict": "PASS"
  },
  "PL070-0043#070bf08f": {
@@ -205,6 +293,14 @@
   "portion": "P01",
   "round": 1,
   "textSha": "d2d4fd3bf9fdb458",
+  "verdict": "PASS"
+ },
+ "PL100-0061#fd7739ec": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "6c7867ebe5a7856d",
   "verdict": "PASS"
  }
 }
