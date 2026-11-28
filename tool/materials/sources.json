@@ -2776,5 +2776,203 @@
     "sha256": "190630221e5207888d136942270145bbcc87e037159931a66528195863c20b82",
     "bytes": 49526455,
     "fetched": "2026-11-27"
+  },
+  {
+    "id": "FAA-H-8083-9B",
+    "title_pl": "FAA Aviation Instructor's Handbook (FAA-H-8083-9B)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook",
+    "format": "pdf",
+    "version": "Aviation Instructor's Handbook (FAA-H-8083-9B); plik pobrany z faa.gov przez asystenta 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "Aviation Instructor's Handbook (FAA-H-8083-9B)",
+          "file": "faa-h-8083-9b.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 5,
+          "sha256": "8a3c2cc0133d5d0231ff42589b55b49d995f604c21c16dffe688db1beccbaf73",
+          "bytes": 145105853
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "350d58689cf7509c64947800c051760dce8f4c603c6ae4636e396f73d854963e",
+    "bytes": 145105853,
+    "fetched": "2026-11-28"
+  },
+  {
+    "id": "FAA-CAMI-BROCHURES",
+    "title_pl": "FAA CAMI – broszury bezpieczeństwa pilotów (aeromedyczne), 15 broszur",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures",
+    "format": "pdf",
+    "version": "FAA Civil Aerospace Medical Institute, Pilot Safety Brochures; pliki pobrane z faa.gov przez asystenta 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-CAMI",
+      "files": [
+        {
+          "section": "Hypoxia",
+          "file": "Hypoxia.pdf",
+          "profile": "faa-leaflet",
+          "name": "Hypoxia",
+          "lang": "en",
+          "sha256": "082b1b690d378ec5554843d7356b35c157cef62ff7ca7646f35f64f908397eee",
+          "bytes": 675389
+        },
+        {
+          "section": "Altitude-induced decompression sickness",
+          "file": "Altitude-Induced_Decompression_Sickness.pdf",
+          "profile": "faa-leaflet",
+          "name": "Altitude-induced decompression sickness",
+          "lang": "en",
+          "sha256": "d84666fd96c948dd73681e33d4232c9d15428663915e1ecfb7f7a32b22217cdf",
+          "bytes": 973459
+        },
+        {
+          "section": "Acceleration",
+          "file": "Acceleration.pdf",
+          "profile": "faa-leaflet",
+          "name": "Acceleration",
+          "lang": "en",
+          "sha256": "02bd9c390c1f80cba2c2c3a520fe2397bab401ff880ec16dfe42d7e3e3deca57",
+          "bytes": 916099
+        },
+        {
+          "section": "Spatial disorientation",
+          "file": "SpatialD.pdf",
+          "profile": "faa-leaflet",
+          "name": "Spatial disorientation",
+          "lang": "en",
+          "sha256": "73f6a3d1b11ad0a91f725cf3aaee55ad8aa88dc966dc0f18d74f174b38ecc168",
+          "bytes": 1640260
+        },
+        {
+          "section": "Pilot vision",
+          "file": "Pilot_Vision_brochure_english.pdf",
+          "profile": "faa-leaflet",
+          "name": "Pilot vision",
+          "lang": "en",
+          "sha256": "f393abc4a174077182388386110083481e86a4392897037ae1734b8dbbdf7c0d",
+          "bytes": 2265587
+        },
+        {
+          "section": "Sunglasses",
+          "file": "Sunglasses.pdf",
+          "profile": "faa-leaflet",
+          "name": "Sunglasses",
+          "lang": "en",
+          "sha256": "35fdc751d343f44d955288fb6a7f4473625c42d3e4bdfadad569f611ab2b7104",
+          "bytes": 1386344
+        },
+        {
+          "section": "Hearing",
+          "file": "hearing.pdf",
+          "profile": "faa-leaflet",
+          "name": "Hearing",
+          "lang": "en",
+          "sha256": "01af44864a4b157ee496e5d90380887d2368e176579a06de09daf5ccd96a57e8",
+          "bytes": 419988
+        },
+        {
+          "section": "Alcohol",
+          "file": "alcohol.pdf",
+          "profile": "faa-leaflet",
+          "name": "Alcohol",
+          "lang": "en",
+          "sha256": "e083ed9d0d07a15305fd3e88b7f72ddb7a0ede97c6cf3917f1c20e789191d43d",
+          "bytes": 3633401
+        },
+        {
+          "section": "Medications",
+          "file": "Meds_brochure.pdf",
+          "profile": "faa-leaflet",
+          "name": "Medications",
+          "lang": "en",
+          "sha256": "339009407b0432a6d29c94712208f590d7599d188dabcbb019b94b17314d8483",
+          "bytes": 1153923
+        },
+        {
+          "section": "Fatigue in aviation",
+          "file": "Fatigue_Aviation.pdf",
+          "profile": "faa-leaflet",
+          "name": "Fatigue in aviation",
+          "lang": "en",
+          "sha256": "c86808679999d5041e1a67a36d9163025676298aba7f58d9aae699d8395e6124",
+          "bytes": 1467845
+        },
+        {
+          "section": "Circadian rhythm",
+          "file": "Circadian_Rhythm_English_0.pdf",
+          "profile": "faa-leaflet",
+          "name": "Circadian rhythm",
+          "lang": "en",
+          "sha256": "5a0eb181d36d7e5d82dd3662eae9d1687474c2afe3ecccbf40977de18f04f905",
+          "bytes": 1704036
+        },
+        {
+          "section": "Fit for flight",
+          "file": "FitFor_Flight.pdf",
+          "profile": "faa-leaflet",
+          "name": "Fit for flight",
+          "lang": "en",
+          "sha256": "80cc8272cfbc0c1180be4f459a0558a7b2c53fb181022375bcb9bcff055f0dfc",
+          "bytes": 2038148
+        },
+        {
+          "section": "Carbon monoxide",
+          "file": "CarbonMonoxide.pdf",
+          "profile": "faa-leaflet",
+          "name": "Carbon monoxide",
+          "lang": "en",
+          "sha256": "b0a63f236853e9d1eb89be94c034e8814ffb0bf1b1aa7c50c01cb14740f23120",
+          "bytes": 1125797
+        },
+        {
+          "section": "Oxygen equipment",
+          "file": "Oxygen_Equipment.pdf",
+          "profile": "faa-leaflet",
+          "name": "Oxygen equipment",
+          "lang": "en",
+          "sha256": "f7b36e5bd1a8bddc6e554dcdd208e37eea0cac501bf11f49847965d4a63bb120",
+          "bytes": 1960096
+        },
+        {
+          "section": "Physiological training",
+          "file": "physiologc.pdf",
+          "profile": "faa-leaflet",
+          "name": "Physiological training",
+          "lang": "en",
+          "sha256": "99b9f96c6131645d4c3abf33b6512897cb8b4e782f2e75b6598ef5bb85efc357",
+          "bytes": 3420414
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "20c71d818273237985e8da291d81819f884110defd14307f7dcd861b8fd29b53",
+    "bytes": 24780786,
+    "fetched": "2026-11-28"
   }
 ]
