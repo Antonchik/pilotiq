@@ -1,0 +1,22 @@
+[
+{
+"key": "PL080-0682#0be653ed",
+"verdict": "PASS",
+"note": "runda: poprawki przyjęte"
+},
+{
+"key": "PL080-0684#babef051",
+"verdict": "PASS",
+"note": "runda: poprawki przyjęte"
+},
+{
+"key": "PL080-0685#311e34e3",
+"verdict": "PASS",
+"note": "runda: poprawki przyjęte"
+},
+{
+"key": "PL080-0683#1af52ddd",
+"verdict": "FIX",
+"note": "Dodać ref FAA-H-8083-11A Chapter 11 z cytatem „When calculating the effect of changing pressure and temperature, it is necessary to multiply the sea level lift by the ratio” (l.9216); przepisać: siłę nośną przelicza się proporcjonalnie do stosunku ciśnień, więc przy wyższym ciśnieniu rośnie; dodać zdanie o wspólnej zasadzie (l.9196)."
+}
+]

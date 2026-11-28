@@ -1,0 +1,22 @@
+[
+{
+"key": "PL080-0363#83eee2aa",
+"verdict": "PASS",
+"note": "runda 2: poprawki przyjęte"
+},
+{
+"key": "PL080-0103#1feb23de",
+"verdict": "PASS",
+"note": "runda 2: poprawki przyjęte"
+},
+{
+"key": "PL080-0320#84cd8fa9",
+"verdict": "PASS",
+"note": "runda 2: poprawki przyjęte"
+},
+{
+"key": "PL080-0103#7aedc1cf",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+}
+]

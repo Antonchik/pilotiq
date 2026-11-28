@@ -1,0 +1,47 @@
+[
+{
+"key": "PL070-0056#c379600a",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL070-0057#fcf59a16",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL070-0110#7ac63536",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL100-0029#2466e740",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL100-0032#25232f08",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL070-0055#56573da8",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL070-0055#bacb9329",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL070-0058#62832022",
+"verdict": "FIX",
+"note": "Przypisanie symbolu X do wiersza 2 nie wynika z tekstu źródła (symbole to grafika); przenieść do unverified, basis no-source, basisNote: kształt symbolu X nie występuje w tekście źródła; dodatek pkt 2.1 potwierdza tylko znaczenie „Potrzebna pomoc medyczna”. Zachować ref pkt 2.1."
+},
+{
+"key": "PL100-0026#3db8da96",
+"verdict": "FIX",
+"note": "Usunąć disputeNote (spór niezasadny; CAT.GEN.MPA.105(d)(2) nie przeczy kluczowi). Zakres CAT zostawić w tekście. Dodać drugi ref CAT.GEN.MPA.105(d)(2) z cytatem „którykolwiek z podstawowych systemów pokładowych przestał działać lub działa nieprawidłowo”."
+}
+]

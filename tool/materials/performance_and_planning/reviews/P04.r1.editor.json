@@ -1,0 +1,102 @@
+[
+{
+"key": "PL030-0046#816dd54d",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0048#38c446c5",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0055#88642899",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0057#b9f6cb58",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0094#e05d470d",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0095#6998f721",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0110#5f5fa384",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0065#e6dd664f",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0066#8f4aa908",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0072#18ef9a43",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0079#6252fbcb",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0079#d06821f7",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL030-0080#821aa72a",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0088#919cdacb",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0089#34f6341e",
+"verdict": "DISPUTED",
+"note": "Spór zasadny: pozytywne nachylenie wg Ch11 wydłuża rozbieg; klucz opiera się na „z góry”."
+},
+{
+"key": "PL030-0090#38431df8",
+"verdict": "FIX",
+"note": "Usunąć wprowadzające w błąd „ani o wysokości ciśnieniowej” albo wskazać słowniczek 25C (service ceiling = maksymalna wysokość gęstościowa, 100 fpm) — nazywać „słowniczek podręcznika”, nie „dodatek C”."
+},
+{
+"key": "PL030-0250#ae3cd1a7",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0252#f97899ea",
+"verdict": "FIX",
+"note": "„około 1200 m” to własny przeliczenie — oznaczyć „po przeliczeniu około 1200 m”; dodać cytat l.1984 „to fly in the mile-high altitudes of Albuquerque New Mexico, the changes in balloon capability and decrease in burner” (11A Ch3) dla wniosku o miejscu startu; skrócić zastrzeżenie."
+},
+{
+"key": "PL030-0254#05a55da8",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0256#d7a54516",
+"verdict": "FIX",
+"note": "Sprzeczność: pierwsze zdanie podaje jako klucz ULC definicję FAA, która jest dosłownie drugą (odrzucaną) odpowiedzią. Przebudować: maksymalna masa brutto dotyczy warunków standardowych (l.1956); w innych warunkach udźwig użyteczny maleje (1050 → 755 lb, l.1968/1971), więc ładunek „w danych warunkach” = dopuszczalny ciężar w tych warunkach minus ciężar balonu (klucz). Pułapka: druga odpowiedź bierze limit tylko dla warunków standardowych. Jeśli nie da się bez naciągania — oznaczyć jako disputed."
+}
+]

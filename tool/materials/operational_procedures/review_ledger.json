@@ -415,6 +415,46 @@
   "textSha": "bb8f95234a64f755",
   "verdict": "PASS"
  },
+ "PL070-0055#56573da8": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "c7cd3a17d2d47db3",
+  "verdict": "PASS"
+ },
+ "PL070-0055#bacb9329": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "ae2d1e8313db13c1",
+  "verdict": "PASS"
+ },
+ "PL070-0056#c379600a": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "15aa0680a7ca1f39",
+  "verdict": "PASS"
+ },
+ "PL070-0057#fcf59a16": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "7a778188cebd9c00",
+  "verdict": "PASS"
+ },
+ "PL070-0058#62832022": {
+  "date": "2026-11-28",
+  "note": "Przypisanie symbolu X do wiersza 2 nie wynika z tekstu źródła (symbole to grafika); przenieść do unverified, basis no-source, basisNote: kształt symbolu X nie występuje w tekście źródła; dodatek pkt 2.1 potwierdza tylko znaczenie „Potrzebna pomoc medyczna”. Zachować ref pkt 2.1.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "11f7f3deda82ec75",
+  "verdict": "FIX"
+ },
  "PL070-0069#648818ba": {
   "date": "2026-11-27",
   "note": "NCO.GEN.105(c) dosłownie przyznaje to uprawnienie pilotowi dowódcy. Rozróżnienie „pilot dowódca (w pytaniu dowódca statku powietrznego)” jest uczciwie zaznaczone.",
@@ -511,6 +551,14 @@
   "textSha": "04099da4bd37f6ea",
   "verdict": "PASS"
  },
+ "PL070-0110#7ac63536": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "f03c3595d01b7c97",
+  "verdict": "PASS"
+ },
  "PL070-0117#452e3e39": {
   "date": "2026-11-28",
   "note": "Editor.",
@@ -527,6 +575,30 @@
   "textSha": "f2945a83ef3b030d",
   "verdict": "PASS"
  },
+ "PL100-0026#3db8da96": {
+  "date": "2026-11-28",
+  "note": "runda: poprawki przyjęte",
+  "portion": "P05",
+  "round": 2,
+  "textSha": "c130aab6e07a489a",
+  "verdict": "PASS"
+ },
+ "PL100-0029#2466e740": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "0fd54492c105fee4",
+  "verdict": "PASS"
+ },
+ "PL100-0032#25232f08": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "b1a619c10bce43ff",
+  "verdict": "PASS"
+ },
  "PL100-0042#1295a643": {
   "date": "2026-11-27",
   "note": "Pytanie i poprawna odpowiedź są identyczne z PL070-0031#dc422ecc, różnią się tylko kropki.",
@@ -541,6 +613,14 @@
   "portion": "P02",
   "round": 1,
   "textSha": "6c7867ebe5a7856d",
+  "verdict": "PASS"
+ },
+ "PL100-0068#0f22221e": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału PL070-0054#0f22221e.",
+  "portion": "P03t",
+  "round": 1,
+  "textSha": "7756a4a8794e6484",
   "verdict": "PASS"
  }
 }
