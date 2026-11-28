@@ -1,0 +1,32 @@
+[
+ {
+  "key": "PL080-0030#4d244754",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL080-0041#2713f1b7",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL080-0163#1952afca",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL080-0030#fbe10a36",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0041#5b07ae75",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0163#3536cc03",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

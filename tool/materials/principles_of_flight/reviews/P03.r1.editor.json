@@ -1,0 +1,217 @@
+[
+ {
+  "key": "PL080-0028#33adc87d",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0029#93bae1b2",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0030#4d244754",
+  "verdict": "FIX",
+  "note": "1013,25 hPa nie ma w 13A; cytować „1013.2 mb, or 29.92 inches of mercury” (Ch4 l.1208); wyjaśnić, że to nastawa standardowa, nie bieżące QNH."
+ },
+ {
+  "key": "PL080-0038#8eededc7",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0041#2713f1b7",
+  "verdict": "FIX",
+  "note": "Dodać ref dla skrzydła prostokątnego/zwężającego się (25C Appendix C l.27273 lub Ch5 l.5769); pułapka: cięciwa malejąca = skrzydło zwężające się."
+ },
+ {
+  "key": "PL080-0163#1952afca",
+  "verdict": "FIX",
+  "note": "Dopisać, że bardziej przeciągnięte skrzydło = skrzydło pod większym (nadkrytycznym) kątem natarcia; ref 13A Ch3 l.812."
+ },
+ {
+  "key": "PL080-0196#201c951f",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0202#f70a5f6a",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0145#38dad683",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0151#339ebc1d",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0191#019f4507",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0034#2c2cd0ff",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0052#1ea4e1a2",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0058#9516820f",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0252#0df15549",
+  "verdict": "DISPUTED",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0278#2a74087e",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0279#bd5e7542",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0310#7455cd6b",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0312#da9b25df",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0438#b44e5201",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0062#69b1e99c",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0062#f913256f",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0069#2aa72550",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0088#e42b9587",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0105#4fa3bdca",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0183#25a542c0",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0396#1929b783",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL080-0028#fc6a4d94",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0029#e5f0c262",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0030#fbe10a36",
+  "verdict": "FIX",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0038#aebade90",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0041#5b07ae75",
+  "verdict": "FIX",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0163#3536cc03",
+  "verdict": "FIX",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0196#d43cb4f4",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0145#8529c476",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0191#efecc9f2",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0034#3996deb3",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0052#b8916f88",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0058#be5819ba",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0252#2478b0b4",
+  "verdict": "DISPUTED",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0069#8e1effab",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0105#73424159",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL080-0183#f8caacba",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]
