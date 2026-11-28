@@ -38,6 +38,7 @@ platform :ios do
       submit_for_review: false,
       automatic_release: false,
       overwrite_screenshots: true,
+      precheck_include_in_app_purchases: false,
       force: true,
     )
   end
