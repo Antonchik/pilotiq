@@ -1,0 +1,27 @@
+[
+{
+"key": "PL040-0004#26dd858f",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0005#3fb4eada",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0007#26d04dc4",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0054#2b01da02",
+"verdict": "FIX",
+"note": "Wydzielanie potu „rośnie” nie wynika ze źródła (NASA l.3349–3351: pot związany z odczuciem dyskomfortu); oprzeć tekst na „required evaporative cooling” (chłodzi parowanie, nie samo wydzielanie), dodać cytat l.3351 „sensation of discomfort;” albo usunąć fragment."
+},
+{
+"key": "PL040-0055#35fc7282",
+"verdict": "FIX",
+"note": "Ta sama poprawka co PL040-0054: Wydzielanie potu „rośnie” nie wynika ze źródła (NASA l.3349–3351: pot związany z odczuciem dyskomfortu); oprzeć tekst na „required evaporative cooling” (chłodzi parowanie, nie samo wydzielanie), dodać cytat l.3351 „sensation of discomfort;” albo usunąć fragment."
+}
+]

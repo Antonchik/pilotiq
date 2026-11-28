@@ -1,0 +1,132 @@
+[
+{
+"key": "PL030-0014#136356a0",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0015#10f19159",
+"verdict": "FIX",
+"note": "Sklejone słowo „flyat” w cytacie (Ch1 l. 203): zamienić na „higher angle of attack and”; dodać cytat „drag increases.” (Ch1 l. 204); zależność przyczynowa: większe wychylenie statecznika → większe siły na sterze wysokości (Ch5 l. 7231–7235)."
+},
+{
+"key": "PL030-0020#8ae9b9e4",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0021#abb94929",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0022#b22b77af",
+"verdict": "FIX",
+"note": "Spadek stateczności podłużnej dotyczy tylko CG za tylną granicą (Ch10 l. 13250–13253); przeformułować."
+},
+{
+"key": "PL030-0023#503d6738",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0041#877a0a64",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0035#c629dea9",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0038#a77aaec2",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0042#c71e304b",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0045#9e1c4ed7",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0049#f38af90a",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0050#84723f9e",
+"verdict": "FIX",
+"note": "Dodać ref Ch11 z cytatami „Any item that alters the takeoff speed or acceleration” i „rate during the takeoff roll affects the takeoff distance.” (jak w PL030-0045), łączący spadek temperatury z długością startu."
+},
+{
+"key": "PL030-0243#e9312baf",
+"verdict": "FIX",
+"note": "Poprawić text: klucz 3 godziny ROZSZERZA poranne okno (źródło: pierwsze 2 godziny po wschodzie, Ch3 l.1745/1747), nie zawęża; podać „w ciągu pierwszych dwóch godzin”; późne popołudnie jest „możliwe” (It may be possible), nie typowe. Po poprawce DISPUTED."
+},
+{
+"key": "PL030-0247#7eea6e1a",
+"verdict": "FIX",
+"note": "„ten sam zapłon” → „to samo grzanie palnikiem”/„to samo nagrzewanie” (spójnie z PL030-0242); dodać zastrzeżenie jak w PL030-0246, że źródło mówi o pędzie (momentum), a nie o bezwładności."
+},
+{
+"key": "PL030-0064#a06c3447",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0087#34db1800",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0096#1017cfb9",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0232#ff0ee6cd",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0241#294c1afa",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0244#c228cc4d",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0239#7486805b",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0224#1f2a3ca4",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0242#4e7673a7",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0245#18d7a885",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL030-0246#e424aeaf",
+"verdict": "PASS",
+"note": "ok"
+}
+]

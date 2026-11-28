@@ -1,0 +1,127 @@
+[
+{
+"key": "PL040-0027#64df6544",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0038#cd664f4e",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0039#a84993dc",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0072#4b33136a",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0079#72e12eee",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0114#1af55db4",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0119#eb58f110",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0120#edcc968b",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0098#96d4c2f8",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0138#2c8b9983",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0201#bdfa10fe",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0159#a256fc0c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0077#592a2f73",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0038#b80ae68a",
+"verdict": "FIX",
+"note": "Dodać ref NASA Ch2 (l.1932) „760 mm Hg (14.7 psia, 1.0 atm)” i usunąć odwołanie do odpowiedzi 2 jako źródła ciśnienia; zostawić „(rachunek własny)”; pisać „około”."
+},
+{
+"key": "PL040-0039#c0735829",
+"verdict": "FIX",
+"note": "sameAs: wymaga poprawki oryginału PL040-0038#b80ae68a."
+},
+{
+"key": "PL040-0040#fff966f2",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0068#fb2e4e77",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0081#0a5c2f8f",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0115#25b88580",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0120#16c945de",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0121#03ac6b47",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0052#b80a1abc",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0099#98deea33",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0139#4caf761d",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL040-0078#96345337",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+}
+]

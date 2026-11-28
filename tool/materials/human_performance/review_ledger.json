@@ -15,12 +15,36 @@
   "textSha": "7ab9a6a058b9f41d",
   "verdict": "PASS"
  },
+ "PL040-0004#26dd858f": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "c5e6d995db24d27f",
+  "verdict": "PASS"
+ },
+ "PL040-0005#3fb4eada": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "17921e211b5dd93a",
+  "verdict": "PASS"
+ },
  "PL040-0005#e129d5d5": {
   "date": "2026-11-28",
   "note": "Editor runda 2: PASS.",
   "portion": "P01",
   "round": 2,
   "textSha": "7ab9a6a058b9f41d",
+  "verdict": "PASS"
+ },
+ "PL040-0007#26d04dc4": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "17921e211b5dd93a",
   "verdict": "PASS"
  },
  "PL040-0008#c9adcfd9": {
@@ -191,6 +215,14 @@
   "textSha": "f566d7fe9c7e997d",
   "verdict": "PASS"
  },
+ "PL040-0027#64df6544": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "94ee15df9c9f506e",
+  "verdict": "PASS"
+ },
  "PL040-0028#3fbcbf3e": {
   "date": "2026-11-28",
   "note": "sameAs na zweryfikowany rekord z wcześniejszej porcji.",
@@ -213,6 +245,46 @@
   "portion": "P03",
   "round": 1,
   "textSha": "f650a00642d052be",
+  "verdict": "PASS"
+ },
+ "PL040-0038#b80ae68a": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P05",
+  "round": 2,
+  "textSha": "201d2c44c2bd8918",
+  "verdict": "PASS"
+ },
+ "PL040-0038#cd664f4e": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "075cd069afdb59dc",
+  "verdict": "PASS"
+ },
+ "PL040-0039#a84993dc": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "d0feab8ed51c68c3",
+  "verdict": "PASS"
+ },
+ "PL040-0039#c0735829": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P05",
+  "round": 2,
+  "textSha": "0ec14b2870c8ffa3",
+  "verdict": "PASS"
+ },
+ "PL040-0040#fff966f2": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "2fbc50a0e327b038",
   "verdict": "PASS"
  },
  "PL040-0041#0e10088c": {
@@ -271,6 +343,14 @@
   "textSha": "d932f4f0e33727ab",
   "verdict": "PASS"
  },
+ "PL040-0048#261307ce": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P04u",
+  "round": 1,
+  "textSha": "f1f19fcc3195b264",
+  "verdict": "PASS"
+ },
  "PL040-0048#8383d509": {
   "date": "2026-11-28",
   "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora).",
@@ -327,6 +407,14 @@
   "textSha": "21b39b4533ced1c5",
   "verdict": "PASS"
  },
+ "PL040-0052#b80a1abc": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "a25614959d90f998",
+  "verdict": "PASS"
+ },
  "PL040-0053#e8e2f6ba": {
   "date": "2026-11-28",
   "note": "Editor.",
@@ -335,12 +423,60 @@
   "textSha": "3930fd464f39580e",
   "verdict": "PASS"
  },
+ "PL040-0054#2b01da02": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P01u",
+  "round": 2,
+  "textSha": "38a1e9a8943d1e16",
+  "verdict": "PASS"
+ },
+ "PL040-0055#35fc7282": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P01u",
+  "round": 2,
+  "textSha": "38a1e9a8943d1e16",
+  "verdict": "PASS"
+ },
+ "PL040-0056#e1bfdbb3": {
+  "date": "2026-11-28",
+  "note": "Spór zasadny: klasa 2 wg MED.B.070(b)(2)(i) to 0,5 w każdym oku i 0,7 obuocznie; 0,8 brak.",
+  "portion": "P04u",
+  "round": 1,
+  "textSha": "ec3d1a2b749a2aea",
+  "verdict": "DISPUTED"
+ },
+ "PL040-0057#edc1ca24": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04u",
+  "round": 1,
+  "textSha": "51a80ffa8bf93236",
+  "verdict": "PASS"
+ },
  "PL040-0067#3a650085": {
   "date": "2026-11-28",
   "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora).",
   "portion": "P04",
   "round": 2,
   "textSha": "d53d03f4c6a432d2",
+  "verdict": "PASS"
+ },
+ "PL040-0068#fb2e4e77": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "2eb5fb039a82b5bf",
+  "verdict": "PASS"
+ },
+ "PL040-0072#4b33136a": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "0c69924ec51bde22",
   "verdict": "PASS"
  },
  "PL040-0073#3bc6df13": {
@@ -359,6 +495,38 @@
   "textSha": "4a84296475abb0d4",
   "verdict": "PASS"
  },
+ "PL040-0077#592a2f73": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "948f2b2100aea53e",
+  "verdict": "PASS"
+ },
+ "PL040-0078#96345337": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "1a14c3d2dbfd8050",
+  "verdict": "PASS"
+ },
+ "PL040-0079#72e12eee": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "e4f893c3a065d898",
+  "verdict": "PASS"
+ },
+ "PL040-0081#0a5c2f8f": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "488634e806ee7443",
+  "verdict": "PASS"
+ },
  "PL040-0086#12ee90e5": {
   "date": "2026-11-28",
   "note": "Editor runda 2: PASS.",
@@ -373,6 +541,70 @@
   "portion": "P02",
   "round": 2,
   "textSha": "08a1494f3c7727cf",
+  "verdict": "PASS"
+ },
+ "PL040-0098#96d4c2f8": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "a040d3a3ca9c50a7",
+  "verdict": "PASS"
+ },
+ "PL040-0099#98deea33": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "0cee8256dec9b910",
+  "verdict": "PASS"
+ },
+ "PL040-0114#1af55db4": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "88da88c0f80f3612",
+  "verdict": "PASS"
+ },
+ "PL040-0115#25b88580": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "050b65fcc504e3f8",
+  "verdict": "PASS"
+ },
+ "PL040-0119#eb58f110": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "5b899bb7e78efdb0",
+  "verdict": "PASS"
+ },
+ "PL040-0120#16c945de": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "f75cf671196a33e0",
+  "verdict": "PASS"
+ },
+ "PL040-0120#edcc968b": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "5b4d2771517968e5",
+  "verdict": "PASS"
+ },
+ "PL040-0121#03ac6b47": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "3f52c80dbfeb0198",
   "verdict": "PASS"
  },
  "PL040-0128#e55df8d7": {
@@ -407,6 +639,22 @@
   "textSha": "03f1f2ad5cfeb516",
   "verdict": "PASS"
  },
+ "PL040-0138#2c8b9983": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "ab98e31093ef8143",
+  "verdict": "PASS"
+ },
+ "PL040-0139#4caf761d": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "390cbf5a7f20af6c",
+  "verdict": "PASS"
+ },
  "PL040-0151#6876af3e": {
   "date": "2026-11-28",
   "note": "Editor: runda 2.",
@@ -421,6 +669,38 @@
   "portion": "P02u",
   "round": 2,
   "textSha": "95bd76e536809455",
+  "verdict": "PASS"
+ },
+ "PL040-0159#a256fc0c": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "c8508e37e3c97074",
+  "verdict": "PASS"
+ },
+ "PL040-0160#76e80509": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P02w",
+  "round": 2,
+  "textSha": "0e7fa5856fa4cc5c",
+  "verdict": "DISPUTED"
+ },
+ "PL040-0161#76e80509": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P02w",
+  "round": 2,
+  "textSha": "0e7fa5856fa4cc5c",
+  "verdict": "DISPUTED"
+ },
+ "PL040-0201#bdfa10fe": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "01a8e7ce22cf8958",
   "verdict": "PASS"
  },
  "PL040-0270#47021224": {

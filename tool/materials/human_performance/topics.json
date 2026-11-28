@@ -10,7 +10,8 @@
         "FAA-H-8083-25C",
         "FAA-H-8083-11A",
         "FAA-CAMI-BROCHURES",
-        "NASA-SP-3006-BIOASTRO"
+        "NASA-SP-3006-BIOASTRO",
+        "EU-1178-2011"
       ],
       "complete": false,
       "order": [
@@ -127,7 +128,8 @@
       "sources": [
         "FAA-H-8083-25C",
         "FAA-CAMI-BROCHURES",
-        "NASA-SP-3006-BIOASTRO"
+        "NASA-SP-3006-BIOASTRO",
+        "EU-1178-2011"
       ],
       "complete": false,
       "order": [
@@ -246,7 +248,8 @@
         "FAA-H-8083-25C",
         "FAA-H-8083-13A",
         "FAA-CAMI-BROCHURES",
-        "NASA-SP-3006-BIOASTRO"
+        "NASA-SP-3006-BIOASTRO",
+        "EU-1178-2011"
       ],
       "complete": false,
       "order": [
@@ -711,7 +714,8 @@
       "sources": [
         "FAA-H-8083-25C",
         "FAA-CAMI-BROCHURES",
-        "NASA-SP-3006-BIOASTRO"
+        "NASA-SP-3006-BIOASTRO",
+        "EU-1178-2011"
       ],
       "complete": false,
       "order": [
