@@ -327,6 +327,22 @@
   "textSha": "ccb898ae1f4e291b",
   "verdict": "PASS"
  },
+ "PL080-0042#17cb823e": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b9b34ceeb644fe31",
+  "verdict": "PASS"
+ },
+ "PL080-0042#9db900a3": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "a344a1768fc199a5",
+  "verdict": "PASS"
+ },
  "PL080-0050#0673300e": {
   "date": "2026-11-27",
   "note": "Cytaty są dosłowne (Ch5 l.4822, 4826, 4832). „Any AOA lower or higher … reduces the L/D” potwierdza klucz „zmienia się w zależności od kąta natarcia”. Pułapka jest trafna wobec dystraktora B i spójna z PL080-0125.",
@@ -359,6 +375,22 @@
   "textSha": "1a00675d83b72e5c",
   "verdict": "PASS"
  },
+ "PL080-0053#6b2afd62": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "fe6d6372c0571751",
+  "verdict": "PASS"
+ },
+ "PL080-0053#9294e4ec": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "27b521af7d15ddfc",
+  "verdict": "PASS"
+ },
  "PL080-0058#9516820f": {
   "date": "2026-11-28",
   "note": "Editor.",
@@ -375,6 +407,22 @@
   "textSha": "49520f4cf176d9d9",
   "verdict": "PASS"
  },
+ "PL080-0059#b041638c": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "63d8064c47681233",
+  "verdict": "PASS"
+ },
+ "PL080-0059#b428078a": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "5428f67a3d009256",
+  "verdict": "PASS"
+ },
  "PL080-0062#69b1e99c": {
   "date": "2026-11-28",
   "note": "Editor.",
@@ -389,6 +437,22 @@
   "portion": "P03",
   "round": 1,
   "textSha": "a56c0f78c0bafa22",
+  "verdict": "PASS"
+ },
+ "PL080-0066#22a6e608": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "231ea21e29dcadfb",
+  "verdict": "PASS"
+ },
+ "PL080-0066#3fa96ee2": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "e55e2c109438c38e",
   "verdict": "PASS"
  },
  "PL080-0069#2aa72550": {
@@ -751,6 +815,22 @@
   "textSha": "d3a5542cebc7072b",
   "verdict": "PASS"
  },
+ "PL080-0192#14ed082d": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "17f459b5df4e9346",
+  "verdict": "PASS"
+ },
+ "PL080-0192#33230000": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "71db0c271da8f450",
+  "verdict": "PASS"
+ },
  "PL080-0196#201c951f": {
   "date": "2026-11-28",
   "note": "Editor.",
@@ -767,12 +847,76 @@
   "textSha": "ea7a7d951c526529",
   "verdict": "PASS"
  },
+ "PL080-0201#3cec0a0b": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "f94d6c2f57cf140a",
+  "verdict": "PASS"
+ },
+ "PL080-0201#7592d3a0": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b7c28709b8a48371",
+  "verdict": "PASS"
+ },
  "PL080-0202#f70a5f6a": {
   "date": "2026-11-28",
   "note": "Editor.",
   "portion": "P03",
   "round": 1,
   "textSha": "d569c9d7ebcc52d9",
+  "verdict": "PASS"
+ },
+ "PL080-0203#c2215579": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b7eda4c50d511f2e",
+  "verdict": "PASS"
+ },
+ "PL080-0203#e33a0487": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "37c89b3369e5ac02",
+  "verdict": "PASS"
+ },
+ "PL080-0245#116dca90": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b345c0327db42b5e",
+  "verdict": "PASS"
+ },
+ "PL080-0245#b5425dae": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "99a445ed4c7a3577",
+  "verdict": "PASS"
+ },
+ "PL080-0246#27512006": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "2896b41c90ab48bd",
+  "verdict": "PASS"
+ },
+ "PL080-0246#ababaae1": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "88e3f8f3a2ebbeb9",
   "verdict": "PASS"
  },
  "PL080-0252#0df15549": {
@@ -790,6 +934,38 @@
   "round": 1,
   "textSha": "a4e6936119c55319",
   "verdict": "DISPUTED"
+ },
+ "PL080-0265#c0705d5d": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "6c53697435c02c10",
+  "verdict": "PASS"
+ },
+ "PL080-0265#db3e607c": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "3c2991d27aa79d78",
+  "verdict": "PASS"
+ },
+ "PL080-0276#6aea732a": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "7eda61f5cf323ea6",
+  "verdict": "PASS"
+ },
+ "PL080-0276#ddf9fdaa": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "1915fcdaa74cb2c3",
+  "verdict": "PASS"
  },
  "PL080-0278#2a74087e": {
   "date": "2026-11-28",
@@ -839,6 +1015,14 @@
   "textSha": "15bd0215bc7b3cbe",
   "verdict": "PASS"
  },
+ "PL080-0355#a84f6160": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "5b67cc1332517efe",
+  "verdict": "PASS"
+ },
  "PL080-0396#1929b783": {
   "date": "2026-11-28",
   "note": "Editor.",
@@ -853,6 +1037,22 @@
   "portion": "P03",
   "round": 1,
   "textSha": "999a8eecb0e05e2e",
+  "verdict": "PASS"
+ },
+ "PL080-0439#c1bfa508": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "e1b56a467f422aca",
+  "verdict": "PASS"
+ },
+ "PL080-0511#e849f170": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "9c8da4dafb72936c",
   "verdict": "PASS"
  }
 }
