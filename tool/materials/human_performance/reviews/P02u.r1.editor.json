@@ -1,0 +1,47 @@
+[
+ {
+  "key": "PL040-0151#6876af3e",
+  "verdict": "FIX",
+  "note": "Army nie stawia warunku: obracanie jak jedną całość dotyczy poszkodowanego leżącego na brzuchu (l. 435–438), uraz kręgosłupa to powód ostrożności; przeredagować zdanie 1 (≤700 znaków)."
+ },
+ {
+  "key": "PL040-0152#925d1627",
+  "verdict": "FIX",
+  "note": "Jak 0151."
+ },
+ {
+  "key": "PL040-0270#47021224",
+  "verdict": "FIX",
+  "note": "Przypadek sporny (§4): ERC 2025 każe świadkowi robić RKO z uciśnięciami bez oceny tętna (dystraktor 2); przenieść zdanie o ERC i formułę egzaminacyjną do disputeNote (≤400 znaków, wskazać część ERC z refs); w text zostawić klucz według Army; status disputed."
+ },
+ {
+  "key": "PL040-0271#765b114b",
+  "verdict": "FIX",
+  "note": "Jak 0270."
+ },
+ {
+  "key": "PL040-0271#8947c3bb",
+  "verdict": "FIX",
+  "note": "Kalka „jest wkrótce następowane przez” → „po zatrzymaniu pracy serca wkrótce ustaje też oddychanie”; skrócić tekst (≈680 znaków) — nawias „(zalecenia wojskowe USA)”."
+ },
+ {
+  "key": "PL040-0272#31aba2f0",
+  "verdict": "FIX",
+  "note": "Jak 0271#8947c3bb."
+ },
+ {
+  "key": "PL040-0285#1ffb778d",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL040-0285#8fad85f4",
+  "verdict": "PASS",
+  "note": "ok"
+ },
+ {
+  "key": "PL040-0286#5d8c9d05",
+  "verdict": "PASS",
+  "note": "ok"
+ }
+]
