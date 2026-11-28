@@ -8,7 +8,9 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "US-ARMY-FM-3-25-26"
+        "US-ARMY-FM-3-25-26",
+        "PL-USTAWA-CZAS-2003",
+        "PL-ROZP-CZAS-LETNI-2016"
       ],
       "complete": false,
       "order": [
