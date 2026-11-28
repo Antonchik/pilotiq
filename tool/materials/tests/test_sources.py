@@ -1607,9 +1607,9 @@ class ReviewSrc2R1Test(unittest.TestCase):
         self.assertEqual(["pkt 5.2", "Chapter 5"], m.loc_parents("pkt 5.2.1"))
 
     def test_faa_handbook_chapters_ignore_repeated_running_headers(self):
-        text = ("Chapter 1\nIntroduction\nText one.\nChapter 1\nMore text.\nChapter 2: Weight & Balance\nText two.\nAppendix A\nTable\nGlossary\nWords\n")
+        text = ("Chapter 1\nIntroduction\nText one.\nChapter 1\nMore text.\nChapter 2: Weight & Balance\nText two.\nCHAPTER 3. FIRST AID\nText three.\nAppendix A\nTable\nGlossary\nWords\n")
         a = ec.owner_anchors(text, {"profile": "faa-hb"})
-        self.assertEqual(["Chapter 1", "Chapter 2", "Appendix A"], list(a))
+        self.assertEqual(["Chapter 1", "Chapter 2", "Chapter 3", "Appendix A"], list(a))
         self.assertIn("More text", text[slice(*a["Chapter 1"])])
         self.assertNotIn("Text two", text[slice(*a["Chapter 1"])])
 

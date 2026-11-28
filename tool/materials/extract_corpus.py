@@ -2572,7 +2572,7 @@ def faa_hb_lines(path, cfg):
     with pdfplumber.open(path) as pdf:
         for num, page in enumerate(pdf.pages, 1):
             rows = plain_page_rows([clean_line(r) for r in faa_hb_page_rows(page.extract_words(), page.width)], head, foot)
-            started = started or (num >= cfg.get("bodyPage", 1) and any(re.match(r"^Chapter 1(?::|$)", r) for r in rows))
+            started = started or (num >= cfg.get("bodyPage", 1) and any(re.match(r"^(?:Chapter|CHAPTER) 1(?:[:.]|$)", r) for r in rows))
             if started:
                 lines.extend(rows)
             page.flush_cache()
@@ -2750,7 +2750,7 @@ def owner_anchors(text, cfg):
                 add("Brochure " + ml.group(1), start, 1)
     elif prof == "faa-hb":
         for start, line in rows:
-            mh = re.match(r"^(?:Chapter (\d+)(?:, Section I|: .+)?|Appendix ([A-Z]))$", line)
+            mh = re.match(r"^(?:(?:Chapter|CHAPTER) (\d+)(?:, Section I|[:.] .+)?|Appendix ([A-Z]))$", line)
             key = mh and ("Chapter %s" % mh.group(1) if mh.group(1) else "Appendix %s" % mh.group(2))
             if key and key not in have:
                 for sp in spans:
