@@ -281,7 +281,7 @@ def src_available(src):
 
 def src_quotable(src):
     """Цитаты хранятся только для источников с allowQuote (по умолчанию нет у aip/easa/icao/itu)."""
-    default = src.get("kind") not in ("aip", "easa", "icao", "itu")
+    default = src.get("kind") not in ("aip", "easa", "icao", "itu", "erc")
     return bool(src.get("allowQuote", default))
 
 
@@ -330,6 +330,7 @@ LOC_EASA = re.compile(r"^((AMC|GM|CS)\d* )?[A-Z][A-Za-z]*([/-][A-Z][A-Za-z]*)?(\
 # ICAO (Doc 7300 / Doc 4444): Article 5, Article 3 bis, Article 5(a); Chapter 5, Appendix 2, pkt 5.4.2.1, def Aerodrome control service
 LOC_ICAO = re.compile(r"^(Article \d+( bis| ter| quater)?(\([a-z]\))?|Chapter \d+|Appendix \d+|pkt \d+(\.\d+)+|def [A-Z][^\n]{0,90})$")
 # FAA Advisory Circulars (AC 00-6B, AC 00-45H; English, public domain): Chapter 5, Appendix A, pkt 5.4.2
+LOC_ERC = re.compile(r"^Część \S.*$")
 LOC_FAA = re.compile(r"^(Chapter \d+|Appendix [A-Z]|pkt \d+(\.\d+)+|Brochure \S.*)$")
 # ITU Radio Regulations: Appendix 18, Appendix 18 channel 06, Appendix 18 channel AIS1, Appendix 18 note f
 LOC_ITU = re.compile(r"^Appendix \d+( channel (\d{2,4}|AIS\d|ASM\d)| note [a-z]{1,2})?$")
@@ -359,6 +360,8 @@ def loc_valid(kind, loc):
         return bool(LOC_ITU.match(loc))
     if kind == "faa":
         return bool(LOC_FAA.match(loc))
+    if kind == "erc":
+        return bool(LOC_ERC.match(loc))
     if kind == "icao_pl":
         return bool(LOC_ICAO_PL.match(loc))
     if kind == "easa":

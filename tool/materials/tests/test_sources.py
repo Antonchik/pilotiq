@@ -1623,6 +1623,16 @@ class ReviewSrc2R1Test(unittest.TestCase):
         self.assertTrue(m.loc_valid("faa", "Brochure Hypoxia"))
         self.assertFalse(m.loc_valid("faa", "Brochure"))
 
+    def test_erc_sections_are_anchors_and_not_quotable(self):
+        text = "Sekcja: Pierwsza pomoc\nUdrożnij drogi oddechowe.\nSekcja: Zadławienie\nUderz w plecy.\n"
+        a = ec.owner_anchors(text, {"profile": "pdf-sections"})
+        self.assertEqual(["Część Pierwsza pomoc", "Część Zadławienie"], list(a))
+        self.assertNotIn("Uderz", text[slice(*a["Część Pierwsza pomoc"])])
+        import materials as m
+        self.assertTrue(m.loc_valid("erc", "Część Pierwsza pomoc"))
+        self.assertFalse(m.loc_valid("erc", "Chapter 1"))
+        self.assertFalse(m.src_quotable({"kind": "erc"}))
+
     def test_faa_handbook_two_column_page_is_read_column_by_column(self):
         words = [dict(text="L1", x0=10, x1=40, top=10, bottom=20), dict(text="R1", x0=110, x1=140, top=10, bottom=20),
                  dict(text="L2", x0=10, x1=40, top=30, bottom=40), dict(text="R2", x0=110, x1=140, top=30, bottom=40)]
@@ -1652,7 +1662,7 @@ class RealSourcesJsonTest(unittest.TestCase):
             for k in ("id", "title_pl", "kind", "url", "format", "version", "sha256", "fetched",
                       "reuse", "allowQuote"):
                 self.assertIn(k, s, "%s lacks %s" % (s.get("id"), k))
-            self.assertIn(s["kind"], ("statute", "eu_reg", "convention", "aip", "easa", "icao", "itu", "icao_pl", "faa"))
+            self.assertIn(s["kind"], ("statute", "eu_reg", "convention", "aip", "easa", "icao", "itu", "icao_pl", "faa", "erc"))
             self.assertIn(s["reuse"], ("public-domain", "eu-reuse", "reference-only"))
             if s["kind"] in ("aip", "easa") and (s.get("fetch") or {}).get("mode") != "manual":
                 self.assertFalse(s["allowQuote"], s["id"])

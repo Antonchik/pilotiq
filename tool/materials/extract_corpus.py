@@ -2591,7 +2591,24 @@ def faa_leaflet_lines(path, cfg):
     return lines
 
 
-_OWNER_PROFILES = {"faa-leaflet": faa_leaflet_lines, "faa-hb": faa_hb_lines, "faa-ac": faa_ac_lines, "icao7300": icao7300_lines, "icao4444": icao4444_lines, "itu-rr": itu_lines, "ulc-annex": ulc_annex_lines,
+def pdf_sections_lines(path, cfg):
+    """A PDF booklet read page by page (two columns); a line "Sekcja: <name>" starts every section of cfg["sections"]
+    ({"name", "from"}: the first page, 1-based)."""
+    import pdfplumber
+
+    starts = {s["from"]: s["name"] for s in cfg["sections"]}
+    lines = []
+    with pdfplumber.open(path) as pdf:
+        for num, page in enumerate(pdf.pages, 1):
+            if num in starts:
+                lines.append("Sekcja: %s" % starts[num])
+            if num >= min(starts):
+                lines.extend(plain_page_rows([clean_line(r) for r in faa_hb_page_rows(page.extract_words(), page.width)], [], []))
+            page.flush_cache()
+    return lines
+
+
+_OWNER_PROFILES = {"pdf-sections": pdf_sections_lines, "faa-leaflet": faa_leaflet_lines, "faa-hb": faa_hb_lines, "faa-ac": faa_ac_lines, "icao7300": icao7300_lines, "icao4444": icao4444_lines, "itu-rr": itu_lines, "ulc-annex": ulc_annex_lines,
                    "ulc-pans": ulc_pans_lines, "ulc-plain": ulc_plain_lines,
                    "konwencja-isap": konwencja_lines, "nota-mp": konwencja_lines}
 
@@ -2715,6 +2732,14 @@ def owner_anchors(text, cfg):
                 if sp.level >= len(parts) and sp.end is None:
                     sp.end = start
             add("pkt " + mp.group(1), start, len(parts))
+    elif prof == "pdf-sections":
+        for start, line in rows:
+            ml = re.match(r"^Sekcja: (\S.*)$", line)
+            if ml:
+                for sp in spans:
+                    if sp.end is None:
+                        sp.end = start
+                add("Część " + ml.group(1), start, 1)
     elif prof == "faa-leaflet":
         for start, line in rows:
             ml = re.match(r"^Brochure: (\S.*)$", line)
@@ -2823,12 +2848,13 @@ def extract_one(src, sources_dir, corpus_dir, anchors_dir):
         write_text(os.path.join(corpus_dir, src["id"] + ".txt"), text)
         write_anchors(os.path.join(anchors_dir, src["id"] + ".json"), sha, anchors)
         return src["id"], len(text), len(anchors)
-    if (src.get("fetch") or {}).get("mode") == "manual" and src["kind"] in ("icao", "itu", "faa"):
+    if (src.get("fetch") or {}).get("mode") == "manual" and src["kind"] in ("icao", "itu", "faa", "erc"):
         text, cfg = build_owner_corpus(src, sources_dir)
         sha = hashlib.sha256(text.encode("utf-8")).hexdigest()
         anchors = owner_anchors(text, cfg)
         write_text(os.path.join(corpus_dir, src["id"] + ".txt"), text)
-        write_anchors(os.path.join(anchors_dir, src["id"] + ".json"), sha, anchors, (), {src["id"]: "en"})
+        write_anchors(os.path.join(anchors_dir, src["id"] + ".json"), sha, anchors, (),
+                      {src["id"]: cfg.get("lang", "en")})
         return src["id"], len(text), len(anchors)
     if (src.get("fetch") or {}).get("mode") == "manual":
         text, sections = build_manual_corpus(src, sources_dir)
