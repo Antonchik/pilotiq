@@ -1,4 +1,12 @@
 {
+ "PL040-0001#38e8c9f5": {
+  "date": "2026-11-28",
+  "note": "Klucz wynika z wykluczenia (płci nie ma na liście czynników), a nie z twierdzenia źródła: dodać zastrzeżenie, złagodzić „temperatura wpływa” → „może zwiększać ryzyko”, połączyć zdanie 2 i pułapkę; albo wrócić do unverified.",
+  "portion": "P01",
+  "round": 3,
+  "textSha": "191b07d7cf605ef7",
+  "verdict": "FIX"
+ },
  "PL040-0002#b6a37b82": {
   "date": "2026-11-28",
   "note": "Editor runda 2: PASS.",
@@ -37,6 +45,38 @@
   "portion": "P01",
   "round": 2,
   "textSha": "a239ad82dea4ee62",
+  "verdict": "PASS"
+ },
+ "PL040-0015#84cd4724": {
+  "date": "2026-11-28",
+  "note": "Editor: cytaty dosłowne (FAA-H-8083-9B Chapter 3), klucz potwierdzony.",
+  "portion": "P01",
+  "round": 3,
+  "textSha": "4946adee0c7fb367",
+  "verdict": "PASS"
+ },
+ "PL040-0016#13996af2": {
+  "date": "2026-11-28",
+  "note": "Editor: cytaty dosłowne (FAA-H-8083-9B Chapter 3), klucz potwierdzony.",
+  "portion": "P01",
+  "round": 3,
+  "textSha": "4946adee0c7fb367",
+  "verdict": "PASS"
+ },
+ "PL040-0016#80b454e2": {
+  "date": "2026-11-28",
+  "note": "Editor: cytaty dosłowne (FAA-H-8083-9B Chapter 3), klucz potwierdzony.",
+  "portion": "P01",
+  "round": 3,
+  "textSha": "5da9b0de864dfd4f",
+  "verdict": "PASS"
+ },
+ "PL040-0017#adf68ab1": {
+  "date": "2026-11-28",
+  "note": "Editor: cytaty dosłowne (FAA-H-8083-9B Chapter 3), klucz potwierdzony.",
+  "portion": "P01",
+  "round": 3,
+  "textSha": "5da9b0de864dfd4f",
   "verdict": "PASS"
  },
  "PL040-0025#05f19be9": {

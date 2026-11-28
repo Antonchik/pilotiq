@@ -1,0 +1,27 @@
+[
+ {
+  "key": "PL040-0001#38e8c9f5",
+  "verdict": "FIX",
+  "note": "Klucz wynika z wykluczenia (płci nie ma na liście czynników), a nie z twierdzenia źródła: dodać zastrzeżenie, złagodzić „temperatura wpływa” → „może zwiększać ryzyko”, połączyć zdanie 2 i pułapkę; albo wrócić do unverified."
+ },
+ {
+  "key": "PL040-0015#84cd4724",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne (FAA-H-8083-9B Chapter 3), klucz potwierdzony."
+ },
+ {
+  "key": "PL040-0016#13996af2",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne (FAA-H-8083-9B Chapter 3), klucz potwierdzony."
+ },
+ {
+  "key": "PL040-0016#80b454e2",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne (FAA-H-8083-9B Chapter 3), klucz potwierdzony."
+ },
+ {
+  "key": "PL040-0017#adf68ab1",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne (FAA-H-8083-9B Chapter 3), klucz potwierdzony."
+ }
+]

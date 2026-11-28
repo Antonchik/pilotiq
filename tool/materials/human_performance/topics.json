@@ -8,7 +8,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-11A"
+        "FAA-H-8083-11A",
+        "FAA-CAMI-BROCHURES"
       ],
       "complete": false,
       "order": [
@@ -123,7 +124,8 @@
         "en": "Vision and hearing"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-CAMI-BROCHURES"
       ],
       "complete": false,
       "order": [
@@ -240,7 +242,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-13A"
+        "FAA-H-8083-13A",
+        "FAA-CAMI-BROCHURES"
       ],
       "complete": false,
       "order": [
@@ -329,7 +332,9 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-13A"
+        "FAA-H-8083-13A",
+        "FAA-H-8083-9B",
+        "FAA-CAMI-BROCHURES"
       ],
       "complete": false,
       "order": [
@@ -408,7 +413,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "PL-ROZP-BADANIA-LEKARSKIE-2020"
+        "PL-ROZP-BADANIA-LEKARSKIE-2020",
+        "FAA-CAMI-BROCHURES"
       ],
       "complete": false,
       "order": [
@@ -553,7 +559,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "FAA-H-8083-13A"
+        "FAA-H-8083-13A",
+        "FAA-H-8083-9B"
       ],
       "complete": false,
       "order": [
@@ -688,7 +695,8 @@
         "en": "Circulation, breathing and thermoregulation"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "FAA-CAMI-BROCHURES"
       ],
       "complete": false,
       "order": [
