@@ -7,7 +7,8 @@
         "en": "Earth, coordinates, time and units"
       },
       "sources": [
-        "FAA-H-8083-25C"
+        "FAA-H-8083-25C",
+        "US-ARMY-FM-3-25-26"
       ],
       "complete": false,
       "order": [
@@ -209,7 +210,8 @@
       },
       "sources": [
         "FAA-H-8083-25C",
-        "ICAO-ZAL-04"
+        "ICAO-ZAL-04",
+        "US-ARMY-FM-3-25-26"
       ],
       "complete": false,
       "order": [

@@ -1,0 +1,22 @@
+[
+ {
+  "key": "PL060-0128#0d8db9df",
+  "verdict": "PASS",
+  "note": "Editor runda 2 (0173: usunięte wtrącenie wg wskazania editora)."
+ },
+ {
+  "key": "PL060-0162#327410a3",
+  "verdict": "PASS",
+  "note": "Editor runda 2 (0173: usunięte wtrącenie wg wskazania editora)."
+ },
+ {
+  "key": "PL060-0173#4fab984e",
+  "verdict": "PASS",
+  "note": "Editor runda 2 (0173: usunięte wtrącenie wg wskazania editora)."
+ },
+ {
+  "key": "PL060-0162#dca5cb34",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]
