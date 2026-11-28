@@ -135,6 +135,54 @@
   "textSha": "8595e40188760823",
   "verdict": "PASS"
  },
+ "PL070-0011#4d355eef": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "6c15e0762bbdb956",
+  "verdict": "PASS"
+ },
+ "PL070-0011#f18e9e03": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "22ad012c132cc5c0",
+  "verdict": "PASS"
+ },
+ "PL070-0012#61ad3d92": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "dc83618f93ecadff",
+  "verdict": "PASS"
+ },
+ "PL070-0013#324c346b": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "7eb9cffa90e6cf09",
+  "verdict": "PASS"
+ },
+ "PL070-0013#40d85057": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "373db402964b3481",
+  "verdict": "PASS"
+ },
+ "PL070-0015#9c2fa661": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "697112499586988a",
+  "verdict": "PASS"
+ },
  "PL070-0016#d3f2ca9f": {
   "date": "2026-11-27",
   "note": "Pkt NCO.GEN.105(a)(8) dosłownie mówi o odnotowywaniu usterek „w dzienniku technicznym statku powietrznego lub dzienniku podróży”, więc klucz jest rozpoznawalny, a zdanie o dystraktorach wynika z tego punktu.",
@@ -159,6 +207,30 @@
   "textSha": "6e12154963ff1891",
   "verdict": "PASS"
  },
+ "PL070-0023#bd18648f": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "7538ecae4f5ddf06",
+  "verdict": "PASS"
+ },
+ "PL070-0029#28cb9106": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "b88ac801b5e2b80a",
+  "verdict": "PASS"
+ },
+ "PL070-0029#5b92e0b3": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "bf7a6b577c20369e",
+  "verdict": "PASS"
+ },
  "PL070-0030#c108e503": {
   "date": "2026-11-27",
   "note": "Poprawne „nie później”, cytaty dosłowne bez sklejki.",
@@ -181,6 +253,38 @@
   "portion": "P01",
   "round": 1,
   "textSha": "fd08a3106fdb5554",
+  "verdict": "PASS"
+ },
+ "PL070-0032#75791c34": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "2579aafa3c4390fb",
+  "verdict": "PASS"
+ },
+ "PL070-0032#b2e986e4": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "4df5981ee47defbf",
+  "verdict": "PASS"
+ },
+ "PL070-0033#0a4815bf": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "1bf73fffc3c69e2e",
+  "verdict": "PASS"
+ },
+ "PL070-0033#1b84526c": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "159dede52017a039",
   "verdict": "PASS"
  },
  "PL070-0035#f368e5d5": {
@@ -229,6 +333,14 @@
   "portion": "P01",
   "round": 1,
   "textSha": "c16667a6399e0c9c",
+  "verdict": "PASS"
+ },
+ "PL070-0049#b3518057": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "2ad9e055b38d6c91",
   "verdict": "PASS"
  },
  "PL070-0054#0f22221e": {
@@ -285,6 +397,38 @@
   "portion": "P01",
   "round": 1,
   "textSha": "cb8e59b2f90e4193",
+  "verdict": "PASS"
+ },
+ "PL070-0102#54d0a17e": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "7f70c8351da7cc64",
+  "verdict": "PASS"
+ },
+ "PL070-0103#34b827ad": {
+  "date": "2026-11-28",
+  "note": "Spór zasadny (art. 209o ust. 1: kara pieniężna, nie grzywna).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d71df359d2032569",
+  "verdict": "DISPUTED"
+ },
+ "PL070-0105#b0d609e7": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "01cc0b22cc219475",
+  "verdict": "PASS"
+ },
+ "PL070-0106#b43ce733": {
+  "date": "2026-11-28",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "81c6e36dc60a9d54",
   "verdict": "PASS"
  },
  "PL100-0042#1295a643": {
