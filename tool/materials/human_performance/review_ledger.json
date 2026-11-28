@@ -151,12 +151,44 @@
   "textSha": "d2184716bea4e36f",
   "verdict": "PASS"
  },
+ "PL040-0023#0d2a82f6": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b83fa20c72f42279",
+  "verdict": "PASS"
+ },
+ "PL040-0024#9a4d19f3": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "cf71a65fb7222f0c",
+  "verdict": "PASS"
+ },
+ "PL040-0024#afae17c7": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b4e98a7e74af1286",
+  "verdict": "PASS"
+ },
  "PL040-0025#05f19be9": {
   "date": "2026-11-28",
   "note": "Editor runda 2: PASS.",
   "portion": "P01",
   "round": 2,
   "textSha": "b8e845b23491701d",
+  "verdict": "PASS"
+ },
+ "PL040-0026#a430386d": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "f566d7fe9c7e997d",
   "verdict": "PASS"
  },
  "PL040-0028#3fbcbf3e": {
@@ -181,6 +213,22 @@
   "portion": "P03",
   "round": 1,
   "textSha": "f650a00642d052be",
+  "verdict": "PASS"
+ },
+ "PL040-0041#0e10088c": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "5c0f61ffe7d95446",
+  "verdict": "PASS"
+ },
+ "PL040-0042#547f72d6": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "215aeb318f8046cb",
   "verdict": "PASS"
  },
  "PL040-0043#a16c1923": {
@@ -217,10 +265,98 @@
  },
  "PL040-0047#8442cc2b": {
   "date": "2026-11-28",
-  "note": "Editor FIX tylko za nawias AeMC; usunięty dosłownie wg wskazania.",
+  "note": "Editor runda 2.",
   "portion": "P03",
+  "round": 3,
+  "textSha": "d932f4f0e33727ab",
+  "verdict": "PASS"
+ },
+ "PL040-0048#8383d509": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora).",
+  "portion": "P04",
   "round": 2,
-  "textSha": "ee3252fc92f972c6",
+  "textSha": "ac12fd070d1a6ba7",
+  "verdict": "PASS"
+ },
+ "PL040-0049#4b8a1769": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora).",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "8db50f597d822a44",
+  "verdict": "PASS"
+ },
+ "PL040-0049#83faabca": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "6f8e63105082eedb",
+  "verdict": "PASS"
+ },
+ "PL040-0050#7246d925": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora).",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "dcbc96d4ef85078d",
+  "verdict": "PASS"
+ },
+ "PL040-0050#8391e65f": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "d64ffd5ca9ab97e2",
+  "verdict": "PASS"
+ },
+ "PL040-0051#41ce523d": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "91b2e36bb4f1445b",
+  "verdict": "PASS"
+ },
+ "PL040-0051#ffb5bb90": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora).",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "21b39b4533ced1c5",
+  "verdict": "PASS"
+ },
+ "PL040-0053#e8e2f6ba": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "3930fd464f39580e",
+  "verdict": "PASS"
+ },
+ "PL040-0067#3a650085": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora).",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "d53d03f4c6a432d2",
+  "verdict": "PASS"
+ },
+ "PL040-0073#3bc6df13": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "44659fc92690f0f0",
+  "verdict": "PASS"
+ },
+ "PL040-0074#0f5a9b0c": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "4a84296475abb0d4",
   "verdict": "PASS"
  },
  "PL040-0086#12ee90e5": {

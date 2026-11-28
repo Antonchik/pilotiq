@@ -1,0 +1,87 @@
+[
+ {
+  "key": "PL040-0067#3a650085",
+  "verdict": "FIX",
+  "note": "Usunąć zdanie o rozluźnieniu mięśnia rzęskowego (zostaje: zmiana ostrości przez zmianę kształtu soczewki, akomodacja; cytaty l. 24012, 24015); pisownia „prezbiopia”; loc Chapter 12 tymczasowo akceptowalny (OCR zgubił nagłówek rozdz. 13)."
+ },
+ {
+  "key": "PL040-0048#8383d509",
+  "verdict": "FIX",
+  "note": "Oprzeć pierwsze zdanie na EU-1178-2011 MED.A.020 lit. b) pkt 2 (porada w centrum medycyny lotniczej lub u lekarza orzecznika przy rozpoczęciu przyjmowania leku); FAA tylko uzupełnienie; zastrzeżenie o braku obowiązku informowania lekarza zostawić."
+ },
+ {
+  "key": "PL040-0049#4b8a1769",
+  "verdict": "FIX",
+  "note": "Podstawa: MED.A.020 lit. b) pkt 2; pułapka „zacząć zażywać i latać” z lit. a) pkt 2; nazwać leki uspokajające (tranquilizers, Xanax w CAMI l. 1431/1435); dopisać „zasady FAA (USA)” przy FAA."
+ },
+ {
+  "key": "PL040-0050#7246d925",
+  "verdict": "FIX",
+  "note": "Klucz „łamie prawo” dotyczy polskiego pilota: oprzeć na MED.A.020 lit. a) pkt 2 rozp. 1178/2011 (loc „MED.A.020(a)(2)”, cytat po polsku); pułapka „prawo unijne ale nie polskie” odpada (rozporządzenie obowiązuje bezpośrednio); pomost „leki działające na OUN” oznaczyć jako wniosek."
+ },
+ {
+  "key": "PL040-0051#ffb5bb90",
+  "verdict": "FIX",
+  "note": "Oprzeć tekst na MED.A.020 lit. a) pkt 2 i lit. b) pkt 2 (dotyczy wszystkich posiadaczy licencji — odrzuca „tylko pilotów liniowych/skoczków”); FAA jako uzupełnienie albo usunąć."
+ },
+ {
+  "key": "PL040-0023#0d2a82f6",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL040-0024#afae17c7",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL040-0026#a430386d",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL040-0053#e8e2f6ba",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL040-0073#3bc6df13",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL040-0041#0e10088c",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL040-0024#9a4d19f3",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL040-0074#0f5a9b0c",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL040-0042#547f72d6",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL040-0049#83faabca",
+  "verdict": "FIX",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL040-0050#8391e65f",
+  "verdict": "FIX",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL040-0051#41ce523d",
+  "verdict": "FIX",
+  "note": "sameAs."
+ }
+]
