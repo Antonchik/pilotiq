@@ -3055,5 +3055,278 @@
     "sha256": "85b8772c60e784c89d18e6c480582097581f8a7340f1eb9e5d63d4cb3ef0af05",
     "bytes": 11503509,
     "fetched": "2026-11-28"
+  },
+  {
+    "id": "FAA-H-8083-21B",
+    "title_pl": "FAA Helicopter Flying Handbook (FAA-H-8083-21B)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook",
+    "format": "pdf",
+    "version": "Helicopter Flying Handbook (FAA-H-8083-21B); plik pobrany z faa.gov przez asystenta 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "FAA Helicopter Flying Handbook (FAA-H-8083-21B)",
+          "file": "faa-h-8083-21b.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 15,
+          "sha256": "88a2a6c72e163ea00b3dbf5f1f18538abeee28807516e8067fde31738bc641dc",
+          "bytes": 179110571
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "e0a3eca71d915ea0f43096a633f6bf22db62858b05928df914ba1f20698b92de",
+    "bytes": 179110571,
+    "fetched": "2026-11-28"
+  },
+  {
+    "id": "FAA-H-8083-31B",
+    "title_pl": "FAA Aviation Maintenance Technician Handbook – Airframe (FAA-H-8083-31B)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "format": "pdf",
+    "version": "Aviation Maintenance Technician Handbook–Airframe (FAA-H-8083-31B); plik pobrany z faa.gov 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "FAA Aviation Maintenance Technician Handbook – Airframe (FAA-H-8083-31B)",
+          "file": "faa-h-8083-31b.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 27,
+          "sha256": "e5adb2696b545344b42bf7bf93c113ea94ff1456e8f8f772a6b6b02e243c4f13",
+          "bytes": 111959636
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "7d46c4b0d6c557db78efa44bcbaca1269865cbf19b4b391d6e33e80b108654d9",
+    "bytes": 111959636,
+    "fetched": "2026-11-28"
+  },
+  {
+    "id": "FAA-H-8083-32B",
+    "title_pl": "FAA Aviation Maintenance Technician Handbook – Powerplant (FAA-H-8083-32B)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "format": "pdf",
+    "version": "Aviation Maintenance Technician Handbook–Powerplant (FAA-H-8083-32B); plik pobrany z faa.gov 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "FAA Aviation Maintenance Technician Handbook – Powerplant (FAA-H-8083-32B)",
+          "file": "faa-h-8083-32b.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 22,
+          "sha256": "7fe4ee09e6593af9307df1d1088d93be39ffa3839ad376ed975c0c952a066eb2",
+          "bytes": 214668861
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "18cf53463d0d31f5d183d1b364b34d67293e6dff139f118171c1c445fa40018b",
+    "bytes": 214668861,
+    "fetched": "2026-11-28"
+  },
+  {
+    "id": "FAA-H-8083-3C",
+    "title_pl": "FAA Airplane Flying Handbook (FAA-H-8083-3C)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "format": "pdf",
+    "version": "Airplane Flying Handbook (FAA-H-8083-3C); plik pobrany z faa.gov 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Dokument rządu USA (FAA): utwór rządu federalnego, w domenie publicznej (17 U.S.C. § 105); angielski tekst, nie polskie urzędowe tłumaczenie. Cytujemy tylko fragmenty angielskie; objaśnienia piszemy po polsku własnymi słowami. Źródło amerykańskie: jednostki i niektóre definicje różnią się od europejskich (patrz STYLE.md).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "FAA-HANDBOOKS",
+      "files": [
+        {
+          "section": "FAA Airplane Flying Handbook (FAA-H-8083-3C)",
+          "file": "faa-h-8083-3c.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 22,
+          "sha256": "90dda95dcbe992bd798f1932b02b5a02d620d8344565c0516a6917f29dea1f8d",
+          "bytes": 273248888
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "eb700b27ca30ae6b598e0ceb3728890436025f12778fed0dbc1debf7b50b129b",
+    "bytes": 273248888,
+    "fetched": "2026-11-28"
+  },
+  {
+    "id": "US-ARMY-FM-4-25-11",
+    "title_pl": "US Army FM 4-25.11 First Aid",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://archive.org/details/FM4-25x11",
+    "format": "pdf",
+    "version": "FM 4-25.11 / NTRP 4-02.1 / AFMAN 44-163(I) First Aid; kopia z archive.org (znacznik public domain) pobrana 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Publikacja rządu USA (Departament Armii), znacznik publicznej domeny na archive.org; angielski tekst. Cytujemy tylko fragmenty angielskie; objaśnienia po polsku własnymi słowami. Zalecenia amerykańskie (wojskowe), nie polskie wytyczne ERC/PRC.",
+    "fetch": {
+      "mode": "manual",
+      "dir": "US-GOV-MANUALS",
+      "files": [
+        {
+          "section": "US Army FM 4-25.11 First Aid",
+          "file": "fm-4-25-11-first-aid.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 10,
+          "sha256": "62010e9dcc9204badd5940154d8b580260776405dba7bd5d99544722fdeb4ce3",
+          "bytes": 2600639
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "d5ce22c8051aaba6e4f170404ed29bfa6e4b071ec06068be97fdac12ae663e88",
+    "bytes": 2600639,
+    "fetched": "2026-11-28"
+  },
+  {
+    "id": "US-ARMY-FM-3-25-26",
+    "title_pl": "US Army FM 3-25.26 Map Reading and Land Navigation",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://archive.org/details/FM3-25x26",
+    "format": "pdf",
+    "version": "FM 3-25.26 Map Reading and Land Navigation; kopia z archive.org (znacznik public domain) pobrana 28.11.2026",
+    "reuse": "public-domain",
+    "allowQuote": true,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Publikacja rządu USA (Departament Armii), znacznik publicznej domeny na archive.org; angielski tekst; nawigacja lądowa (sprawdzaj przydatność dla lotnictwa).",
+    "fetch": {
+      "mode": "manual",
+      "dir": "US-GOV-MANUALS",
+      "files": [
+        {
+          "section": "US Army FM 3-25.26 Map Reading and Land Navigation",
+          "file": "fm-3-25-26-map-reading.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 7,
+          "sha256": "bf92a942048931c59f2b48b366acd9b5f8f40120b0866d702dec799a4e8be24c",
+          "bytes": 8167056
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "ff76ea9118b8ac22fcfdaae8e1d2d9bd31b897092f2fc5910fbe4511e0bc5c63",
+    "bytes": 8167056,
+    "fetched": "2026-11-28"
+  },
+  {
+    "id": "US-NAVY-AERO-1960",
+    "title_pl": "US Navy: Aerodynamics for Naval Aviators (NAVWEPS 00-80T-80, 1960)",
+    "kind": "faa",
+    "lang": "en",
+    "status": "available",
+    "url": "https://archive.org/details/aerodynamics-for-naval-aviators-u.-s.-navy-1960",
+    "format": "pdf",
+    "version": "Aerodynamics for Naval Aviators (NAVWEPS 00-80T-80, 1960); warstwa tekstowa OCR z archive.org (zawiera błędy), pobrano 28.11.2026",
+    "reuse": "reference-only",
+    "allowQuote": false,
+    "terms_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "terms_note": "Publikacja US Navy 1960; status publicznej domeny niezweryfikowany (archive.org nie podaje znacznika) oraz tekst OCR z błędami — używać wyłącznie jako odnośnika, bez cytatów.",
+    "fetch": {
+      "mode": "manual",
+      "dir": "US-GOV-MANUALS",
+      "files": [
+        {
+          "section": "US Navy: Aerodynamics for Naval Aviators (NAVWEPS 00-80T-80, 1960)",
+          "file": "aerodynamics-for-naval-aviators-1960.pdf",
+          "profile": "faa-hb",
+          "lang": "en",
+          "head": [],
+          "foot": [
+            "^\\d{1,2}-\\d{1,3}$",
+            "^[A-E]-\\d{1,3}$",
+            "^[ivxl]+$"
+          ],
+          "bodyPage": 17,
+          "sha256": "0b1422ea44d149710bbbe3eba293e6d91fcdd0d93fd5f049061da47fe2e3c8e2",
+          "bytes": 18885112
+        }
+      ]
+    },
+    "noLegalState": true,
+    "sha256": "8764b2ee39f1834a5c4556af4a2fa40a93e481d127877154f63f7870fb00b0e9",
+    "bytes": 18885112,
+    "fetched": "2026-11-28"
   }
 ]
