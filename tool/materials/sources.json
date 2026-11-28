@@ -2974,5 +2974,86 @@
     "sha256": "20c71d818273237985e8da291d81819f884110defd14307f7dcd861b8fd29b53",
     "bytes": 24780786,
     "fetched": "2026-11-28"
+  },
+  {
+    "id": "ERC-2025-BROSZURA",
+    "title_pl": "Resuscytacja dla każdego według Wytycznych Europejskiej Rady Resuscytacji 2025 (broszura, tłumaczenie polskie)",
+    "kind": "erc",
+    "lang": "pl",
+    "status": "available",
+    "url": "https://www.erc.edu",
+    "format": "pdf",
+    "version": "ERC Guidelines 2025, broszura „Resuscytacja dla każdego” w polskim tłumaczeniu; plik dostarczony przez właściciela",
+    "reuse": "reference-only",
+    "allowQuote": false,
+    "terms_url": "https://www.erc.edu",
+    "terms_note": "© European Resuscitation Council 2025, wszelkie prawa zastrzeżone: tylko odnośniki i własny pokaz faktów, bez cytatów.",
+    "fetch": {
+      "mode": "manual",
+      "dir": "OWNER-PRC",
+      "files": [
+        {
+          "section": "Broszura ERC 2025",
+          "file": "Broszura-ERC-2025.pdf",
+          "profile": "pdf-sections",
+          "lang": "pl",
+          "sections": [
+            {
+              "name": "Wprowadzenie",
+              "from": 4
+            },
+            {
+              "name": "Epidemiologia w resuscytacji",
+              "from": 14
+            },
+            {
+              "name": "Systemy ratujące życie",
+              "from": 17
+            },
+            {
+              "name": "Podstawowe zabiegi resuscytacyjne u dorosłych",
+              "from": 23
+            },
+            {
+              "name": "Zaawansowane zabiegi resuscytacyjne u dorosłych",
+              "from": 31
+            },
+            {
+              "name": "Zabiegi resuscytacyjne u dzieci",
+              "from": 33
+            },
+            {
+              "name": "Resuscytacja noworodków",
+              "from": 41
+            },
+            {
+              "name": "Resuscytacja dorosłych w sytuacjach szczególnych",
+              "from": 43
+            },
+            {
+              "name": "Edukacja w resuscytacji",
+              "from": 48
+            },
+            {
+              "name": "Etyka w resuscytacji",
+              "from": 51
+            },
+            {
+              "name": "Pierwsza pomoc",
+              "from": 55
+            },
+            {
+              "name": "Jak ERC opracowuje wytyczne",
+              "from": 65
+            }
+          ],
+          "sha256": "2dd3a5eb3957f9602e6d231fe2ebb47d2194a0b7189de59c3a7df213df256488",
+          "bytes": 11503509
+        }
+      ]
+    },
+    "sha256": "85b8772c60e784c89d18e6c480582097581f8a7340f1eb9e5d63d4cb3ef0af05",
+    "bytes": 11503509,
+    "fetched": "2026-11-28"
   }
 ]
