@@ -1,4 +1,5 @@
 import 'package:pilotiq/src/bank/models.dart';
+import 'package:pilotiq/src/dashboard/dashboard_data.dart' show endOfLocalDay;
 import 'package:pilotiq/src/domain/mistakes.dart';
 import 'package:pilotiq/src/progress/question_progress.dart';
 
@@ -58,8 +59,12 @@ class SubjectStats {
 
 bool _isSeen(QuestionProgress? p) => p != null && p.seen > 0;
 
+/// Due today: same horizon as the dashboard (end of the local day).
 bool _isDue(QuestionProgress? p, DateTime now) =>
-    p != null && p.seen > 0 && p.dueAt != null && !p.dueAt!.isAfter(now);
+    p != null &&
+    p.seen > 0 &&
+    p.dueAt != null &&
+    !p.dueAt!.isAfter(endOfLocalDay(now));
 
 /// Counters of [questions] (usually one subject) from the stored [progress].
 SubjectStats computeSubjectStats(

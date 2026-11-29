@@ -8,7 +8,6 @@ import 'package:pilotiq/src/bank/question_bank_repository.dart';
 import 'package:pilotiq/src/domain/catalog.dart';
 import 'package:pilotiq/src/localization/generated/app_localizations.dart';
 import 'package:pilotiq/src/materials/materials_disclaimer.dart';
-import 'package:pilotiq/src/materials/materials_providers.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 /// Package info is read from the platform once and then cached.
@@ -138,19 +137,14 @@ class _BankSourceLine extends ConsumerWidget {
   }
 }
 
-/// Disclaimer of the study materials with the date of their legal state.
-/// The About screen is opened by the user, so reading the (small) materials
-/// asset here does not happen at start-up.
-class _MaterialsNote extends ConsumerWidget {
+/// Disclaimer of the study materials. The legal state date differs by
+/// subject, so it is shown with each subject's study notes, not here.
+class _MaterialsNote extends StatelessWidget {
   const _MaterialsNote();
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final materials = ref.watch(materialsProvider(SubjectId.airLaw)).value;
-    return MaterialsDisclaimer(
-      key: const Key('about_materials'),
-      legalStateAsOf: materials?.legalStateAsOf,
-      polishOnlyNote: true,
-    );
-  }
+  Widget build(BuildContext context) => const MaterialsDisclaimer(
+    key: Key('about_materials'),
+    polishOnlyNote: true,
+  );
 }

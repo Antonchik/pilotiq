@@ -5,7 +5,6 @@ CO ZNAJDZIESZ W APLIKACJI
 • Naukę z natychmiastową informacją zwrotną, zakładki i statystyki pokrycia oraz poprawności.
 • Symulacje egzaminu dla każdego przedmiotu, z historią podejść.
 • Datę egzaminu, dzienny cel, serię dni nauki i przypomnienia.
-• Orientacyjną ocenę gotowości z każdego przedmiotu.
 • Polski i angielski interfejs; pytania w języku polskim, dla PPL(A) i PPL(H) z angielskim podglądem.
 • Pytania działają bez internetu.
 
@@ -16,7 +15,7 @@ PREMIUM
 • Powtórki w odstępach dla pytań do powtórzenia.
 • Szczegółowa gotowość z każdego przedmiotu.
 • Objaśnienia do pytań ze wszystkich dziewięciu przedmiotów (po polsku), z odwołaniami do źródeł, oraz konspekty z prawa lotniczego i meteorologii. W darmowej wersji dostępna jest próbka.
-• Pytania, do których nie ma jeszcze sprawdzonego objaśnienia, są oznaczone i uzupełniane w kolejnych wersjach.
+• Objaśnienia są uzupełniane w kolejnych wersjach.
 
 PLANY
 • Na zawsze: jednorazowa płatność, bez odnawiania.
@@ -30,5 +29,5 @@ WAŻNE
 • Ocena gotowości jest orientacyjna i nie gwarantuje wyniku egzaminu.
 • Materiały nie zastępują szkolenia w ATO/DTO ani aktualnych przepisów.
 
-Regulamin: https://antonchik.github.io/pilotiq_tos/
-Polityka prywatności: https://www.termsfeed.com/live/da031152-c5f9-4dd0-a4e6-42d78de414ae
+Regulamin: https://anton.antonchik.com/terms/pilotiq/
+Polityka prywatności: https://anton.antonchik.com/privacy/pilotiq/

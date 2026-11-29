@@ -5,7 +5,6 @@ WHAT YOU GET
 • Learning with instant feedback, bookmarks, and coverage and accuracy statistics.
 • Exam simulations for every subject, with a history of attempts.
 • Exam date, daily goal, study streak and reminders.
-• An approximate readiness estimate for every subject.
 • Polish and English interface; questions are in Polish, with an English preview for PPL(A) and PPL(H).
 • Questions work offline.
 
@@ -16,7 +15,7 @@ PREMIUM
 • Spaced repetition for questions due for review.
 • Detailed readiness for every subject.
 • Explanations for questions in all nine subjects (in Polish), with references to the sources, and study notes for air law and meteorology. A free sample is included.
-• Questions without a verified explanation yet are marked and are filled in in later versions.
+• More explanations are added in later versions.
 
 PLANS
 • Lifetime: one-time payment, no renewal.
@@ -30,5 +29,5 @@ IMPORTANT
 • The readiness estimate is approximate and does not guarantee an exam result.
 • The materials do not replace ATO/DTO training or the current regulations.
 
-Terms: https://antonchik.github.io/pilotiq_tos/
-Privacy policy: https://www.termsfeed.com/live/da031152-c5f9-4dd0-a4e6-42d78de414ae
+Terms: https://anton.antonchik.com/terms/pilotiq/
+Privacy policy: https://anton.antonchik.com/privacy/pilotiq/

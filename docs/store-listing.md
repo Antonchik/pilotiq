@@ -30,13 +30,13 @@ Theory exam prep: PPL, SPL
 
 ### Рекламный текст, PL
 ```
-Ucz się do egzaminu teoretycznego ULC: pytania PPL(A), PPL(H), SPL i BPL, symulacje egzaminu i powtórki w odstępach. Orientacyjna gotowość z każdego przedmiotu.
+Ucz się do egzaminu teoretycznego ULC: pytania PPL(A), PPL(H), SPL i BPL, symulacje egzaminu i powtórki w odstępach. Objaśnienia do pytań ze wszystkich przedmiotów.
 ```
 *160 / 170*
 
 ### Рекламный текст, EN
 ```
-Prepare for the ULC theory exam: PPL(A), PPL(H), SPL and BPL questions, exam simulations and spaced repetition. Approximate readiness for every subject.
+Prepare for the ULC theory exam: PPL(A), PPL(H), SPL and BPL questions, exam simulations and spaced repetition. Explanations for questions in every subject.
 ```
 *152 / 170*
 
@@ -85,7 +85,6 @@ CO ZNAJDZIESZ W APLIKACJI
 • Naukę z natychmiastową informacją zwrotną, zakładki i statystyki pokrycia oraz poprawności.
 • Symulacje egzaminu dla każdego przedmiotu, z historią podejść.
 • Datę egzaminu, dzienny cel, serię dni nauki i przypomnienia.
-• Orientacyjną ocenę gotowości z każdego przedmiotu.
 • Polski i angielski interfejs; pytania w języku polskim, dla PPL(A) i PPL(H) z angielskim podglądem.
 • Pytania działają bez internetu.
 
@@ -96,7 +95,7 @@ PREMIUM
 • Powtórki w odstępach dla pytań do powtórzenia.
 • Szczegółowa gotowość z każdego przedmiotu.
 • Objaśnienia do pytań ze wszystkich dziewięciu przedmiotów (po polsku), z odwołaniami do źródeł, oraz konspekty z prawa lotniczego i meteorologii. W darmowej wersji dostępna jest próbka.
-• Pytania, do których nie ma jeszcze sprawdzonego objaśnienia, są oznaczone i uzupełniane w kolejnych wersjach.
+• Objaśnienia są uzupełniane w kolejnych wersjach.
 
 PLANY
 • Na zawsze: jednorazowa płatność, bez odnawiania.
@@ -110,8 +109,8 @@ WAŻNE
 • Ocena gotowości jest orientacyjna i nie gwarantuje wyniku egzaminu.
 • Materiały nie zastępują szkolenia w ATO/DTO ani aktualnych przepisów.
 
-Regulamin: https://antonchik.github.io/pilotiq_tos/
-Polityka prywatności: https://www.termsfeed.com/live/da031152-c5f9-4dd0-a4e6-42d78de414ae
+Regulamin: https://anton.antonchik.com/terms/pilotiq/
+Polityka prywatności: https://anton.antonchik.com/privacy/pilotiq/
 ```
 *2037 / 4000*
 
@@ -124,7 +123,6 @@ WHAT YOU GET
 • Learning with instant feedback, bookmarks, and coverage and accuracy statistics.
 • Exam simulations for every subject, with a history of attempts.
 • Exam date, daily goal, study streak and reminders.
-• An approximate readiness estimate for every subject.
 • Polish and English interface; questions are in Polish, with an English preview for PPL(A) and PPL(H).
 • Questions work offline.
 
@@ -135,7 +133,7 @@ PREMIUM
 • Spaced repetition for questions due for review.
 • Detailed readiness for every subject.
 • Explanations for questions in all nine subjects (in Polish), with references to the sources, and study notes for air law and meteorology. A free sample is included.
-• Questions without a verified explanation yet are marked and are filled in in later versions.
+• More explanations are added in later versions.
 
 PLANS
 • Lifetime: one-time payment, no renewal.
@@ -149,8 +147,8 @@ IMPORTANT
 • The readiness estimate is approximate and does not guarantee an exam result.
 • The materials do not replace ATO/DTO training or the current regulations.
 
-Terms: https://antonchik.github.io/pilotiq_tos/
-Privacy policy: https://www.termsfeed.com/live/da031152-c5f9-4dd0-a4e6-42d78de414ae
+Terms: https://anton.antonchik.com/terms/pilotiq/
+Privacy policy: https://anton.antonchik.com/privacy/pilotiq/
 ```
 *1992 / 4000*
 

@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart' show basicLocaleListResolution;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_ce/hive.dart';
+import 'package:pilotiq/src/dashboard/dashboard_data.dart' show endOfLocalDay;
 import 'package:pilotiq/src/localization/generated/app_localizations.dart';
 import 'package:pilotiq/src/notifications/fake_notification_service.dart';
 import 'package:pilotiq/src/notifications/local_notification_service.dart';
@@ -290,7 +291,10 @@ class ReminderCoordinator extends Notifier<ReminderStatus> {
       if (!ref.mounted) return;
       var due = 0;
       try {
-        due = (await repository.dueQuestions(settings.licence, now)).length;
+        due = (await repository.dueQuestions(
+          settings.licence,
+          endOfLocalDay(now),
+        )).length;
       } on Object catch (e) {
         debugPrint('Counting due questions for the reminders failed: $e');
       }

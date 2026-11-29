@@ -32,6 +32,7 @@ final lightAppTheme = ThemeData(
 final darkAppTheme = ThemeData(
   useMaterial3: true,
   brightness: Brightness.dark,
+  colorSchemeSeed: primary,
   fontFamily: fontFamily,
   appBarTheme: const AppBarTheme(
     elevation: 5,

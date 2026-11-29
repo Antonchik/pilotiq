@@ -102,6 +102,29 @@ void main() {
     expect(ids(queue), ['PL010-0004', 'PL010-0002', 'PL010-0003']);
   });
 
+  test('due later today counts as due today, tomorrow does not', () {
+    final progress = {
+      'PL010-0001': p(
+        'PL010-0001',
+        correct: 1,
+        due: now.add(const Duration(hours: 8)),
+      ),
+      'PL010-0002': p(
+        'PL010-0002',
+        correct: 1,
+        due: DateTime(2026, 5, 11, 0, 1),
+      ),
+    };
+    expect(computeSubjectStats(questions, progress, now).due, 1);
+    final queue = buildPracticeQueue(
+      mode: PracticeMode.review,
+      questions: questions,
+      progress: progress,
+      now: now,
+    );
+    expect(ids(queue), ['PL010-0001']);
+  });
+
   test('mistakes: wrong and fewer than two correct in a row', () {
     final progress = {
       'PL010-0001': p('PL010-0001', wrong: 1),

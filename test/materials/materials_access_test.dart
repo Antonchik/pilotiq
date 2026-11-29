@@ -233,7 +233,7 @@ void main() {
       );
       expect(
         find.text(
-          'Explanations of the questions in nine subjects and study notes (air law, meteorology)',
+          'Explanations of the questions in all nine subjects and study notes for air law and meteorology (in Polish only)',
         ),
         findsOneWidget,
       );
@@ -248,7 +248,7 @@ void main() {
       expect(find.text('Objaśnienia i konspekty — w Premium'), findsOneWidget);
       expect(
         find.text(
-          'Objaśnienia do pytań z dziewięciu przedmiotów i konspekty (prawo lotnicze, meteorologia)',
+          'Objaśnienia do pytań ze wszystkich dziewięciu przedmiotów i konspekty z prawa lotniczego i meteorologii (po polsku)',
         ),
         findsOneWidget,
       );
