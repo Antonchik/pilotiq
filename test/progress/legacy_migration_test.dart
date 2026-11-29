@@ -182,16 +182,40 @@ void main() {
   });
 
   test(
-    'a legacy file with a garbage tail makes the run fail and stays intact',
+    'a legacy file with a garbage tail is skipped, stays intact and the other '
+    'boxes are still migrated',
     () async {
       final file = File('${dir.path}/ppla.hive');
       final damaged = [...file.readAsBytesSync(), 1, 2, 3, 4, 5, 6, 7];
       file.writeAsBytesSync(damaged);
-      expect(await migration.run(), MigrationOutcome.failed);
+      expect(await migration.run(), MigrationOutcome.migrated);
       expect(file.readAsBytesSync(), damaged);
-      expect((await repo.loadSettings()).schemaVersion, 0);
+      expect(await repo.attempts(Licence.ppla), isEmpty);
+      expect(
+        await repo.attempts(Licence.pplh, subject: SubjectId.meteorology),
+        hasLength(1),
+      );
+      // the broken box is not retried forever
+      expect((await repo.loadSettings()).schemaVersion, 2);
+      expect(await migration.run(), MigrationOutcome.alreadyDone);
     },
   );
+
+  test('a HiveError of one box does not block the boxes after it', () async {
+    final partial = LegacyMigration(
+      repository: repo,
+      openBox: (name) async {
+        if (name == 'ppla') throw HiveError('corrupted');
+        return Hive.openBox<dynamic>(name);
+      },
+    );
+    expect(await partial.run(), MigrationOutcome.migrated);
+    expect(await repo.attempts(Licence.ppla), isEmpty);
+    expect(
+      await repo.attempts(Licence.pplh, subject: SubjectId.meteorology),
+      hasLength(1),
+    );
+  });
 
   test('a stale settings object cannot roll schemaVersion back', () async {
     // object read before the migration (wrong order in the caller)

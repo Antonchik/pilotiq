@@ -113,6 +113,10 @@ class DashboardData {
 
   double get coverage =>
       totalQuestions == 0 ? 0 : coveredQuestions / totalQuestions;
+
+  /// Whole percent, rounded down: 100 only when every question is covered.
+  int get coveragePercent =>
+      totalQuestions == 0 ? 0 : coveredQuestions * 100 ~/ totalQuestions;
   double get accuracy {
     final answers = correctAnswers + wrongAnswers;
     return answers == 0 ? 0 : correctAnswers / answers;

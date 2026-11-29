@@ -119,7 +119,7 @@
   "@practiceLockedTitle": {
     "description": "Title of the locked-mode screen"
   },
-  "practiceLockedBody": "My mistakes and spaced review are available in Premium.",
+  "practiceLockedBody": "My mistakes and spaced repetition are available in Premium.",
   "@practiceLockedBody": {
     "description": "Body of the locked-mode screen"
   },
@@ -193,7 +193,7 @@
   "@practiceSaveError": {
     "description": "Shown when an answer could not be stored"
   },
-  "practiceSaveRetry": "Retry",
+  "practiceSaveRetry": "Try again",
   "@practiceSaveRetry": {
     "description": "Retry storing the answer"
   },

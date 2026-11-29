@@ -3,7 +3,7 @@
   "@materialsTileTitle": {
     "description": "Subject screen tile opening the study notes of the subject"
   },
-  "materialsTileDescription": "Topic summaries with references to the regulations (in Polish)",
+  "materialsTileDescription": "Study notes with references to the regulations (in Polish)",
   "@materialsTileDescription": {
     "description": "Description of the study notes tile"
   },

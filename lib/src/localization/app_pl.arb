@@ -13,7 +13,7 @@
   "questionLanguageEnglishHint": "Pytania po angielsku są dostępne dla PPL(A) i PPL(H).",
   "questionShownAsPublishedNote": "Pytanie pokazane w oryginalnej postaci ULC.",
   "bankLoadError": "Nie udało się wczytać bazy pytań.",
-  "bankRetryLabel": "Ponów",
+  "bankRetryLabel": "Spróbuj ponownie",
   "bankSourceNote": "Źródło: {source}; data bazy {date}",
   "subjectQuestionCount": "{count, plural, one{{count} pytanie} few{{count} pytania} many{{count} pytań} other{{count} pytania}}",
   "subjectModeMistakesTitle": "MOJE BŁĘDY",
@@ -35,7 +35,7 @@
   "navigationSubjectTitle": "Nawigacja",
   "performanceSubjectTitle": "Osiągi i planowanie lotu",
   "generalKnowledgeSubjectTitle": "Ogólna wiedza o statku powietrznym",
-  "humanPerformanceSubjectTitle": "Człowiek możliwości i ograniczenia",
+  "humanPerformanceSubjectTitle": "Człowiek – możliwości i ograniczenia",
   "operationalProcedureSubjectTitle": "Procedury operacyjne",
   "principlesOfFlightSubjectTitle": "Zasady lotu",
   "airLawSubjectTooltip": "Prawo lotnicze",
@@ -44,17 +44,17 @@
   "navigationSubjectTooltip": "Nawigacja",
   "performanceSubjectTooltip": "Osiągi i planowanie lotu",
   "generalKnowledgeSubjectTooltip": "Ogólna wiedza o statku powietrznym",
-  "humanPerformanceSubjectTooltip": "Człowiek możliwości i ograniczenia",
+  "humanPerformanceSubjectTooltip": "Człowiek – możliwości i ograniczenia",
   "operationalProcedureSubjectTooltip": "Procedury operacyjne",
   "principlesOfFlightSubjectTooltip": "Zasady lotu",
   "returnToSubjectTitle": "Powrót do przedmiotu",
   "nextQuestion": "Następne pytanie",
   "fullQuizTitle": "WSZYSTKIE PYTANIA",
   "examQuizTitle": "SYMULATOR EGZAMINU",
-  "fullModeDescription": "Tryb ten umożliwia uczestnikom testu przećwiczenie i przejrzenie dużej liczby pytań oraz uczenie się na własnych błędach.",
-  "examModeDescription": "Tryb symulatora egzaminacyjnego symuluje rzeczywiste doświadczenie egzaminacyjne.",
+  "fullModeDescription": "Ćwicz wszystkie pytania z przedmiotu i ucz się na błędach.",
+  "examModeDescription": "Symulacja egzaminu w warunkach zbliżonych do rzeczywistych.",
   "goPremiumLabel": "Przejdź na Premium!",
-  "privacyPolicyLabel": "Polityka Prywatności",
+  "privacyPolicyLabel": "Polityka prywatności",
   "premiumTitle": "Premium",
   "termsOfServiceLabel": "Regulamin",
   "navToday": "Dziś",
@@ -94,7 +94,7 @@
   "@dashboardExamSetDate": {
     "description": "Button that opens the exam date picker"
   },
-  "dashboardGoalTitle": "Cel dnia",
+  "dashboardGoalTitle": "Cel dzienny",
   "@dashboardGoalTitle": {
     "description": "Daily goal card title"
   },
@@ -224,11 +224,11 @@
   "@dashboardLastExamNone": {
     "description": "Hint when there is no simulation"
   },
-  "dashboardPassed": "Zdany",
+  "dashboardPassed": "Zaliczony",
   "@dashboardPassed": {
     "description": "Exam passed badge"
   },
-  "dashboardFailed": "Niezdany",
+  "dashboardFailed": "Niezaliczony",
   "@dashboardFailed": {
     "description": "Exam failed badge"
   },
@@ -335,7 +335,7 @@
   "@settingsSaveError": {
     "description": "Shown when saving fails"
   },
-  "settingsRetry": "Ponów",
+  "settingsRetry": "Spróbuj ponownie",
   "@settingsRetry": {
     "description": "Retry action of a failed save"
   },
@@ -533,7 +533,7 @@
   "@examLimitTitle": {
     "description": "Title when the free exam is used"
   },
-  "examLimitBody": "Wykorzystano darmową symulację tego przedmiotu. Premium daje nieograniczone symulacje z historią i analizą tematów.",
+  "examLimitBody": "Wykorzystano darmową symulację tego przedmiotu. Premium daje nieograniczone symulacje i analizę tematów.",
   "@examLimitBody": {
     "description": "Body when the free exam is used"
   },
@@ -1699,7 +1699,7 @@
   "practiceLimitTitle": "Dzienny limit wykorzystany",
   "practiceLimitBody": "{count, plural, one{Bezpłatny dostęp obejmuje {count} odpowiedź dziennie.} few{Bezpłatny dostęp obejmuje {count} odpowiedzi dziennie.} many{Bezpłatny dostęp obejmuje {count} odpowiedzi dziennie.} other{Bezpłatny dostęp obejmuje {count} odpowiedzi dziennie.}} Wróć jutro albo przejdź na Premium, aby ćwiczyć bez limitu.",
   "practiceLockedTitle": "Funkcja Premium",
-  "practiceLockedBody": "Moje błędy i powtórki są dostępne w wersji Premium.",
+  "practiceLockedBody": "Moje błędy i powtórki w odstępach są dostępne w wersji Premium.",
   "practiceLockedBadge": "Premium",
   "practiceModeLearnStatus": "{count, plural, =0{Wszystkie pytania poznane} one{{count} pytanie jeszcze nieoglądane} few{{count} pytania jeszcze nieoglądane} many{{count} pytań jeszcze nieoglądanych} other{{count} pytania jeszcze nieoglądanego}}",
   "practiceModeMistakesStatus": "{count, plural, =0{Brak błędów} one{{count} pytanie do poprawy} few{{count} pytania do poprawy} many{{count} pytań do poprawy} other{{count} pytania do poprawy}}",
@@ -1710,7 +1710,7 @@
   "practiceSubjectNotStarted": "Jeszcze nie rozpoczęto",
   "practiceLoadError": "Nie udało się wczytać pytań.",
   "practiceSaveError": "Nie udało się zapisać odpowiedzi. Na razie nie jest liczona.",
-  "practiceSaveRetry": "Ponów",
+  "practiceSaveRetry": "Spróbuj ponownie",
   "practiceLimitRecheck": "Sprawdź ponownie",
   "practiceBookmarkError": "Nie udało się zapisać zakładki."
 }

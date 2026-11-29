@@ -101,7 +101,7 @@ void main() {
     expect(find.text('20 questions per day'), findsOneWidget);
     expect(Hive.box<dynamic>('config').get('dailyGoal'), isNull);
 
-    await tester.tap(find.text('Retry'));
+    await tester.tap(find.text('Try again'));
     await tester.pumpAndSettle();
     expect(Hive.box<dynamic>('config').get('dailyGoal'), 10);
     expect(find.text('10 questions per day'), findsOneWidget);

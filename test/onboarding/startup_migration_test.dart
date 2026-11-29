@@ -85,33 +85,36 @@ void main() {
     );
   });
 
-  test('a failed migration does not stop the start; old boxes stay', () async {
-    await copyFixtures(['config', 'ppla', 'pplh']);
-    // Damage a legacy box: the migration opens it without crash recovery.
-    final broken = File('${dir.path}/pplh.hive');
-    await broken.writeAsBytes(List<int>.filled(64, 0xFF));
-    final before = {
-      for (final f in dir.listSync().whereType<File>())
-        f.path: f.readAsBytesSync(),
-    };
-    final container = ProviderContainer();
-    addTearDown(container.dispose);
+  test(
+    'a damaged legacy box is skipped; the start goes on, old boxes stay',
+    () async {
+      await copyFixtures(['config', 'ppla', 'pplh']);
+      // Damage a legacy box: the migration opens it without crash recovery.
+      final broken = File('${dir.path}/pplh.hive');
+      await broken.writeAsBytes(List<int>.filled(64, 0xFF));
+      final before = {
+        for (final f in dir.listSync().whereType<File>())
+          f.path: f.readAsBytesSync(),
+      };
+      final container = ProviderContainer();
+      addTearDown(container.dispose);
 
-    expect(await runStartupMigration(container), MigrationOutcome.failed);
+      expect(await runStartupMigration(container), MigrationOutcome.migrated);
 
-    final settings = await container.read(userSettingsProvider.future);
-    expect(settings.schemaVersion, 0);
-    expect(settings.licence, Licence.ppla);
-    expect(container.read(themeModeProvider), ThemeMode.system);
-    for (final name in ['config', 'ppla', 'pplh']) {
-      final path = '${dir.path}/$name.hive';
-      expect(File(path).readAsBytesSync(), before[path], reason: name);
-    }
-  });
+      final settings = await container.read(userSettingsProvider.future);
+      expect(settings.schemaVersion, 2);
+      expect(settings.licence, Licence.ppla);
+      expect(container.read(themeModeProvider), ThemeMode.dark);
+      for (final name in ['ppla', 'pplh']) {
+        final path = '${dir.path}/$name.hive';
+        expect(File(path).readAsBytesSync(), before[path], reason: name);
+      }
+    },
+  );
 
   test('after a failure the next start migrates', () async {
     await copyFixtures(['config', 'ppla', 'pplh']);
-    final broken = File('${dir.path}/pplh.hive');
+    final broken = File('${dir.path}/config.hive');
     final good = broken.readAsBytesSync();
     await broken.writeAsBytes(List<int>.filled(64, 0xFF));
     var container = ProviderContainer();

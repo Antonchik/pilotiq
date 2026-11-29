@@ -69,13 +69,13 @@ void main() {
     test('19:00 and now 20:00: the first one is tomorrow at 19:00', () {
       final p = plan(now: at(2026, 11, 23, 20));
       expect(p.first.at, at(2026, 11, 24, 19));
-      expect(p, hasLength(13));
+      expect(p, hasLength(29));
     });
 
     test('19:00 and now 10:00: the first one is today at 19:00', () {
       final p = plan(now: at(2026, 11, 23, 10));
       expect(p.first.at, at(2026, 11, 23, 19));
-      expect(p, hasLength(14));
+      expect(p, hasLength(30));
     });
 
     test('exactly at the reminder time is already too late for today', () {
@@ -115,7 +115,7 @@ void main() {
     test('goal reached today: no reminder for today', () {
       final p = plan(now: at(2026, 11, 23, 10), answered: 20);
       expect(p.first.at, at(2026, 11, 24, 19));
-      expect(p, hasLength(13));
+      expect(p, hasLength(29));
     });
 
     test('goal exceeded counts as reached', () {
@@ -220,28 +220,25 @@ void main() {
 
     test('exam far away: the window still holds only the next days', () {
       final p = plan(now: at(2026, 11, 23, 10), exam: DateTime(2027, 6, 1));
-      expect(p, hasLength(14));
+      expect(p, hasLength(30));
       expect(p.first.body, contains('exam=190'));
     });
   });
 
   group('window', () {
-    test(
-      'at most 14 days, one per day, unique ids, far below the iOS limit',
-      () {
-        final p = plan(now: at(2026, 11, 23, 10), days: 100);
-        expect(p.length, lessThanOrEqualTo(maxScheduledReminders));
-        expect(maxScheduledReminders, lessThanOrEqualTo(64));
-        final defaultWindow = plan(now: at(2026, 11, 23, 10));
-        expect(defaultWindow, hasLength(14));
-        expect(defaultWindow.map((r) => r.id).toSet(), hasLength(14));
-        final days = defaultWindow.map(
-          (r) => (r.at.year, r.at.month, r.at.day),
-        );
-        expect(days.toSet(), hasLength(14));
-        expect(defaultWindow.last.at, at(2026, 12, 6, 19));
-      },
-    );
+    test('at most 30 days, one per day, unique ids, far below the iOS limit', () {
+      final p = plan(now: at(2026, 11, 23, 10), days: 100);
+      expect(p.length, lessThanOrEqualTo(maxScheduledReminders));
+      expect(maxScheduledReminders, lessThanOrEqualTo(64));
+      // Study reminders plus the one renewal reminder fit under the iOS limit.
+      expect(reminderWindowDays + 1, lessThan(64));
+      final defaultWindow = plan(now: at(2026, 11, 23, 10));
+      expect(defaultWindow, hasLength(30));
+      expect(defaultWindow.map((r) => r.id).toSet(), hasLength(30));
+      final days = defaultWindow.map((r) => (r.at.year, r.at.month, r.at.day));
+      expect(days.toSet(), hasLength(30));
+      expect(defaultWindow.last.at, at(2026, 12, 22, 19));
+    });
 
     test('planning twice gives the same list (nothing is duplicated)', () {
       final a = plan(now: at(2026, 11, 23, 10), exam: DateTime(2026, 12, 3));
@@ -258,7 +255,7 @@ void main() {
     test('spring: the reminder stays at 19:00 on the wall clock', () {
       // Clocks go forward on Sunday 2027-03-28.
       final p = plan(now: at(2027, 3, 25, 10));
-      expect(p, hasLength(14));
+      expect(p, hasLength(30));
       for (final r in p) {
         expect((r.at.hour, r.at.minute), (19, 0), reason: '${r.at}');
       }
@@ -279,7 +276,7 @@ void main() {
       expect(byDay[24]!.timeZoneOffset, const Duration(hours: 2));
       expect(byDay[25]!.timeZoneOffset, const Duration(hours: 1));
       expect(byDay[25]!.difference(byDay[24]!), const Duration(hours: 25));
-      expect(p.map((r) => r.id).toSet(), hasLength(14));
+      expect(p.map((r) => r.id).toSet(), hasLength(30));
     });
 
     test('a time that does not exist on the day of the change still gives one '
@@ -288,8 +285,8 @@ void main() {
       final onTheDay = p.where((r) => r.at.day == 28).toList();
       expect(onTheDay, hasLength(1));
       expect(onTheDay.single.at.month, 3);
-      // Neither lost nor doubled: 14 days, 14 reminders in order.
-      expect(p, hasLength(13));
+      // Neither lost nor doubled: 30 days, 29 reminders in order.
+      expect(p, hasLength(29));
       for (var i = 1; i < p.length; i++) {
         expect(p[i].at.isAfter(p[i - 1].at), isTrue);
       }

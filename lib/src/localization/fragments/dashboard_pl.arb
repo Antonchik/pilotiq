@@ -36,7 +36,7 @@
   "@dashboardExamSetDate": {
     "description": "Button that opens the exam date picker"
   },
-  "dashboardGoalTitle": "Cel dnia",
+  "dashboardGoalTitle": "Cel dzienny",
   "@dashboardGoalTitle": {
     "description": "Daily goal card title"
   },
@@ -166,11 +166,11 @@
   "@dashboardLastExamNone": {
     "description": "Hint when there is no simulation"
   },
-  "dashboardPassed": "Zdany",
+  "dashboardPassed": "Zaliczony",
   "@dashboardPassed": {
     "description": "Exam passed badge"
   },
-  "dashboardFailed": "Niezdany",
+  "dashboardFailed": "Niezaliczony",
   "@dashboardFailed": {
     "description": "Exam failed badge"
   },
@@ -277,7 +277,7 @@
   "@settingsSaveError": {
     "description": "Shown when saving fails"
   },
-  "settingsRetry": "Ponów",
+  "settingsRetry": "Spróbuj ponownie",
   "@settingsRetry": {
     "description": "Retry action of a failed save"
   },

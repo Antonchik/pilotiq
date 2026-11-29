@@ -80,7 +80,7 @@ class SubjectItem extends ConsumerWidget {
                           const SizedBox(height: 4),
                           Text(
                             stats.hasAnswers
-                                ? '${local.practiceSubjectCoverage((stats.coverage * 100).round())} · '
+                                ? '${local.practiceSubjectCoverage(stats.coveragePercent)} · '
                                       '${local.practiceSubjectAccuracy((stats.accuracy * 100).round())}'
                                 : local.practiceSubjectNotStarted,
                             style: Theme.of(context).textTheme.bodySmall,

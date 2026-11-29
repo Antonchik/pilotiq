@@ -54,7 +54,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get bankLoadError => 'Nie udało się wczytać bazy pytań.';
 
   @override
-  String get bankRetryLabel => 'Ponów';
+  String get bankRetryLabel => 'Spróbuj ponownie';
 
   @override
   String bankSourceNote(String source, String date) {
@@ -137,7 +137,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get humanPerformanceSubjectTitle =>
-      'Człowiek możliwości i ograniczenia';
+      'Człowiek – możliwości i ograniczenia';
 
   @override
   String get operationalProcedureSubjectTitle => 'Procedury operacyjne';
@@ -166,7 +166,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get humanPerformanceSubjectTooltip =>
-      'Człowiek możliwości i ograniczenia';
+      'Człowiek – możliwości i ograniczenia';
 
   @override
   String get operationalProcedureSubjectTooltip => 'Procedury operacyjne';
@@ -188,17 +188,17 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get fullModeDescription =>
-      'Tryb ten umożliwia uczestnikom testu przećwiczenie i przejrzenie dużej liczby pytań oraz uczenie się na własnych błędach.';
+      'Ćwicz wszystkie pytania z przedmiotu i ucz się na błędach.';
 
   @override
   String get examModeDescription =>
-      'Tryb symulatora egzaminacyjnego symuluje rzeczywiste doświadczenie egzaminacyjne.';
+      'Symulacja egzaminu w warunkach zbliżonych do rzeczywistych.';
 
   @override
   String get goPremiumLabel => 'Przejdź na Premium!';
 
   @override
-  String get privacyPolicyLabel => 'Polityka Prywatności';
+  String get privacyPolicyLabel => 'Polityka prywatności';
 
   @override
   String get premiumTitle => 'Premium';
@@ -243,7 +243,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get dashboardExamSetDate => 'Ustaw datę';
 
   @override
-  String get dashboardGoalTitle => 'Cel dnia';
+  String get dashboardGoalTitle => 'Cel dzienny';
 
   @override
   String dashboardGoalValue(int answered, int goal) {
@@ -355,10 +355,10 @@ class AppLocalizationsPl extends AppLocalizations {
   String get dashboardLastExamNone => 'Brak symulacji egzaminu.';
 
   @override
-  String get dashboardPassed => 'Zdany';
+  String get dashboardPassed => 'Zaliczony';
 
   @override
-  String get dashboardFailed => 'Niezdany';
+  String get dashboardFailed => 'Niezaliczony';
 
   @override
   String dashboardAttemptResult(int percent, String date) {
@@ -445,7 +445,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get settingsSaveError => 'Nie udało się zapisać ustawienia.';
 
   @override
-  String get settingsRetry => 'Ponów';
+  String get settingsRetry => 'Spróbuj ponownie';
 
   @override
   String get settingsAboutSubtitle => 'Wersja, źródła i informacje prawne';
@@ -606,7 +606,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get examLimitBody =>
-      'Wykorzystano darmową symulację tego przedmiotu. Premium daje nieograniczone symulacje z historią i analizą tematów.';
+      'Wykorzystano darmową symulację tego przedmiotu. Premium daje nieograniczone symulacje i analizę tematów.';
 
   @override
   String get examLimitHistory => 'Otwórz historię';
@@ -1687,7 +1687,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get practiceLockedBody =>
-      'Moje błędy i powtórki są dostępne w wersji Premium.';
+      'Moje błędy i powtórki w odstępach są dostępne w wersji Premium.';
 
   @override
   String get practiceLockedBadge => 'Premium';
@@ -1769,7 +1769,7 @@ class AppLocalizationsPl extends AppLocalizations {
       'Nie udało się zapisać odpowiedzi. Na razie nie jest liczona.';
 
   @override
-  String get practiceSaveRetry => 'Ponów';
+  String get practiceSaveRetry => 'Spróbuj ponownie';
 
   @override
   String get practiceLimitRecheck => 'Sprawdź ponownie';

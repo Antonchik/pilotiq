@@ -82,10 +82,10 @@ void main() {
       await useSettings({'reminderTime': '19:00'});
       await coordinator().reschedule(force: true);
 
-      expect(service.scheduled, hasLength(14));
+      expect(service.scheduled, hasLength(30));
       expect(
         container.read(reminderCoordinatorProvider),
-        const ReminderStatus(ReminderPhase.scheduled, 14),
+        const ReminderStatus(ReminderPhase.scheduled, 30),
       );
       expect(
         service.scheduledSorted.first.at,
@@ -152,7 +152,7 @@ void main() {
       // Nothing is cancelled up front: reminders are replaced by id and only
       // the leftovers are removed at the end.
       expect(service.calls, isNot(contains('cancelAll')));
-      expect(service.calls.where((c) => c == 'schedule'), hasLength(13));
+      expect(service.calls.where((c) => c == 'schedule'), hasLength(29));
       expect(
         service.calls.where((c) => c != 'initialize').last,
         'cancelExcept',
@@ -161,7 +161,7 @@ void main() {
       expect(service.scheduledSorted.first.at.hour, 8);
       expect(service.scheduledSorted.first.at.minute, 30);
       expect(service.scheduledSorted.first.at.day, 24);
-      expect(service.scheduled, hasLength(13));
+      expect(service.scheduled, hasLength(29));
     },
   );
 
@@ -230,7 +230,7 @@ void main() {
     // Allowed in the system settings: the next run schedules.
     service.permission = NotificationPermission.granted;
     await coordinator().reschedule();
-    expect(service.scheduled, hasLength(14));
+    expect(service.scheduled, hasLength(30));
   });
 
   test('a permission revoked later clears the schedule', () async {
@@ -261,7 +261,7 @@ void main() {
     }
     await coordinator().reschedule();
     expect(service.scheduledSorted.first.at.day, 24);
-    expect(service.scheduled, hasLength(13));
+    expect(service.scheduled, hasLength(29));
   });
 
   test('a new day moves the window forward', () async {
@@ -270,8 +270,8 @@ void main() {
     now = now.add(const Duration(days: 1));
     await coordinator().reschedule();
     expect(service.scheduledSorted.first.at.day, 24);
-    expect(service.scheduledSorted.last.at.day, 7);
-    expect(service.scheduled, hasLength(14));
+    expect(service.scheduledSorted.last.at.day, 23);
+    expect(service.scheduled, hasLength(30));
   });
 
   test('planning again does not create duplicates', () async {
@@ -299,13 +299,13 @@ void main() {
       coordinator().reschedule(force: true),
       coordinator().reschedule(force: true),
     ]);
-    expect(service.scheduled, hasLength(14));
+    expect(service.scheduled, hasLength(30));
     // Every run is its schedules followed by one cancelExcept: never interleaved.
     final calls = service.calls
         .where((c) => c == 'schedule' || c == 'cancelExcept')
         .map((c) => c == 'schedule' ? 's' : 'x')
         .join();
-    expect(calls, matches(RegExp(r'^(s{14}x)+$')));
+    expect(calls, matches(RegExp(r'^(s{30}x)+$')));
   });
 
   test('a failing plugin does not throw and shows as "failed"', () async {
@@ -323,14 +323,14 @@ void main() {
       container.read(reminderCoordinatorProvider).phase,
       ReminderPhase.scheduled,
     );
-    expect(service.scheduled, hasLength(14));
+    expect(service.scheduled, hasLength(30));
   });
 
   test('a failure on one reminder leaves no hole and is retried', () async {
     await useSettings({'reminderTime': '19:00'});
     await coordinator().reschedule(force: true);
     final before = service.scheduledSorted;
-    expect(before, hasLength(14));
+    expect(before, hasLength(30));
 
     // The next day: one reminder in the middle is rejected by the system.
     now = now.add(const Duration(days: 1));
@@ -348,7 +348,7 @@ void main() {
       isTrue,
       reason: 'the old reminder with that id stays until replaced',
     );
-    expect(service.scheduled, hasLength(14));
+    expect(service.scheduled, hasLength(30));
     expect(service.calls.where((c) => c == 'cancelAll'), isEmpty);
 
     // Retried by the next run without force.
@@ -356,7 +356,7 @@ void main() {
     await coordinator().reschedule();
     expect(
       container.read(reminderCoordinatorProvider),
-      const ReminderStatus(ReminderPhase.scheduled, 14),
+      const ReminderStatus(ReminderPhase.scheduled, 30),
     );
     expect(service.scheduledSorted.first.at.day, 24);
   });
@@ -386,7 +386,7 @@ void main() {
     );
     await coordinator().reschedule(force: true);
     expect(service.scheduledSorted.first.at.day, 24);
-    expect(service.scheduled, hasLength(13));
+    expect(service.scheduled, hasLength(29));
     expect(
       container.read(reminderCoordinatorProvider).phase,
       ReminderPhase.scheduled,
@@ -431,7 +431,7 @@ void main() {
       await repository.recordAnswer(Licence.ppla, 'PL010-0001', true, now);
       await coordinator().checkProgress();
       expect(service.scheduledSorted.first.at.day, 24);
-      expect(service.scheduled, hasLength(13));
+      expect(service.scheduled, hasLength(29));
     },
   );
 
@@ -561,14 +561,14 @@ void main() {
       purchases.setEntitlement(subscription());
       await useSettings({'reminderTime': '19:00'});
       await coordinator().reschedule(force: true);
-      expect(service.scheduled, hasLength(15));
+      expect(service.scheduled, hasLength(31));
 
       await container
           .read(userSettingsProvider.notifier)
           .change((s) => s.copyWith(reminderTime: const ReminderTime(8, 30)));
       await coordinator().reschedule();
       expect(service.scheduled.containsKey(renewalReminderId), isTrue);
-      expect(service.scheduled, hasLength(14));
+      expect(service.scheduled, hasLength(30));
 
       await container
           .read(userSettingsProvider.notifier)

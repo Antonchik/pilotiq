@@ -32,13 +32,13 @@ Theory exam prep: PPL, SPL
 ```
 Ucz się do egzaminu teoretycznego ULC: pytania PPL(A), PPL(H), SPL i BPL, symulacje egzaminu i powtórki w odstępach. Objaśnienia do pytań ze wszystkich przedmiotów.
 ```
-*160 / 170*
+*164 / 170*
 
 ### Рекламный текст, EN
 ```
 Prepare for the ULC theory exam: PPL(A), PPL(H), SPL and BPL questions, exam simulations and spaced repetition. Explanations for questions in every subject.
 ```
-*152 / 170*
+*156 / 170*
 
 ### Ключевые слова, PL
 ```
@@ -112,7 +112,7 @@ WAŻNE
 Regulamin: https://anton.antonchik.com/terms/pilotiq/
 Polityka prywatności: https://anton.antonchik.com/privacy/pilotiq/
 ```
-*2037 / 4000*
+*2067 / 4000*
 
 ### EN
 ```
@@ -150,7 +150,7 @@ IMPORTANT
 Terms: https://anton.antonchik.com/terms/pilotiq/
 Privacy policy: https://anton.antonchik.com/privacy/pilotiq/
 ```
-*1992 / 4000*
+*1999 / 4000*
 
 
 ## Что нового в версии 2.0
@@ -165,7 +165,7 @@ Wersja 2.0:
 • Data egzaminu, dzienny cel, seria i przypomnienia.
 • Nowy sposób obsługi płatności: plany Na zawsze, 3 miesiące i 1 miesiąc.
 ```
-*379 / 500*
+*432 / 500*
 
 ### EN
 ```
@@ -177,7 +177,7 @@ Version 2.0:
 • Exam date, daily goal, streak and reminders.
 • New payment handling: Lifetime, 3-month and 1-month plans.
 ```
-*357 / 500*
+*404 / 500*
 
 
 

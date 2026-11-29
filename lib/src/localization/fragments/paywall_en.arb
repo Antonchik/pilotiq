@@ -349,7 +349,7 @@
   "@paywallTitleMaterials": {
     "description": "Paywall title when opened from a locked explanation or summary section"
   },
-  "paywallSubtitleMaterials": "{count, plural, one{Free access opens {count} explanation per topic and the first section of every summary.} other{Free access opens {count} explanations per topic and the first section of every summary.}}",
+  "paywallSubtitleMaterials": "{count, plural, one{Free access opens {count} explanation per topic and the first section of every study note.} other{Free access opens {count} explanations per topic and the first section of every study note.}}",
   "@paywallSubtitleMaterials": {
     "description": "Paywall subtitle for the study materials; count is the free explanations per topic",
     "placeholders": {

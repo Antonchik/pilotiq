@@ -170,7 +170,7 @@
   "@dashboardPassed": {
     "description": "Exam passed badge"
   },
-  "dashboardFailed": "Failed",
+  "dashboardFailed": "Not passed",
   "@dashboardFailed": {
     "description": "Exam failed badge"
   },
@@ -277,7 +277,7 @@
   "@settingsSaveError": {
     "description": "Shown when saving fails"
   },
-  "settingsRetry": "Retry",
+  "settingsRetry": "Try again",
   "@settingsRetry": {
     "description": "Retry action of a failed save"
   },

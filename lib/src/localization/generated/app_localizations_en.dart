@@ -54,7 +54,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bankLoadError => 'Could not load the question bank.';
 
   @override
-  String get bankRetryLabel => 'Retry';
+  String get bankRetryLabel => 'Try again';
 
   @override
   String bankSourceNote(String source, String date) {
@@ -185,11 +185,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get fullModeDescription =>
-      'This mode allows test takers to practice and review a large number of questions, and to learn from their mistakes.';
+      'Practise all questions of the subject and learn from your mistakes.';
 
   @override
-  String get examModeDescription =>
-      'The exam simulator mode simulates the actual exam experience.';
+  String get examModeDescription => 'Simulates the real exam.';
 
   @override
   String get goPremiumLabel => 'Go Premium!';
@@ -345,7 +344,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get dashboardPassed => 'Passed';
 
   @override
-  String get dashboardFailed => 'Failed';
+  String get dashboardFailed => 'Not passed';
 
   @override
   String dashboardAttemptResult(int percent, String date) {
@@ -428,7 +427,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsSaveError => 'Could not save the setting.';
 
   @override
-  String get settingsRetry => 'Retry';
+  String get settingsRetry => 'Try again';
 
   @override
   String get settingsAboutSubtitle => 'Version, sources and legal information';
@@ -577,14 +576,14 @@ class AppLocalizationsEn extends AppLocalizations {
       'The exam could not be started because the attempt could not be saved on this device.';
 
   @override
-  String get examSaveRetry => 'Retry';
+  String get examSaveRetry => 'Try again';
 
   @override
   String get examLimitTitle => 'Free simulation used';
 
   @override
   String get examLimitBody =>
-      'You have used the free simulation of this subject. Premium gives unlimited simulations with history and topic breakdown.';
+      'You have used the free simulation of this subject. Premium gives unlimited simulations and topic breakdown.';
 
   @override
   String get examLimitHistory => 'Open history';
@@ -958,7 +957,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get materialsTileDescription =>
-      'Topic summaries with references to the regulations (in Polish)';
+      'Study notes with references to the regulations (in Polish)';
 
   @override
   String get materialsTitle => 'Study notes';
@@ -1493,9 +1492,9 @@ class AppLocalizationsEn extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'Free access opens $count explanations per topic and the first section of every summary.',
+          'Free access opens $count explanations per topic and the first section of every study note.',
       one:
-          'Free access opens $count explanation per topic and the first section of every summary.',
+          'Free access opens $count explanation per topic and the first section of every study note.',
     );
     return '$_temp0';
   }
@@ -1613,7 +1612,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get practiceLockedBody =>
-      'My mistakes and spaced review are available in Premium.';
+      'My mistakes and spaced repetition are available in Premium.';
 
   @override
   String get practiceLockedBadge => 'Premium';
@@ -1687,7 +1686,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Could not save your answer. It does not count yet.';
 
   @override
-  String get practiceSaveRetry => 'Retry';
+  String get practiceSaveRetry => 'Try again';
 
   @override
   String get practiceLimitRecheck => 'Check again';

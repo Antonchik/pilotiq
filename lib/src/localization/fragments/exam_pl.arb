@@ -66,7 +66,7 @@
   "@examLimitTitle": {
     "description": "Title when the free exam is used"
   },
-  "examLimitBody": "Wykorzystano darmową symulację tego przedmiotu. Premium daje nieograniczone symulacje z historią i analizą tematów.",
+  "examLimitBody": "Wykorzystano darmową symulację tego przedmiotu. Premium daje nieograniczone symulacje i analizę tematów.",
   "@examLimitBody": {
     "description": "Body when the free exam is used"
   },

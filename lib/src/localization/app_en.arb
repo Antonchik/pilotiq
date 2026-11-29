@@ -55,7 +55,7 @@
   "@bankLoadError": {
     "description": "Shown when the question bank cannot be loaded"
   },
-  "bankRetryLabel": "Retry",
+  "bankRetryLabel": "Try again",
   "@bankRetryLabel": {
     "description": "Retry button after a loading error"
   },
@@ -220,11 +220,11 @@
   "@examQuizTitle": {
     "description": "The label for the Exam Quiz"
   },
-  "fullModeDescription": "This mode allows test takers to practice and review a large number of questions, and to learn from their mistakes.",
+  "fullModeDescription": "Practise all questions of the subject and learn from your mistakes.",
   "@fullModeDescription": {
     "description": "Description for the All questions mode Quiz"
   },
-  "examModeDescription": "The exam simulator mode simulates the actual exam experience.",
+  "examModeDescription": "Simulates the real exam.",
   "@examModeDescription": {
     "description": "Description for the Exam mode Quiz"
   },
@@ -415,7 +415,7 @@
   "@dashboardPassed": {
     "description": "Exam passed badge"
   },
-  "dashboardFailed": "Failed",
+  "dashboardFailed": "Not passed",
   "@dashboardFailed": {
     "description": "Exam failed badge"
   },
@@ -522,7 +522,7 @@
   "@settingsSaveError": {
     "description": "Shown when saving fails"
   },
-  "settingsRetry": "Retry",
+  "settingsRetry": "Try again",
   "@settingsRetry": {
     "description": "Retry action of a failed save"
   },
@@ -712,7 +712,7 @@
   "@examStartFailed": {
     "description": "Error when the attempt cannot be stored at start"
   },
-  "examSaveRetry": "Retry",
+  "examSaveRetry": "Try again",
   "@examSaveRetry": {
     "description": "Retry button of the save errors"
   },
@@ -720,7 +720,7 @@
   "@examLimitTitle": {
     "description": "Title when the free exam is used"
   },
-  "examLimitBody": "You have used the free simulation of this subject. Premium gives unlimited simulations with history and topic breakdown.",
+  "examLimitBody": "You have used the free simulation of this subject. Premium gives unlimited simulations and topic breakdown.",
   "@examLimitBody": {
     "description": "Body when the free exam is used"
   },
@@ -1209,7 +1209,7 @@
   "@materialsTileTitle": {
     "description": "Subject screen tile opening the study notes of the subject"
   },
-  "materialsTileDescription": "Topic summaries with references to the regulations (in Polish)",
+  "materialsTileDescription": "Study notes with references to the regulations (in Polish)",
   "@materialsTileDescription": {
     "description": "Description of the study notes tile"
   },
@@ -1842,7 +1842,7 @@
   "@paywallTitleMaterials": {
     "description": "Paywall title when opened from a locked explanation or summary section"
   },
-  "paywallSubtitleMaterials": "{count, plural, one{Free access opens {count} explanation per topic and the first section of every summary.} other{Free access opens {count} explanations per topic and the first section of every summary.}}",
+  "paywallSubtitleMaterials": "{count, plural, one{Free access opens {count} explanation per topic and the first section of every study note.} other{Free access opens {count} explanations per topic and the first section of every study note.}}",
   "@paywallSubtitleMaterials": {
     "description": "Paywall subtitle for the study materials; count is the free explanations per topic",
     "placeholders": {
@@ -1983,7 +1983,7 @@
   "@practiceLockedTitle": {
     "description": "Title of the locked-mode screen"
   },
-  "practiceLockedBody": "My mistakes and spaced review are available in Premium.",
+  "practiceLockedBody": "My mistakes and spaced repetition are available in Premium.",
   "@practiceLockedBody": {
     "description": "Body of the locked-mode screen"
   },
@@ -2057,7 +2057,7 @@
   "@practiceSaveError": {
     "description": "Shown when an answer could not be stored"
   },
-  "practiceSaveRetry": "Retry",
+  "practiceSaveRetry": "Try again",
   "@practiceSaveRetry": {
     "description": "Retry storing the answer"
   },

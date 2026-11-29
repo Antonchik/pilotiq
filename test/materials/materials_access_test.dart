@@ -227,7 +227,7 @@ void main() {
       expect(
         find.text(
           'Free access opens ${AccessPolicy.freeExplanationsPerTopic} '
-          'explanations per topic and the first section of every summary.',
+          'explanations per topic and the first section of every study note.',
         ),
         findsOneWidget,
       );

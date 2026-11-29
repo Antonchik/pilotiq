@@ -197,6 +197,22 @@ void main() {
     expect(stats.accuracy, closeTo(0.75, 1e-9));
   });
 
+  test('coveragePercent is floored: 857 of 860 is 99, complete is 100', () {
+    SubjectStats of(int covered, int total) => SubjectStats(
+      total: total,
+      covered: covered,
+      correct: 0,
+      wrong: 0,
+      due: 0,
+      mistakes: 0,
+      bookmarks: 0,
+    );
+    expect(of(857, 860).coveragePercent, 99);
+    expect(of(29, 100).coveragePercent, 29);
+    expect(of(860, 860).coveragePercent, 100);
+    expect(SubjectStats.empty.coveragePercent, 0);
+  });
+
   test('empty progress gives zero stats without NaN', () {
     final stats = computeSubjectStats(const [], const {}, now);
     expect(stats.coverage, 0);

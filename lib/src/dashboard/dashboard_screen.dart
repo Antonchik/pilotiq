@@ -373,7 +373,7 @@ class _OverviewCard extends StatelessWidget {
         children: [
           Expanded(
             child: _Metric(
-              label: local.dashboardCoverage(_percent(data.coverage)),
+              label: local.dashboardCoverage(data.coveragePercent),
               fraction: data.coverage,
             ),
           ),

@@ -628,7 +628,7 @@ void main() {
           );
           await reach(
             tester,
-            find.text(lang == 'pl' ? 'Polityka Prywatności' : 'Privacy Policy'),
+            find.text(lang == 'pl' ? 'Polityka prywatności' : 'Privacy Policy'),
             tap: false,
           );
         });

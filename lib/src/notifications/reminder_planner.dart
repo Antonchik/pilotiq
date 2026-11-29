@@ -93,10 +93,11 @@ class PlannedReminder {
 }
 
 /// Length of the sliding window of planned days.
-const int reminderWindowDays = 14;
+const int reminderWindowDays = 30;
 
 /// Hard upper bound of the schedule. iOS keeps at most 64 pending
-/// notifications; the window is far below that, the limit is a safety net.
+/// notifications; the window plus the renewal reminder stays below that, the
+/// limit is a safety net.
 const int maxScheduledReminders = 60;
 
 int _dayNumber(int year, int month, int day) =>

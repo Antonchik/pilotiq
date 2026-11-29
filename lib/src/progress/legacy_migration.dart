@@ -52,7 +52,22 @@ class LegacyMigration {
 
       for (final entry in legacyBoxToLicence.entries) {
         if (!await _boxExists(entry.key)) continue;
-        final box = await _openBox(entry.key);
+        final Box<dynamic> box;
+        try {
+          box = await _openBox(entry.key);
+        } on HiveError catch (e, st) {
+          // A damaged box is skipped (it stays untouched on disk) and
+          // schemaVersion is still written: a permanent error must not make
+          // every start retry the migration. IO and lock errors are not
+          // HiveError: they fail the run, so the next start retries.
+          developer.log(
+            'Legacy box ${entry.key} skipped',
+            name: 'pilotiq.migration',
+            error: e,
+            stackTrace: st,
+          );
+          continue;
+        }
         try {
           for (final subject in SubjectId.values) {
             final positive = _count(box.get('${subject.id}_positive'));

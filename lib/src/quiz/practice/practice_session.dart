@@ -53,6 +53,9 @@ class SubjectStats {
 
   int get unseen => total - covered;
   double get coverage => total == 0 ? 0 : covered / total;
+
+  /// Whole percent, rounded down: 100 only when every question is covered.
+  int get coveragePercent => total == 0 ? 0 : covered * 100 ~/ total;
   bool get hasAnswers => correct + wrong > 0;
   double get accuracy => hasAnswers ? correct / (correct + wrong) : 0;
 }

@@ -55,7 +55,7 @@
   "@bankLoadError": {
     "description": "Shown when the question bank cannot be loaded"
   },
-  "bankRetryLabel": "Retry",
+  "bankRetryLabel": "Try again",
   "@bankRetryLabel": {
     "description": "Retry button after a loading error"
   },

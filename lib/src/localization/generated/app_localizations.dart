@@ -185,7 +185,7 @@ abstract class AppLocalizations {
   /// Retry button after a loading error
   ///
   /// In en, this message translates to:
-  /// **'Retry'**
+  /// **'Try again'**
   String get bankRetryLabel;
 
   /// Source and date of the question database
@@ -413,13 +413,13 @@ abstract class AppLocalizations {
   /// Description for the All questions mode Quiz
   ///
   /// In en, this message translates to:
-  /// **'This mode allows test takers to practice and review a large number of questions, and to learn from their mistakes.'**
+  /// **'Practise all questions of the subject and learn from your mistakes.'**
   String get fullModeDescription;
 
   /// Description for the Exam mode Quiz
   ///
   /// In en, this message translates to:
-  /// **'The exam simulator mode simulates the actual exam experience.'**
+  /// **'Simulates the real exam.'**
   String get examModeDescription;
 
   /// Label for Go Premium
@@ -641,7 +641,7 @@ abstract class AppLocalizations {
   /// Exam failed badge
   ///
   /// In en, this message translates to:
-  /// **'Failed'**
+  /// **'Not passed'**
   String get dashboardFailed;
 
   /// Result and date of an attempt
@@ -767,7 +767,7 @@ abstract class AppLocalizations {
   /// Retry action of a failed save
   ///
   /// In en, this message translates to:
-  /// **'Retry'**
+  /// **'Try again'**
   String get settingsRetry;
 
   /// Subtitle of the About tile
@@ -989,7 +989,7 @@ abstract class AppLocalizations {
   /// Retry button of the save errors
   ///
   /// In en, this message translates to:
-  /// **'Retry'**
+  /// **'Try again'**
   String get examSaveRetry;
 
   /// Title when the free exam is used
@@ -1001,7 +1001,7 @@ abstract class AppLocalizations {
   /// Body when the free exam is used
   ///
   /// In en, this message translates to:
-  /// **'You have used the free simulation of this subject. Premium gives unlimited simulations with history and topic breakdown.'**
+  /// **'You have used the free simulation of this subject. Premium gives unlimited simulations and topic breakdown.'**
   String get examLimitBody;
 
   /// Button that opens the exam history
@@ -1547,7 +1547,7 @@ abstract class AppLocalizations {
   /// Description of the study notes tile
   ///
   /// In en, this message translates to:
-  /// **'Topic summaries with references to the regulations (in Polish)'**
+  /// **'Study notes with references to the regulations (in Polish)'**
   String get materialsTileDescription;
 
   /// Title of the study notes screen
@@ -2279,7 +2279,7 @@ abstract class AppLocalizations {
   /// Paywall subtitle for the study materials; count is the free explanations per topic
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, one{Free access opens {count} explanation per topic and the first section of every summary.} other{Free access opens {count} explanations per topic and the first section of every summary.}}'**
+  /// **'{count, plural, one{Free access opens {count} explanation per topic and the first section of every study note.} other{Free access opens {count} explanations per topic and the first section of every study note.}}'**
   String paywallSubtitleMaterials(int count);
 
   /// Benefit: explanations and study notes
@@ -2441,7 +2441,7 @@ abstract class AppLocalizations {
   /// Body of the locked-mode screen
   ///
   /// In en, this message translates to:
-  /// **'My mistakes and spaced review are available in Premium.'**
+  /// **'My mistakes and spaced repetition are available in Premium.'**
   String get practiceLockedBody;
 
   /// Badge of a locked mode tile
@@ -2507,7 +2507,7 @@ abstract class AppLocalizations {
   /// Retry storing the answer
   ///
   /// In en, this message translates to:
-  /// **'Retry'**
+  /// **'Try again'**
   String get practiceSaveRetry;
 
   /// Re-check the daily limit

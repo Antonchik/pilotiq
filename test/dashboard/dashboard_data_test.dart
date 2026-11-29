@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pilotiq/src/dashboard/dashboard_data.dart';
 import 'package:pilotiq/src/domain/catalog.dart';
+import 'package:pilotiq/src/domain/streak.dart';
 import 'package:pilotiq/src/progress/daily_stat.dart';
 import 'package:pilotiq/src/progress/exam_attempt.dart';
 import 'package:pilotiq/src/progress/question_progress.dart';
@@ -200,6 +201,34 @@ void main() {
       expect(data.coverage, closeTo(2 / 6, 1e-9));
       expect(data.accuracy, closeTo(4 / 5, 1e-9));
       expect(data.dueToday, 1);
+    });
+
+    test('coveragePercent is floored: 857 of 860 is 99, complete is 100', () {
+      DashboardData of(int covered, int total) => DashboardData(
+        licence: Licence.ppla,
+        examDaysLeft: null,
+        dailyGoal: 10,
+        answeredToday: 0,
+        streak: const StreakResult(current: 0, longest: 0, activeToday: false),
+        dueToday: 0,
+        subjects: [
+          SubjectOverview(
+            subject: SubjectId.airLaw,
+            total: total,
+            covered: covered,
+            correct: 0,
+            wrong: 0,
+            readiness: 0,
+          ),
+        ],
+        weakSubjects: const [],
+        lastAttempt: null,
+        legacyAttempts: 0,
+      );
+      expect(of(857, 860).coveragePercent, 99);
+      expect(of(29, 100).coveragePercent, 29);
+      expect(of(860, 860).coveragePercent, 100);
+      expect(of(0, 0).coveragePercent, 0);
     });
 
     test('empty data gives zeros without NaN', () {

@@ -22,7 +22,7 @@
   "practiceLimitTitle": "Dzienny limit wykorzystany",
   "practiceLimitBody": "{count, plural, one{Bezpłatny dostęp obejmuje {count} odpowiedź dziennie.} few{Bezpłatny dostęp obejmuje {count} odpowiedzi dziennie.} many{Bezpłatny dostęp obejmuje {count} odpowiedzi dziennie.} other{Bezpłatny dostęp obejmuje {count} odpowiedzi dziennie.}} Wróć jutro albo przejdź na Premium, aby ćwiczyć bez limitu.",
   "practiceLockedTitle": "Funkcja Premium",
-  "practiceLockedBody": "Moje błędy i powtórki są dostępne w wersji Premium.",
+  "practiceLockedBody": "Moje błędy i powtórki w odstępach są dostępne w wersji Premium.",
   "practiceLockedBadge": "Premium",
   "practiceModeLearnStatus": "{count, plural, =0{Wszystkie pytania poznane} one{{count} pytanie jeszcze nieoglądane} few{{count} pytania jeszcze nieoglądane} many{{count} pytań jeszcze nieoglądanych} other{{count} pytania jeszcze nieoglądanego}}",
   "practiceModeMistakesStatus": "{count, plural, =0{Brak błędów} one{{count} pytanie do poprawy} few{{count} pytania do poprawy} many{{count} pytań do poprawy} other{{count} pytania do poprawy}}",
@@ -33,7 +33,7 @@
   "practiceSubjectNotStarted": "Jeszcze nie rozpoczęto",
   "practiceLoadError": "Nie udało się wczytać pytań.",
   "practiceSaveError": "Nie udało się zapisać odpowiedzi. Na razie nie jest liczona.",
-  "practiceSaveRetry": "Ponów",
+  "practiceSaveRetry": "Spróbuj ponownie",
   "practiceLimitRecheck": "Sprawdź ponownie",
   "practiceBookmarkError": "Nie udało się zapisać zakładki."
 }
