@@ -1,7 +1,7 @@
 # Письмо в ULC (черновик на польском)
 
 Адрес: lke@ulc.gov.pl (так указано в `docs/release-checklist.md`, раздел 3.1; проверьте, что адрес актуален).
-Вложение: `docs/ulc/rejestr-pytan-air-law.xlsx` (собирается командой `python3 -I tool/materials/export_register.py`, нужен пакет openpyxl). **Пересоберите перед отправкой:** текущий файл от 26.11.2026 содержит 82 спорных варианта, после проверок их 72 (в тексте письма уже 72).
+Вложение: `docs/ulc/rejestr-pytan-air-law.xlsx` (собирается командой `python3 -I tool/materials/export_register.py`, нужен пакет openpyxl). Пересобран 29.11.2026: 982 варианта, 82 спорных (вместе с дубликатами sameAs), 107 на отменённых нормах — числа в письме совпадают.
 В квадратных скобках места, которые заполняет автор.
 
 ---
@@ -18,7 +18,7 @@ Zwracam uwagę, że punkt 19 regulaminu egzaminów w systemie komputerowym odnos
 
 Przy okazji porządkowania pytań z prawa lotniczego zauważyłem, że wśród przykładów są pytania oparte na przepisach, które zostały uchylone lub zmienione. Na przykład pytanie PL010-0244 powołuje się na rozporządzenie MI z 9.10.2003 r. w sprawie ograniczeń lotów, które już nie obowiązuje. Czy takie pytania będą aktualizowane w plikach przykładowych? A jeśli nie, czy w aplikacji powinienem je jakoś oznaczać?
 
-Chętnie też podzielę się bezpłatnie wynikami swojej analizy. W załączniku przesyłam zestawienie 982 wariantów pytań z prawa lotniczego, z podaniem aktów prawnych i przepisów, od których zależą, oraz z oznaczeniem miejsc, które mogą wymagać sprawdzenia: 72 warianty, w których klucz odpowiedzi budzi wątpliwość względem aktualnego przepisu, oraz 107 wariantów opartych na przepisach uchylonych lub zmienionych. Być może ułatwi to Państwu sprawdzanie aktualności pytań po zmianach przepisów. Mogą Państwo korzystać z niego dowolnie.
+Chętnie też podzielę się bezpłatnie wynikami swojej analizy. W załączniku przesyłam zestawienie 982 wariantów pytań z prawa lotniczego, z podaniem aktów prawnych i przepisów, od których zależą, oraz z oznaczeniem miejsc, które mogą wymagać sprawdzenia: 82 warianty, w których klucz odpowiedzi budzi wątpliwość względem aktualnego przepisu, oraz 107 wariantów opartych na przepisach uchylonych lub zmienionych. Być może ułatwi to Państwu sprawdzanie aktualności pytań po zmianach przepisów. Mogą Państwo korzystać z niego dowolnie.
 
 Dla przykładu:
 
