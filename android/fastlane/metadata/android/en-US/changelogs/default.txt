@@ -1,5 +1,5 @@
 Version 2.0:
-• Current ULC question bank for PPL(A), PPL(H), SPL and BPL.
+• ULC sample exam questions (page dated 01.08.2024) for PPL(A), PPL(H), SPL and BPL.
 • Exam simulations for every subject, attempt history and approximate readiness.
 • Spaced repetition and "My mistakes".
 • Explanations for questions in all subjects, and study notes for air law and meteorology (in Polish).

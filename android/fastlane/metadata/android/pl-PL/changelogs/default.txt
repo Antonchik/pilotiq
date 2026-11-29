@@ -1,5 +1,5 @@
 Wersja 2.0:
-• Aktualna baza pytań ULC dla PPL(A), PPL(H), SPL i BPL.
+• Pytania ULC „Przykładowe pytania egzaminacyjne” (stan z 01.08.2024) dla PPL(A), PPL(H), SPL i BPL.
 • Symulacje egzaminu dla każdego przedmiotu, historia podejść i orientacyjna gotowość.
 • Powtórki w odstępach i „Moje błędy”.
 • Objaśnienia do pytań ze wszystkich przedmiotów oraz konspekty z prawa lotniczego i meteorologii (po polsku).
