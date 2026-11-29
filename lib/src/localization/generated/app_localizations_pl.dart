@@ -105,7 +105,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get copyright =>
-      '© 2023 Anton Antonchik.\nWszelkie prawa zastrzeżone.';
+      '© 2023–2026 Anton Antonchik.\nWszelkie prawa zastrzeżone.';
 
   @override
   String get no => 'Nie';

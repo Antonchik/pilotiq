@@ -257,7 +257,7 @@ abstract class AppLocalizations {
   /// Copyright message
   ///
   /// In en, this message translates to:
-  /// **'© 2023 Anton Antonchik.\nAll rights reserved.'**
+  /// **'© 2023–2026 Anton Antonchik.\nAll rights reserved.'**
   String get copyright;
 
   /// The label for No option

@@ -104,7 +104,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appTitle => 'Pilotiq';
 
   @override
-  String get copyright => '© 2023 Anton Antonchik.\nAll rights reserved.';
+  String get copyright => '© 2023–2026 Anton Antonchik.\nAll rights reserved.';
 
   @override
   String get no => 'No';
