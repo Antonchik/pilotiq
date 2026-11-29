@@ -1212,6 +1212,25 @@ class AppLocalizationsPl extends AppLocalizations {
       'Powiadomienia nie są dozwolone. Przypomnienia możesz włączyć później w Profilu.';
 
   @override
+  String get reminderRenewalTitle => 'Odnowienie subskrypcji';
+
+  @override
+  String reminderRenewalTrialBody(DateTime date, String store) {
+    final intl.DateFormat dateDateFormat = intl.DateFormat.yMMMMd(localeName);
+    final String dateString = dateDateFormat.format(date);
+
+    return 'Okres próbny Pilotiq Premium kończy się $dateString. Potem subskrypcja odnowi się automatycznie. Jeśli jej nie potrzebujesz, anuluj ją w ustawieniach $store.';
+  }
+
+  @override
+  String reminderRenewalBody(DateTime date, String store) {
+    final intl.DateFormat dateDateFormat = intl.DateFormat.yMMMMd(localeName);
+    final String dateString = dateDateFormat.format(date);
+
+    return 'Subskrypcja Pilotiq Premium odnowi się $dateString. Jeśli jej nie potrzebujesz, anuluj ją w ustawieniach $store.';
+  }
+
+  @override
   String get paywallClose => 'Zamknij';
 
   @override
@@ -1552,6 +1571,13 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get paywallBenefitMaterials =>
       'Objaśnienia do pytań ze wszystkich dziewięciu przedmiotów i konspekty z prawa lotniczego i meteorologii (po polsku)';
+
+  @override
+  String get paywallSettingsRenewalTitle => 'Przypomnienie o odnowieniu';
+
+  @override
+  String get paywallSettingsRenewalSubtitle =>
+      'Powiadomimy Cię przed odnowieniem subskrypcji.';
 
   @override
   String practiceProgress(int current, int total) {

@@ -19,6 +19,8 @@ ServerEntitlement mapCustomerInfo(rc.CustomerInfo info) {
     isActive: true,
     serverTime: serverTime,
     expiresAt: end == null ? null : DateTime.tryParse(end)?.toLocal(),
+    willRenew: entitlement.willRenew,
+    isTrial: entitlement.periodType == rc.PeriodType.trial,
   );
 }
 

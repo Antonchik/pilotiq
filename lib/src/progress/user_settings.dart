@@ -53,6 +53,7 @@ class UserSettings {
     this.reminderTime,
     this.themeMode = AppThemeMode.system,
     this.onboardingDone = false,
+    this.renewalReminderEnabled = true,
     this.schemaVersion = 0,
   });
 
@@ -70,6 +71,9 @@ class UserSettings {
   final ReminderTime? reminderTime;
   final AppThemeMode themeMode;
   final bool onboardingDone;
+
+  /// Notify before an auto-renewing Premium subscription renews.
+  final bool renewalReminderEnabled;
   final int schemaVersion;
 
   UserSettings copyWith({
@@ -82,6 +86,7 @@ class UserSettings {
     bool clearReminderTime = false,
     AppThemeMode? themeMode,
     bool? onboardingDone,
+    bool? renewalReminderEnabled,
     int? schemaVersion,
   }) => UserSettings(
     licence: licence ?? this.licence,
@@ -93,6 +98,8 @@ class UserSettings {
         : (reminderTime ?? this.reminderTime),
     themeMode: themeMode ?? this.themeMode,
     onboardingDone: onboardingDone ?? this.onboardingDone,
+    renewalReminderEnabled:
+        renewalReminderEnabled ?? this.renewalReminderEnabled,
     schemaVersion: schemaVersion ?? this.schemaVersion,
   );
 
@@ -106,6 +113,7 @@ class UserSettings {
     'reminderTime': reminderTime?.encode(),
     'themeMode': themeMode.name,
     'onboardingDone': onboardingDone,
+    'renewalReminderEnabled': renewalReminderEnabled,
     'schemaVersion': schemaVersion,
   };
 
@@ -130,6 +138,7 @@ class UserSettings {
         orElse: () => AppThemeMode.system,
       ),
       onboardingDone: m['onboardingDone'] == true,
+      renewalReminderEnabled: m['renewalReminderEnabled'] != false,
       schemaVersion: schema is num ? schema.toInt() : 0,
     );
   }
@@ -144,6 +153,7 @@ class UserSettings {
       other.reminderTime == reminderTime &&
       other.themeMode == themeMode &&
       other.onboardingDone == onboardingDone &&
+      other.renewalReminderEnabled == renewalReminderEnabled &&
       other.schemaVersion == schemaVersion;
 
   @override
@@ -155,6 +165,7 @@ class UserSettings {
     reminderTime,
     themeMode,
     onboardingDone,
+    renewalReminderEnabled,
     schemaVersion,
   );
 }

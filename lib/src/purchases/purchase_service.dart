@@ -96,7 +96,12 @@ class PaywallPackage {
 
 /// Premium entitlement as last known by the purchase service.
 class EntitlementState {
-  const EntitlementState({required this.isPremium, this.expiresAt});
+  const EntitlementState({
+    required this.isPremium,
+    this.expiresAt,
+    this.willRenew = false,
+    this.isTrial = false,
+  });
 
   static const free = EntitlementState(isPremium: false);
 
@@ -105,17 +110,28 @@ class EntitlementState {
   /// End of the current period; `null` for lifetime or when not premium.
   final DateTime? expiresAt;
 
+  /// The subscription renews by itself at [expiresAt]; false for lifetime and
+  /// after the user cancelled.
+  final bool willRenew;
+
+  /// The current period is a free trial.
+  final bool isTrial;
+
   @override
   bool operator ==(Object other) =>
       other is EntitlementState &&
       other.isPremium == isPremium &&
-      other.expiresAt == expiresAt;
+      other.expiresAt == expiresAt &&
+      other.willRenew == willRenew &&
+      other.isTrial == isTrial;
 
   @override
-  int get hashCode => Object.hash(isPremium, expiresAt);
+  int get hashCode => Object.hash(isPremium, expiresAt, willRenew, isTrial);
 
   @override
-  String toString() => 'EntitlementState($isPremium, $expiresAt)';
+  String toString() =>
+      'EntitlementState($isPremium, $expiresAt, willRenew: $willRenew, '
+      'isTrial: $isTrial)';
 }
 
 /// Result of [PurchaseService.purchase] that is not an error.

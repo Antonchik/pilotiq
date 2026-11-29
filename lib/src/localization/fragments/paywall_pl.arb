@@ -361,5 +361,13 @@
   "paywallBenefitMaterials": "Objaśnienia do pytań ze wszystkich dziewięciu przedmiotów i konspekty z prawa lotniczego i meteorologii (po polsku)",
   "@paywallBenefitMaterials": {
     "description": "Benefit: explanations and study notes"
+  },
+  "paywallSettingsRenewalTitle": "Przypomnienie o odnowieniu",
+  "@paywallSettingsRenewalTitle": {
+    "description": "Settings switch: remind before the subscription renews"
+  },
+  "paywallSettingsRenewalSubtitle": "Powiadomimy Cię przed odnowieniem subskrypcji.",
+  "@paywallSettingsRenewalSubtitle": {
+    "description": "Subtitle of the renewal reminder switch"
   }
 }

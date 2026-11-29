@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pilotiq/src/notifications/reminder_planner.dart';
 import 'package:pilotiq/src/progress/user_settings.dart';
+import 'package:pilotiq/src/purchases/purchase_service.dart';
 import 'package:timezone/data/latest.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
@@ -27,6 +28,10 @@ class _Texts implements ReminderTexts {
   @override
   ReminderMessage afterExam() =>
       const ReminderMessage(title: 'after', body: '');
+
+  @override
+  ReminderMessage renewal({required bool trial, required DateTime date}) =>
+      ReminderMessage(title: 'renewal', body: 'trial=$trial date=$date');
 }
 
 void main() {
@@ -299,6 +304,85 @@ void main() {
         ReminderKind.afterExam,
       ]);
       expect(p.first.body, contains('exam=3'));
+    });
+  });
+
+  group('renewal reminder', () {
+    final now = DateTime.utc(2026, 11, 24, 12);
+    final end = DateTime.utc(2026, 12, 20, 9);
+
+    PlannedReminder? renewal({
+      EntitlementState? state,
+      bool enabled = true,
+      DateTime? at,
+    }) => planRenewalReminder(
+      entitlement:
+          state ??
+          EntitlementState(isPremium: true, expiresAt: end, willRenew: true),
+      enabled: enabled,
+      now: at ?? now,
+      location: warsaw,
+      texts: const _Texts(),
+    );
+
+    test('a subscription: 3 days before the renewal', () {
+      final r = renewal()!;
+      expect(
+        r.at.isAtSameMomentAs(end.subtract(const Duration(days: 3))),
+        isTrue,
+      );
+      expect(r.id, renewalReminderId);
+      expect(r.kind, ReminderKind.renewal);
+      expect(r.body, 'trial=false date=$end');
+    });
+
+    test(
+      'a free trial: 36 hours before it ends (time to cancel 24 h ahead)',
+      () {
+        final r = renewal(
+          state: EntitlementState(
+            isPremium: true,
+            expiresAt: end,
+            willRenew: true,
+            isTrial: true,
+          ),
+        )!;
+        expect(
+          r.at.isAtSameMomentAs(end.subtract(const Duration(hours: 36))),
+          isTrue,
+        );
+        expect(r.body, 'trial=true date=$end');
+      },
+    );
+
+    test(
+      'nothing for lifetime, cancelled, free, or a switched-off setting',
+      () {
+        expect(
+          renewal(
+            state: const EntitlementState(isPremium: true, willRenew: true),
+          ),
+          isNull,
+        );
+        expect(
+          renewal(state: EntitlementState(isPremium: true, expiresAt: end)),
+          isNull,
+        );
+        expect(renewal(state: EntitlementState.free), isNull);
+        expect(renewal(enabled: false), isNull);
+      },
+    );
+
+    test('nothing when the time has already passed', () {
+      final fire = end.subtract(const Duration(days: 3));
+      expect(renewal(at: fire), isNull);
+      expect(renewal(at: fire.add(const Duration(hours: 1))), isNull);
+      expect(renewal(at: fire.subtract(const Duration(minutes: 1))), isNotNull);
+    });
+
+    test('its id never collides with a study reminder id (a day number)', () {
+      final days = plan(now: at(2026, 11, 23, 10)).map((r) => r.id);
+      expect(days, isNot(contains(renewalReminderId)));
     });
   });
 }

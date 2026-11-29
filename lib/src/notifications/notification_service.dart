@@ -45,6 +45,10 @@ abstract class NotificationService {
   /// Removes every scheduled reminder whose id is not in [keep].
   Future<void> cancelExcept(Set<int> keep);
 
+  /// Removes the reminder with [id] if it is still pending; one that was
+  /// already delivered stays in the notification centre.
+  Future<void> cancel(int id);
+
   /// Schedules one reminder (inexact delivery). A reminder with an id that
   /// is already scheduled is replaced.
   Future<void> schedule(PlannedReminder reminder, ReminderChannel channel);

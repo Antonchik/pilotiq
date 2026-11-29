@@ -95,6 +95,7 @@ void main() {
     expect(d.onboardingDone, isFalse);
     expect(d.schemaVersion, 0);
     expect(d.examDate, isNull);
+    expect(d.renewalReminderEnabled, isTrue);
 
     final s = UserSettings(
       licence: Licence.spl,
@@ -104,9 +105,11 @@ void main() {
       reminderTime: const ReminderTime(7, 5),
       themeMode: AppThemeMode.dark,
       onboardingDone: true,
+      renewalReminderEnabled: false,
       schemaVersion: 2,
     );
     expect(UserSettings.fromMap(s.toMap()), s);
+    expect(UserSettings.fromMap(s.toMap()).renewalReminderEnabled, isFalse);
     expect(s.copyWith(clearExamDate: true).examDate, isNull);
     expect(ReminderTime.tryParse('25:00'), isNull);
     expect(ReminderTime.tryParse('7:05'), const ReminderTime(7, 5));

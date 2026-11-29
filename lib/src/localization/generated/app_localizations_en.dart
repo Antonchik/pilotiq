@@ -1169,6 +1169,25 @@ class AppLocalizationsEn extends AppLocalizations {
       'Notifications are not allowed. You can turn the reminders on later in Profile.';
 
   @override
+  String get reminderRenewalTitle => 'Subscription renewal';
+
+  @override
+  String reminderRenewalTrialBody(DateTime date, String store) {
+    final intl.DateFormat dateDateFormat = intl.DateFormat.yMMMMd(localeName);
+    final String dateString = dateDateFormat.format(date);
+
+    return 'Your Pilotiq Premium free trial ends on $dateString. The subscription then renews automatically. If you don\'t need it, cancel it in your $store settings.';
+  }
+
+  @override
+  String reminderRenewalBody(DateTime date, String store) {
+    final intl.DateFormat dateDateFormat = intl.DateFormat.yMMMMd(localeName);
+    final String dateString = dateDateFormat.format(date);
+
+    return 'Your Pilotiq Premium subscription renews on $dateString. If you don\'t need it, cancel it in your $store settings.';
+  }
+
+  @override
   String get paywallClose => 'Close';
 
   @override
@@ -1484,6 +1503,13 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get paywallBenefitMaterials =>
       'Explanations of the questions in all nine subjects and study notes for air law and meteorology (in Polish only)';
+
+  @override
+  String get paywallSettingsRenewalTitle => 'Renewal reminder';
+
+  @override
+  String get paywallSettingsRenewalSubtitle =>
+      'We\'ll notify you before your subscription renews.';
 
   @override
   String practiceProgress(int current, int total) {

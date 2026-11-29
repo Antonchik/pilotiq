@@ -8,6 +8,8 @@ class CachedEntitlement {
     this.isPremium = false,
     this.expiresAt,
     this.lastSeenAt,
+    this.willRenew = false,
+    this.isTrial = false,
   });
 
   final bool isPremium;
@@ -20,6 +22,10 @@ class CachedEntitlement {
   /// protection against a device clock that is turned back (see
   /// [evaluateCachedEntitlement]).
   final DateTime? lastSeenAt;
+
+  /// See `EntitlementState.willRenew` and `isTrial`.
+  final bool willRenew;
+  final bool isTrial;
 }
 
 /// Entitlement the app may assume without asking the server (offline, server
@@ -41,7 +47,12 @@ EntitlementState evaluateCachedEntitlement(
   final effective = seen != null && seen.isAfter(now) ? seen : now;
   final end = cached.expiresAt;
   if (end != null && !effective.isBefore(end)) return EntitlementState.free;
-  return EntitlementState(isPremium: true, expiresAt: end);
+  return EntitlementState(
+    isPremium: true,
+    expiresAt: end,
+    willRenew: cached.willRenew,
+    isTrial: cached.isTrial,
+  );
 }
 
 /// Last known entitlement, stored in the `config` box.
@@ -61,6 +72,8 @@ class EntitlementCache {
   static const String premiumKey = 'rcPremium';
   static const String expiresAtKey = 'rcExpiresAt';
   static const String lastSeenKey = 'rcLastSeenAt';
+  static const String willRenewKey = 'rcWillRenew';
+  static const String isTrialKey = 'rcIsTrial';
 
   final Future<Box<dynamic>> Function() _open;
   Future<Box<dynamic>>? _box;
@@ -80,6 +93,8 @@ class EntitlementCache {
       isPremium: box.get(premiumKey) == true,
       expiresAt: decodeMoment(box.get(expiresAtKey)),
       lastSeenAt: decodeMoment(box.get(lastSeenKey)),
+      willRenew: box.get(willRenewKey) == true,
+      isTrial: box.get(isTrialKey) == true,
     );
   }
 
@@ -92,6 +107,8 @@ class EntitlementCache {
           ? encodeMoment(state.expiresAt!)
           : null,
       lastSeenKey: encodeMoment(seenAt),
+      willRenewKey: state.isPremium && state.willRenew,
+      isTrialKey: state.isPremium && state.isTrial,
     });
   }
 

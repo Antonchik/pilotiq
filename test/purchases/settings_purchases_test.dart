@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:pilotiq/src/notifications/fake_notification_service.dart';
+import 'package:pilotiq/src/notifications/notification_service.dart';
+import 'package:pilotiq/src/notifications/providers.dart';
+import 'package:pilotiq/src/notifications/reminder_planner.dart';
 import 'package:pilotiq/src/purchases/fake_purchase_service.dart';
 import 'package:pilotiq/src/purchases/purchase_service.dart';
 import 'package:pilotiq/src/settings/settings_screen.dart';
@@ -116,5 +120,134 @@ void main() {
     await tester.tap(_key('settings_premium'));
     await tester.pumpAndSettle();
     expect(_key('paywall_plan_lifetime'), findsOneWidget);
+  });
+
+  group('renewal reminder switch', () {
+    final end = DateTime(2026, 12, 20);
+
+    Future<FakePurchaseService> pumpWith(
+      WidgetTester tester,
+      EntitlementState state,
+    ) async {
+      final service = FakePurchaseService()..setEntitlement(state);
+      await pumpSettings(tester, PaywallHost(service: service));
+      return service;
+    }
+
+    testWidgets(
+      'shown for an auto-renewing subscription and saves the choice',
+      (tester) async {
+        final host = PaywallHost(
+          service: FakePurchaseService()
+            ..setEntitlement(
+              EntitlementState(
+                isPremium: true,
+                expiresAt: end,
+                willRenew: true,
+              ),
+            ),
+        );
+        await pumpSettings(tester, host);
+
+        await tester.ensureVisible(_key('settings_renewal_reminder'));
+        expect(find.text('Renewal reminder'), findsOneWidget);
+        expect(
+          tester
+              .widget<SwitchListTile>(_key('settings_renewal_reminder'))
+              .value,
+          isTrue,
+        );
+        await tester.tap(_key('settings_renewal_reminder'));
+        await tester.pumpAndSettle();
+        expect(
+          (await host.repository.loadSettings()).renewalReminderEnabled,
+          isFalse,
+        );
+        expect(
+          tester
+              .widget<SwitchListTile>(_key('settings_renewal_reminder'))
+              .value,
+          isFalse,
+        );
+      },
+    );
+
+    testWidgets('hidden for free, lifetime and cancelled subscriptions', (
+      tester,
+    ) async {
+      for (final state in [
+        EntitlementState.free,
+        const EntitlementState(isPremium: true, willRenew: true),
+        EntitlementState(isPremium: true, expiresAt: end),
+      ]) {
+        await pumpWith(tester, state);
+        await tester.ensureVisible(_key('settings_restore_purchases'));
+        expect(_key('settings_renewal_reminder'), findsNothing);
+      }
+    });
+
+    testWidgets('the switch takes effect at once', (tester) async {
+      final notifications = FakeNotificationService();
+      final host = PaywallHost(
+        service: FakePurchaseService()
+          ..setEntitlement(
+            EntitlementState(isPremium: true, expiresAt: end, willRenew: true),
+          ),
+      );
+      host.configureView(tester);
+      await tester.pumpWidget(
+        host.app(
+          home: const SettingsScreen(),
+          extra: [notificationServiceProvider.overrideWithValue(notifications)],
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      await tester.ensureVisible(_key('settings_renewal_reminder'));
+      await tester.tap(_key('settings_renewal_reminder'));
+      await tester.pumpAndSettle();
+      expect(notifications.scheduled, isEmpty);
+      expect(notifications.calls, contains('cancel'));
+
+      await tester.tap(_key('settings_renewal_reminder'));
+      await tester.pumpAndSettle();
+      expect(notifications.scheduled.keys, [renewalReminderId]);
+    });
+
+    testWidgets('without the notification permission the subtitle says so', (
+      tester,
+    ) async {
+      final host = PaywallHost(
+        service: FakePurchaseService()
+          ..setEntitlement(
+            EntitlementState(isPremium: true, expiresAt: end, willRenew: true),
+          ),
+      );
+      host.configureView(tester);
+      await tester.pumpWidget(
+        host.app(
+          home: const SettingsScreen(),
+          extra: [
+            notificationServiceProvider.overrideWithValue(
+              FakeNotificationService(
+                permission: NotificationPermission.denied,
+              ),
+            ),
+          ],
+        ),
+      );
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(_key('settings_renewal_reminder'));
+      expect(
+        find.text(
+          'Notifications are blocked for the app, so no reminders will be shown.',
+        ),
+        findsWidgets,
+      );
+      expect(
+        find.text("We'll notify you before your subscription renews."),
+        findsNothing,
+      );
+    });
   });
 }

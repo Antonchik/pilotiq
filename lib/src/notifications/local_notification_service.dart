@@ -174,6 +174,13 @@ class LocalNotificationService implements NotificationService {
   }
 
   @override
+  Future<void> cancel(int id) async {
+    await initialize();
+    final pending = await _plugin.pendingNotificationRequests();
+    if (pending.any((p) => p.id == id)) await _plugin.cancel(id: id);
+  }
+
+  @override
   Future<void> schedule(
     PlannedReminder reminder,
     ReminderChannel channel,

@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart' show basicLocaleListResolution;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_ce/hive.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:pilotiq/src/dashboard/dashboard_data.dart' show endOfLocalDay;
 import 'package:pilotiq/src/localization/generated/app_localizations.dart';
 import 'package:pilotiq/src/notifications/fake_notification_service.dart';
@@ -13,6 +14,7 @@ import 'package:pilotiq/src/notifications/notification_service.dart';
 import 'package:pilotiq/src/notifications/reminder_planner.dart';
 import 'package:pilotiq/src/progress/providers.dart';
 import 'package:pilotiq/src/progress/user_settings.dart';
+import 'package:pilotiq/src/purchases/purchase_service.dart';
 
 /// Reminders closer than this to "now" are not scheduled (the system
 /// rejects times that pass while the call is under way).
@@ -102,6 +104,14 @@ final reminderPrefsProvider = Provider<ReminderPrefsStore>(
       : MemoryReminderPrefsStore(),
 );
 
+/// Whether the system lets the app show notifications right now (read when
+/// asked, never prompts).
+final notificationsAllowedProvider = FutureProvider.autoDispose<bool>(
+  (ref) async =>
+      await ref.watch(notificationServiceProvider).permissionStatus() ==
+      NotificationPermission.granted,
+);
+
 /// Whether the user has refused the system permission before.
 final permissionRefusedProvider = FutureProvider<bool>(
   (ref) => ref.watch(reminderPrefsProvider).permissionRefused(),
@@ -147,6 +157,19 @@ class LocalizedReminderTexts implements ReminderTexts {
     title: local.reminderAfterExamTitle,
     body: local.reminderAfterExamBody,
   );
+
+  @override
+  ReminderMessage renewal({required bool trial, required DateTime date}) {
+    final store = defaultTargetPlatform == TargetPlatform.iOS
+        ? 'App Store'
+        : 'Google Play';
+    return ReminderMessage(
+      title: local.reminderRenewalTitle,
+      body: trial
+          ? local.reminderRenewalTrialBody(date, store)
+          : local.reminderRenewalBody(date, store),
+    );
+  }
 }
 
 /// The supported locale that matches [locale] (English otherwise).
@@ -203,6 +226,7 @@ enum ReminderEnableResult { enabled, permissionDenied, saveFailed }
 class ReminderCoordinator extends Notifier<ReminderStatus> {
   Future<void> _tail = Future<void>.value();
   String? _lastSignature;
+  String? _lastRenewalSignature;
 
   /// Answers given today when the schedule was last built.
   int _answeredAtPlan = 0;
@@ -221,8 +245,13 @@ class ReminderCoordinator extends Notifier<ReminderStatus> {
     return const ReminderStatus(ReminderPhase.idle);
   }
 
-  static Object _relevant(UserSettings s) =>
-      (s.reminderTime, s.examDate, s.dailyGoal, s.licence);
+  static Object _relevant(UserSettings s) => (
+    s.reminderTime,
+    s.examDate,
+    s.dailyGoal,
+    s.licence,
+    s.renewalReminderEnabled,
+  );
 
   /// Cheap check (one box read), called after an answer was stored (practice,
   /// finished exam): when the daily goal has been reached (or lost) since the
@@ -254,6 +283,62 @@ class ReminderCoordinator extends Notifier<ReminderStatus> {
   }
 
   Future<void> _run(bool force) async {
+    await _runStudy(force);
+    await _runRenewal(force);
+  }
+
+  /// The renewal reminder is planned apart from the study reminders: it needs
+  /// no study reminder to be switched on, and the study runs below never
+  /// delete it (they keep [renewalReminderId]). It uses the permission the
+  /// study reminders ask for, never asks by itself.
+  Future<void> _runRenewal(bool force) async {
+    try {
+      final settings = await ref.read(userSettingsProvider.future);
+      if (!ref.mounted) return;
+      final service = ref.read(notificationServiceProvider);
+      final clock = ref.read(clockProvider);
+      final local = lookupAppLocalizations(
+        resolveReminderLocale(ref.read(reminderLocaleProvider)()),
+      );
+      final location = await service.localLocation();
+      // The date in the text needs the locale data, which the UI loads only
+      // while it runs (this may be the first use in a background start).
+      await initializeDateFormatting(local.localeName);
+      if (!ref.mounted) return;
+      final plan = planRenewalReminder(
+        entitlement: ref.read(purchaseServiceProvider).current,
+        enabled: settings.renewalReminderEnabled,
+        now: clock.now().add(minimumLeadTime),
+        location: location,
+        texts: LocalizedReminderTexts(local),
+      );
+      if (plan != null &&
+          await service.permissionStatus() != NotificationPermission.granted) {
+        return;
+      }
+      final signature = plan == null
+          ? 'none'
+          : '${plan.at.millisecondsSinceEpoch}|${plan.title}|${plan.body}';
+      if (!force && signature == _lastRenewalSignature) return;
+      if (plan == null) {
+        await service.cancel(renewalReminderId);
+      } else {
+        await service.schedule(
+          plan,
+          ReminderChannel(
+            name: local.reminderChannelName,
+            description: local.reminderChannelDescription,
+          ),
+        );
+      }
+      _lastRenewalSignature = signature;
+    } on Object catch (e) {
+      debugPrint('Scheduling the renewal reminder failed: $e');
+      _lastRenewalSignature = null;
+    }
+  }
+
+  Future<void> _runStudy(bool force) async {
     try {
       final settings = await ref.read(userSettingsProvider.future);
       if (!ref.mounted) return;
@@ -264,7 +349,9 @@ class ReminderCoordinator extends Notifier<ReminderStatus> {
       final deviceLocale = ref.read(reminderLocaleProvider);
 
       if (settings.reminderTime == null) {
-        if (force || _lastSignature != 'off') await service.cancelAll();
+        if (force || _lastSignature != 'off') {
+          await service.cancelExcept({renewalReminderId});
+        }
         _lastSignature = 'off';
         _emit(const ReminderStatus(ReminderPhase.off));
         // The user may have allowed notifications in the system settings
@@ -279,7 +366,7 @@ class ReminderCoordinator extends Notifier<ReminderStatus> {
       }
 
       if (await service.permissionStatus() != NotificationPermission.granted) {
-        await service.cancelAll();
+        await service.cancelExcept({renewalReminderId});
         _lastSignature = 'blocked';
         _emit(const ReminderStatus(ReminderPhase.permissionMissing));
         return;
@@ -346,7 +433,10 @@ class ReminderCoordinator extends Notifier<ReminderStatus> {
         if (!ref.mounted) return;
       }
       try {
-        await service.cancelExcept({for (final r in toSchedule) r.id});
+        await service.cancelExcept({
+          renewalReminderId,
+          for (final r in toSchedule) r.id,
+        });
       } on Object catch (e) {
         failures++;
         debugPrint('Removing the outdated reminders failed: $e');

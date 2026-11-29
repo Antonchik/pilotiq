@@ -1856,6 +1856,24 @@ abstract class AppLocalizations {
   /// **'Notifications are not allowed. You can turn the reminders on later in Profile.'**
   String get onboardingRemindersDenied;
 
+  /// Title of the notification before a Premium subscription renews
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription renewal'**
+  String get reminderRenewalTitle;
+
+  /// Notification one day before a free trial ends; store is App Store or Google Play
+  ///
+  /// In en, this message translates to:
+  /// **'Your Pilotiq Premium free trial ends on {date}. The subscription then renews automatically. If you don\'t need it, cancel it in your {store} settings.'**
+  String reminderRenewalTrialBody(DateTime date, String store);
+
+  /// Notification three days before a paid subscription renews; store is App Store or Google Play
+  ///
+  /// In en, this message translates to:
+  /// **'Your Pilotiq Premium subscription renews on {date}. If you don\'t need it, cancel it in your {store} settings.'**
+  String reminderRenewalBody(DateTime date, String store);
+
   /// Tooltip of the close button of the paywall
   ///
   /// In en, this message translates to:
@@ -2269,6 +2287,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Explanations of the questions in all nine subjects and study notes for air law and meteorology (in Polish only)'**
   String get paywallBenefitMaterials;
+
+  /// Settings switch: remind before the subscription renews
+  ///
+  /// In en, this message translates to:
+  /// **'Renewal reminder'**
+  String get paywallSettingsRenewalTitle;
+
+  /// Subtitle of the renewal reminder switch
+  ///
+  /// In en, this message translates to:
+  /// **'We\'ll notify you before your subscription renews.'**
+  String get paywallSettingsRenewalSubtitle;
 
   /// Position in the session
   ///

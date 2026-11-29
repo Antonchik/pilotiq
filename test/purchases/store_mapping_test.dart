@@ -31,15 +31,18 @@ rc.EntitlementInfo _entitlement({
   String id = 'premium',
   bool active = true,
   String? expires,
+  bool willRenew = true,
+  rc.PeriodType periodType = rc.PeriodType.normal,
 }) => rc.EntitlementInfo(
   id,
   active,
-  true,
+  willRenew,
   '2026-11-01T00:00:00Z',
   '2026-11-01T00:00:00Z',
   'product',
   false,
   expirationDate: expires,
+  periodType: periodType,
 );
 
 rc.StoreProduct _product({
@@ -146,6 +149,31 @@ void main() {
         e.expiresAt!.isAtSameMomentAs(DateTime.utc(2026, 12, 31, 8)),
         isTrue,
       );
+    });
+
+    test('willRenew and the free trial are carried over', () {
+      final e = mapCustomerInfo(
+        _info(
+          premium: _entitlement(
+            expires: '2026-12-31T08:00:00Z',
+            periodType: rc.PeriodType.trial,
+          ),
+        ),
+      );
+      expect(e.willRenew, isTrue);
+      expect(e.isTrial, isTrue);
+      expect(e.toState().willRenew, isTrue);
+      expect(e.toState().isTrial, isTrue);
+      final cancelled = mapCustomerInfo(
+        _info(
+          premium: _entitlement(
+            expires: '2026-12-31T08:00:00Z',
+            willRenew: false,
+          ),
+        ),
+      );
+      expect(cancelled.willRenew, isFalse);
+      expect(cancelled.isTrial, isFalse);
     });
 
     test('an inactive or missing entitlement is not premium', () {

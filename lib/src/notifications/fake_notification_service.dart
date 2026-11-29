@@ -80,6 +80,14 @@ class FakeNotificationService implements NotificationService {
     scheduled.removeWhere((id, _) => !keep.contains(id));
   }
 
+  @override
+  Future<void> cancel(int id) async {
+    calls.add('cancel');
+    final error = failWith;
+    if (error != null) throw error;
+    scheduled.remove(id);
+  }
+
   /// Ids for which [schedule] throws (a partial failure).
   final Set<int> failIds = {};
 

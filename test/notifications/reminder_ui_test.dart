@@ -6,7 +6,9 @@ import 'package:pilotiq/src/home/home.dart';
 import 'package:pilotiq/src/notifications/fake_notification_service.dart';
 import 'package:pilotiq/src/notifications/notification_service.dart';
 import 'package:pilotiq/src/notifications/providers.dart';
+import 'package:pilotiq/src/notifications/reminder_planner.dart';
 import 'package:pilotiq/src/onboarding/onboarding_screen.dart';
+import 'package:pilotiq/src/purchases/purchase_service.dart';
 
 import '../dashboard/dashboard_helpers.dart';
 
@@ -273,5 +275,23 @@ void main() {
     await h.pump(tester, extraOverrides: reminderOverrides());
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a change of the entitlement plans the renewal reminder', (
+    tester,
+  ) async {
+    final h = AppHarness();
+    await h.pump(tester, extraOverrides: reminderOverrides());
+    expect(service.scheduled, isEmpty);
+
+    h.purchases.setEntitlement(
+      EntitlementState(
+        isPremium: true,
+        expiresAt: DateTime(2026, 12, 20),
+        willRenew: true,
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(service.scheduled.keys, [renewalReminderId]);
   });
 }

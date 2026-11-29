@@ -1275,6 +1275,36 @@
   "@onboardingRemindersDenied": {
     "description": "Onboarding: permission was refused"
   },
+  "reminderRenewalTitle": "Odnowienie subskrypcji",
+  "@reminderRenewalTitle": {
+    "description": "Title of the notification before a Premium subscription renews"
+  },
+  "reminderRenewalTrialBody": "Okres próbny Pilotiq Premium kończy się {date}. Potem subskrypcja odnowi się automatycznie. Jeśli jej nie potrzebujesz, anuluj ją w ustawieniach {store}.",
+  "@reminderRenewalTrialBody": {
+    "description": "Notification one day before a free trial ends; store is App Store or Google Play",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderRenewalBody": "Subskrypcja Pilotiq Premium odnowi się {date}. Jeśli jej nie potrzebujesz, anuluj ją w ustawieniach {store}.",
+  "@reminderRenewalBody": {
+    "description": "Notification three days before a paid subscription renews; store is App Store or Google Play",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
   "paywallClose": "Zamknij",
   "@paywallClose": {
     "description": "Tooltip of the close button of the paywall"
@@ -1637,6 +1667,14 @@
   "paywallBenefitMaterials": "Objaśnienia do pytań ze wszystkich dziewięciu przedmiotów i konspekty z prawa lotniczego i meteorologii (po polsku)",
   "@paywallBenefitMaterials": {
     "description": "Benefit: explanations and study notes"
+  },
+  "paywallSettingsRenewalTitle": "Przypomnienie o odnowieniu",
+  "@paywallSettingsRenewalTitle": {
+    "description": "Settings switch: remind before the subscription renews"
+  },
+  "paywallSettingsRenewalSubtitle": "Powiadomimy Cię przed odnowieniem subskrypcji.",
+  "@paywallSettingsRenewalSubtitle": {
+    "description": "Subtitle of the renewal reminder switch"
   },
   "practiceProgress": "{current} / {total}",
   "practiceFinishSession": "Zakończ sesję",

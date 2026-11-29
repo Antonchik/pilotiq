@@ -114,6 +114,8 @@ abstract class CachedPurchaseService
       isPremium: state.isPremium,
       expiresAt: state.isPremium ? state.expiresAt : null,
       lastSeenAt: seen,
+      willRenew: state.isPremium && state.willRenew,
+      isTrial: state.isPremium && state.isTrial,
     );
     _persistedSeen = seen;
     _publish(state);
@@ -135,6 +137,8 @@ abstract class CachedPurchaseService
       isPremium: _cached.isPremium,
       expiresAt: _cached.expiresAt,
       lastSeenAt: seen,
+      willRenew: _cached.willRenew,
+      isTrial: _cached.isTrial,
     );
     final written = _persistedSeen;
     if (written == null || seen.difference(written) >= _seenWriteInterval) {

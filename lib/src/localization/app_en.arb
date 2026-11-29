@@ -1462,6 +1462,36 @@
   "@onboardingRemindersDenied": {
     "description": "Onboarding: permission was refused"
   },
+  "reminderRenewalTitle": "Subscription renewal",
+  "@reminderRenewalTitle": {
+    "description": "Title of the notification before a Premium subscription renews"
+  },
+  "reminderRenewalTrialBody": "Your Pilotiq Premium free trial ends on {date}. The subscription then renews automatically. If you don't need it, cancel it in your {store} settings.",
+  "@reminderRenewalTrialBody": {
+    "description": "Notification one day before a free trial ends; store is App Store or Google Play",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderRenewalBody": "Your Pilotiq Premium subscription renews on {date}. If you don't need it, cancel it in your {store} settings.",
+  "@reminderRenewalBody": {
+    "description": "Notification three days before a paid subscription renews; store is App Store or Google Play",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
   "paywallClose": "Close",
   "@paywallClose": {
     "description": "Tooltip of the close button of the paywall"
@@ -1824,6 +1854,14 @@
   "paywallBenefitMaterials": "Explanations of the questions in all nine subjects and study notes for air law and meteorology (in Polish only)",
   "@paywallBenefitMaterials": {
     "description": "Benefit: explanations and study notes"
+  },
+  "paywallSettingsRenewalTitle": "Renewal reminder",
+  "@paywallSettingsRenewalTitle": {
+    "description": "Settings switch: remind before the subscription renews"
+  },
+  "paywallSettingsRenewalSubtitle": "We'll notify you before your subscription renews.",
+  "@paywallSettingsRenewalSubtitle": {
+    "description": "Subtitle of the renewal reminder switch"
   },
   "practiceProgress": "{current} / {total}",
   "@practiceProgress": {

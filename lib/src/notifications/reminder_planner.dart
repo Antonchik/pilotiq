@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:pilotiq/src/progress/user_settings.dart';
+import 'package:pilotiq/src/purchases/purchase_service.dart';
 import 'package:timezone/timezone.dart' as tz;
 
 /// Which kind of message a reminder carries.
@@ -16,6 +17,9 @@ enum ReminderKind {
 
   /// The day after the exam: "How did it go?".
   afterExam,
+
+  /// A Premium subscription (or its free trial) is about to renew.
+  renewal,
 }
 
 class ReminderMessage {
@@ -49,6 +53,9 @@ abstract class ReminderTexts {
   ReminderMessage examEve();
 
   ReminderMessage afterExam();
+
+  /// [date]: the day the trial ends / the subscription renews.
+  ReminderMessage renewal({required bool trial, required DateTime date});
 }
 
 /// One notification of the schedule.
@@ -177,4 +184,45 @@ List<PlannedReminder> planReminders({
     );
   }
   return plan;
+}
+
+/// Id of the renewal reminder. Study reminders use day numbers (about 20000
+/// today), so a small constant never collides with them.
+const int renewalReminderId = 1;
+
+/// How long before a free trial ends the reminder comes: the stores want the
+/// cancellation 24 hours ahead, so this leaves 12 hours to act on it.
+const Duration trialLead = Duration(hours: 36);
+
+/// The reminder before an auto-renewing subscription renews: [trialLead]
+/// before a free trial ends, three days before a paid period ends. Null when there
+/// is nothing to warn about (not premium, lifetime, cancelled, switched off)
+/// or when the moment has already passed (never a notification on app open).
+PlannedReminder? planRenewalReminder({
+  required EntitlementState entitlement,
+  required bool enabled,
+  required DateTime now,
+  required tz.Location location,
+  required ReminderTexts texts,
+}) {
+  final end = entitlement.expiresAt;
+  if (!enabled ||
+      !entitlement.isPremium ||
+      !entitlement.willRenew ||
+      end == null) {
+    return null;
+  }
+  final at = tz.TZDateTime.from(
+    end.subtract(entitlement.isTrial ? trialLead : const Duration(days: 3)),
+    location,
+  );
+  if (!at.isAfter(now)) return null;
+  final message = texts.renewal(trial: entitlement.isTrial, date: end);
+  return PlannedReminder(
+    id: renewalReminderId,
+    at: at,
+    kind: ReminderKind.renewal,
+    title: message.title,
+    body: message.body,
+  );
 }

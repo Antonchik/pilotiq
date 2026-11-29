@@ -98,4 +98,46 @@ void main() {
       expect(LocalNotificationService.channelDisabled(null), isFalse);
     });
   });
+
+  group('cancel by id', () {
+    Future<List<int>> cancelled(List<int> pending, int id) async {
+      final plugin = _FakePlugin(pending);
+      await LocalNotificationService(plugin: plugin).cancel(id);
+      return plugin.cancelled;
+    }
+
+    test('removes a pending reminder', () async {
+      expect(await cancelled([1, 20780], 1), [1]);
+    });
+
+    test('leaves alone one that is not pending (already delivered)', () async {
+      expect(await cancelled([20780], 1), isEmpty);
+    });
+  });
+}
+
+/// Only what `LocalNotificationService.cancel` touches.
+class _FakePlugin extends Fake implements FlutterLocalNotificationsPlugin {
+  _FakePlugin(this.pending);
+
+  final List<int> pending;
+  final List<int> cancelled = [];
+
+  @override
+  Future<bool?> initialize({
+    required InitializationSettings settings,
+    DidReceiveNotificationResponseCallback? onDidReceiveNotificationResponse,
+    DidReceiveBackgroundNotificationResponseCallback?
+    onDidReceiveBackgroundNotificationResponse,
+  }) async => true;
+
+  @override
+  Future<List<PendingNotificationRequest>>
+  pendingNotificationRequests() async => [
+    for (final id in pending) PendingNotificationRequest(id, null, null, null),
+  ];
+
+  @override
+  Future<void> cancel({required int id, String? tag}) async =>
+      cancelled.add(id);
 }

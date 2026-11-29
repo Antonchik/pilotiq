@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:pilotiq/src/localization/generated/app_localizations.dart';
+import 'package:pilotiq/src/notifications/providers.dart';
+import 'package:pilotiq/src/progress/providers.dart';
 import 'package:pilotiq/src/purchases/paywall_text.dart';
 import 'package:pilotiq/src/purchases/purchase_service.dart';
 
@@ -56,6 +58,16 @@ class _PurchasesSettingsSectionState
     final local = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final available = ref.watch(purchaseServiceProvider).isAvailable;
+    final entitlement =
+        ref.watch(entitlementProvider).value ??
+        ref.read(purchaseServiceProvider).current;
+    final settings = ref.watch(userSettingsProvider).value;
+    final notificationsAllowed =
+        ref.watch(notificationsAllowedProvider).value ?? true;
+    final renews =
+        entitlement.isPremium &&
+        entitlement.expiresAt != null &&
+        entitlement.willRenew;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -90,6 +102,29 @@ class _PurchasesSettingsSectionState
               : null,
           onTap: available && !_restoring ? _restore : null,
         ),
+        if (renews)
+          SwitchListTile(
+            key: const Key('settings_renewal_reminder'),
+            secondary: const Icon(Icons.event_repeat_outlined),
+            title: Text(local.paywallSettingsRenewalTitle),
+            subtitle: Text(
+              notificationsAllowed
+                  ? local.paywallSettingsRenewalSubtitle
+                  : local.remindersBlocked,
+            ),
+            value: settings?.renewalReminderEnabled ?? true,
+            onChanged: settings == null
+                ? null
+                : (on) async {
+                    await ref
+                        .read(userSettingsProvider.notifier)
+                        .change((s) => s.copyWith(renewalReminderEnabled: on));
+                    if (!mounted) return;
+                    await ref
+                        .read(reminderCoordinatorProvider.notifier)
+                        .reschedule();
+                  },
+          ),
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: Text(

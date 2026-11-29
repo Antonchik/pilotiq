@@ -361,5 +361,13 @@
   "paywallBenefitMaterials": "Explanations of the questions in all nine subjects and study notes for air law and meteorology (in Polish only)",
   "@paywallBenefitMaterials": {
     "description": "Benefit: explanations and study notes"
+  },
+  "paywallSettingsRenewalTitle": "Renewal reminder",
+  "@paywallSettingsRenewalTitle": {
+    "description": "Settings switch: remind before the subscription renews"
+  },
+  "paywallSettingsRenewalSubtitle": "We'll notify you before your subscription renews.",
+  "@paywallSettingsRenewalSubtitle": {
+    "description": "Subtitle of the renewal reminder switch"
   }
 }

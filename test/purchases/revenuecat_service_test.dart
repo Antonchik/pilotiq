@@ -262,6 +262,21 @@ void main() {
       },
     );
 
+    test('willRenew and isTrial survive the cache (offline start)', () async {
+      gateway.entitlement = ServerEntitlement(
+        isActive: true,
+        expiresAt: now.add(const Duration(days: 2)),
+        willRenew: true,
+        isTrial: true,
+      );
+      await launch();
+      await pumpEventQueue();
+      gateway.failure = const PurchaseException(PurchaseFailureKind.network);
+      final offline = await launch();
+      expect(offline.current.willRenew, isTrue);
+      expect(offline.current.isTrial, isTrue);
+    });
+
     test('moments are stored as UTC strings', () async {
       gateway.entitlement = until(DateTime.utc(2026, 12, 31, 8));
       await launch();

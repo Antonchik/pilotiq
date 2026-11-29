@@ -6,6 +6,8 @@ class ServerEntitlement {
     required this.isActive,
     this.expiresAt,
     this.serverTime,
+    this.willRenew = false,
+    this.isTrial = false,
   });
 
   final bool isActive;
@@ -16,8 +18,19 @@ class ServerEntitlement {
   /// Time of the backend's answer (`requestDate`), if known.
   final DateTime? serverTime;
 
+  /// The subscription renews at [expiresAt] (false once cancelled).
+  final bool willRenew;
+
+  /// The current period is a free trial.
+  final bool isTrial;
+
   EntitlementState toState() => isActive
-      ? EntitlementState(isPremium: true, expiresAt: expiresAt)
+      ? EntitlementState(
+          isPremium: true,
+          expiresAt: expiresAt,
+          willRenew: willRenew,
+          isTrial: isTrial,
+        )
       : EntitlementState.free;
 }
 

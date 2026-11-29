@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:clock/clock.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
@@ -8,9 +9,12 @@ import 'package:pilotiq/src/domain/catalog.dart';
 import 'package:pilotiq/src/notifications/fake_notification_service.dart';
 import 'package:pilotiq/src/notifications/notification_service.dart';
 import 'package:pilotiq/src/notifications/providers.dart';
+import 'package:pilotiq/src/notifications/reminder_planner.dart';
 import 'package:pilotiq/src/progress/progress_repository.dart';
 import 'package:pilotiq/src/progress/providers.dart';
 import 'package:pilotiq/src/progress/user_settings.dart';
+import 'package:pilotiq/src/purchases/fake_purchase_service.dart';
+import 'package:pilotiq/src/purchases/purchase_service.dart';
 import 'package:timezone/data/latest.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
@@ -18,6 +22,7 @@ import '../bank/memory_hive.dart';
 
 void main() {
   late FakeNotificationService service;
+  late FakePurchaseService purchases;
   late ProgressRepository repository;
   late MemoryReminderPrefsStore prefs;
   late ProviderContainer container;
@@ -38,6 +43,7 @@ void main() {
       overrides: [
         progressRepositoryProvider.overrideWithValue(repository),
         notificationServiceProvider.overrideWithValue(service),
+        purchaseServiceProvider.overrideWithValue(purchases),
         reminderPrefsProvider.overrideWithValue(prefs),
         reminderLocaleProvider.overrideWithValue(() => locale),
         clockProvider.overrideWithValue(Clock(() => now)),
@@ -52,6 +58,7 @@ void main() {
 
   setUp(() async {
     service = FakeNotificationService();
+    purchases = FakePurchaseService();
     prefs = MemoryReminderPrefsStore();
     repository = memoryProgressRepository();
     locale = const Locale('en');
@@ -495,6 +502,133 @@ void main() {
         await useSettings({});
         await coordinator().reschedule(force: true);
         expect(await prefs.permissionRefused(), isFalse);
+      },
+    );
+  });
+
+  group('renewal reminder', () {
+    final end = DateTime.utc(2026, 12, 20, 9);
+
+    EntitlementState subscription({bool trial = false, bool renews = true}) =>
+        EntitlementState(
+          isPremium: true,
+          expiresAt: end,
+          willRenew: renews,
+          isTrial: trial,
+        );
+
+    test(
+      'is scheduled with the texts, also when study reminders are off',
+      () async {
+        purchases.setEntitlement(subscription(trial: true));
+        await useSettings({});
+        await coordinator().reschedule(force: true);
+
+        final r = service.scheduled[renewalReminderId]!;
+        expect(
+          r.at.isAtSameMomentAs(end.subtract(const Duration(hours: 36))),
+          isTrue,
+        );
+        expect(r.title, 'Subscription renewal');
+        expect(r.body, contains('free trial ends on December 20, 2026'));
+        expect(r.body, contains('Google Play'));
+        expect(service.scheduled, hasLength(1));
+      },
+    );
+
+    test(
+      'Polish text, App Store on iOS, 3 days before a paid renewal',
+      () async {
+        debugDefaultTargetPlatformOverride = TargetPlatform.iOS;
+        addTearDown(() => debugDefaultTargetPlatformOverride = null);
+        locale = const Locale('pl');
+        purchases.setEntitlement(subscription());
+        await useSettings({});
+        await coordinator().reschedule(force: true);
+
+        final r = service.scheduled[renewalReminderId]!;
+        expect(
+          r.at.isAtSameMomentAs(end.subtract(const Duration(days: 3))),
+          isTrue,
+        );
+        expect(r.body, startsWith('Subskrypcja Pilotiq Premium odnowi się'));
+        expect(r.body, contains('App Store'));
+        expect(r.body, contains('2026'));
+      },
+    );
+
+    test('study reminders replace their schedule but keep it', () async {
+      purchases.setEntitlement(subscription());
+      await useSettings({'reminderTime': '19:00'});
+      await coordinator().reschedule(force: true);
+      expect(service.scheduled, hasLength(15));
+
+      await container
+          .read(userSettingsProvider.notifier)
+          .change((s) => s.copyWith(reminderTime: const ReminderTime(8, 30)));
+      await coordinator().reschedule();
+      expect(service.scheduled.containsKey(renewalReminderId), isTrue);
+      expect(service.scheduled, hasLength(14));
+
+      await container
+          .read(userSettingsProvider.notifier)
+          .change((s) => s.copyWith(clearReminderTime: true));
+      await coordinator().reschedule();
+      expect(service.scheduled.keys, [renewalReminderId]);
+    });
+
+    test('is re-planned when the entitlement or the setting changes', () async {
+      purchases.setEntitlement(subscription());
+      await useSettings({});
+      await coordinator().reschedule(force: true);
+      expect(service.scheduled.containsKey(renewalReminderId), isTrue);
+
+      purchases.setEntitlement(subscription(renews: false));
+      await coordinator().reschedule();
+      expect(service.scheduled, isEmpty, reason: 'cancelled in the store');
+
+      purchases.setEntitlement(subscription());
+      await coordinator().reschedule();
+      expect(service.scheduled.containsKey(renewalReminderId), isTrue);
+
+      service.calls.clear();
+      await coordinator().reschedule();
+      expect(
+        service.calls.where((c) => c != 'initialize'),
+        isEmpty,
+        reason: 'same plan: nothing is sent to the plugin',
+      );
+
+      await container
+          .read(userSettingsProvider.notifier)
+          .change((s) => s.copyWith(renewalReminderEnabled: false));
+      await coordinator().reschedule();
+      expect(service.scheduled, isEmpty);
+    });
+
+    test('never asks for the permission and is not set without it', () async {
+      service.permission = NotificationPermission.denied;
+      purchases.setEntitlement(subscription());
+      await useSettings({});
+      await coordinator().reschedule(force: true);
+      expect(service.scheduled, isEmpty);
+      expect(service.requestCount, 0);
+    });
+
+    test(
+      'nothing for a free user, and nothing after the time has passed',
+      () async {
+        await useSettings({});
+        await coordinator().reschedule(force: true);
+        expect(service.scheduled, isEmpty);
+
+        now = tz.TZDateTime.from(
+          end.subtract(const Duration(hours: 1)),
+          now.location,
+        );
+        purchases.setEntitlement(subscription());
+        await coordinator().reschedule(force: true);
+        expect(service.scheduled, isEmpty);
       },
     );
   });
