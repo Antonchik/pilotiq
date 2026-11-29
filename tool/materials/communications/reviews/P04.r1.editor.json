@@ -1,0 +1,52 @@
+[
+ {
+  "key": "PL090-0059#f4d7b64d",
+  "verdict": "FIX",
+  "note": "Pułapka sprzeczna z kluczem (nie „dowolna”): powiązać „dowolną dostępną” z „innymi dostępnymi odpowiednimi częstotliwościami VHF/HF”; pułapka na brakujących warunkach w błędnych odpowiedziach."
+ },
+ {
+  "key": "PL090-0061#35644867",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0063#76622ade",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0064#04a496a3",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0065#072af39d",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0074#e8685c2d",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0075#8298efe9",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0061#85f6ace1",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0065#20ab70d0",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0075#cf00eb68",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

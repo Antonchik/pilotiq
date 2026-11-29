@@ -1,0 +1,11 @@
+{
+  "textSha": "77eee63976bc7203dd0974f9ab40fcbef7c979a0518617484a77e4ad7386f0ab",
+  "anchors": {
+    "Chapter 1": [42, 422872],
+    "Chapter 3": [422872, 496678],
+    "Chapter 4": [496678, 678523],
+    "Chapter 5": [678523, 729735],
+    "Chapter 6": [729735, 912312]
+  },
+  "langs": {"US-NAVY-AERO-1960": "en"}
+}

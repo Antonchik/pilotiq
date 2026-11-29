@@ -1,0 +1,37 @@
+[
+{
+"key": "PL100-0070#ff8007ca",
+"verdict": "PASS",
+"note": "Cytaty dosłowne w ICAO-ZAL-12 (dodatek pkt 3.1 lit. a, 3.2). Klucz rozpoznawalny."
+},
+{
+"key": "PL100-0071#db75d764",
+"verdict": "FIX",
+"note": "Pułapka zawiera niuans klucza (dwukrotne vs kilkakrotne) — przenieść do pierwszego zdania; w pułapce tylko przechylanie = sygnał dzienny (lit. a). Cytat lit. b urywa się; dodać cytat z l. 873: „dwukrotne włączenie i wyłączenie świateł nawigacyjnych”."
+},
+{
+"key": "PL070-0066#9557ecf4",
+"verdict": "DISPUTED",
+"note": "Cytaty dosłowne; spór zasadny: dla PPL(A)/(H) obowiązuje NCO.OP.155 bez zakazu bezwzględnego. Warto napisać, że BOP i SAO dotyczą balonu i szybowca; zdanie 2 skrócić."
+},
+{
+"key": "PL070-0067#31bcc08a",
+"verdict": "FIX",
+"note": "Pułapka idzie dalej niż źródło: SERA.3220 lit. b) wymaga odpowiedniego pola widzenia LUB łączności z kompetentnym obserwatorem (alternatywa) — dopisać alternatywę lub złagodzić."
+},
+{
+"key": "PL070-0074#234e41cc",
+"verdict": "FIX",
+"note": "disputeNote niezasadny wg §4: SERA.3115 lit. b) mówi o organie ATS, nie „władzach lotniczych”, i nie czyni zgody warunkiem zrzutu. Usunąć disputeNote i trzeci ref albo sformułować spór precyzyjnie."
+},
+{
+"key": "PL100-0041#c108e503",
+"verdict": "PASS",
+"note": "sameAs: oryginał PL070-0030#c108e503 ma PASS."
+},
+{
+"key": "PL100-0046#f368e5d5",
+"verdict": "PASS",
+"note": "sameAs: oryginał PL070-0035#f368e5d5 ma PASS."
+}
+]

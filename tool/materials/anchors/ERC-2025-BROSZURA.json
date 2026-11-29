@@ -1,0 +1,17 @@
+{
+  "textSha": "e33b185f63acd8d6e9a72ad47e257fc67003c20c610d8f6816a1bc73f5462171",
+  "anchors": {
+    "Część Wprowadzenie": [0, 26540],
+    "Część Epidemiologia w resuscytacji": [26540, 39297],
+    "Część Systemy ratujące życie": [39297, 56189],
+    "Część Podstawowe zabiegi resuscytacyjne u dorosłych": [56189, 75660],
+    "Część Zaawansowane zabiegi resuscytacyjne u dorosłych": [75660, 79672],
+    "Część Zabiegi resuscytacyjne u dzieci": [79672, 97930],
+    "Część Resuscytacja noworodków": [97930, 100287],
+    "Część Resuscytacja dorosłych w sytuacjach szczególnych": [100287, 111272],
+    "Część Edukacja w resuscytacji": [111272, 119301],
+    "Część Etyka w resuscytacji": [119301, 125913],
+    "Część Pierwsza pomoc": [125913, 149368],
+    "Część Jak ERC opracowuje wytyczne": [149368, 156560]
+  }
+}

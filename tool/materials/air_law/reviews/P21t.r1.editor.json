@@ -1,0 +1,112 @@
+[
+{
+"key": "PL010-0003#feb9a6a3",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0052#1d7f97fc",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0053#96adbe92",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0054#578e8f54",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0179#08a0068a",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0187#d6728b02",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0222#fe56b5e8",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0223#dfb21faf",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0389#39c051b7",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0390#e6e5f5fe",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0566#60598c74",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0567#e7947d9e",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0568#cb6d47cf",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0569#f8093bce",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0570#b0141dfb",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0584#69c9bb65",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0585#6296f1d5",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0586#2b24784c",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0587#fe996417",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0588#767cc98c",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "PL010-0179#6b04ef69",
+"verdict": "PASS",
+"note": "Sygnał i znaczenie zgodne z tabelą AP1-1; brak ślepych odwołań; cytaty dosłowne."
+},
+{
+"key": "AL12-1",
+"verdict": "FIX",
+"note": "(1) Czerwony sygnał pirotechniczny ma znaczenie tylko dla statku w locie (kolumna „na ziemi” pusta); przenieść do listy „w locie”, usunąć zdanie o zezwoleniach na lądowanie i kołowanie (to przypis do innych wierszy), skrócić quote. (2) Zdanie o statku w ruchu lotniskowym śledzącym instrukcje to procedura na wypadek awarii łączności (SERA.14083 lit. c) ppkt 1) — dodać warunek. (3) Pilnować limitu 80–200 słów."
+}
+]

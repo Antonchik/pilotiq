@@ -1,0 +1,610 @@
+{
+ "PL090-0004#35ef2dc7": {
+  "date": "2026-11-27",
+  "note": "Rys. 5-1 leży w kotwicy 5.2.1.3, a Uwaga 2 sama mówi o „tabeli pkt 5.2.1.3”, więc loc jest poprawny. „Oskar” to spolszczona pisownia tego samego wyrazu ICAO „Oscar”, a nie inna treść, więc disputeNote nie jest potrzebny. Adnotacja „(w kluczu ULC Oscar)” wystarcza.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "deabd0f1027334ae",
+  "verdict": "PASS"
+ },
+ "PL090-0004#693d4c9b": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #35ef2dc7, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "009069790a8958e9",
+  "verdict": "PASS"
+ },
+ "PL090-0005#0bcf4675": {
+  "date": "2026-11-27",
+  "note": "Wiersz „F Foxtrot FOKS TROT” jest dosłownie w rys. 5-1, w kotwicy 5.2.1.3, a pułapka wynika z tabeli.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "ac1a953317629970",
+  "verdict": "PASS"
+ },
+ "PL090-0005#debe5605": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #0bcf4675, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "397e75d15a3c719b",
+  "verdict": "PASS"
+ },
+ "PL090-0006#1e2a7328": {
+  "date": "2026-11-27",
+  "note": "„R Romeo RO MIO” jest w rys. 5-1, a cytat PRZYJĄŁEM/ROGER z tabeli pkt 5.2.1.5.8 jest dosłowny, więc pułapka jest podparta.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "b24ef2c877e0fb31",
+  "verdict": "PASS"
+ },
+ "PL090-0006#7124d505": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #1e2a7328, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f403994dd0b0808c",
+  "verdict": "PASS"
+ },
+ "PL090-0007#0a6b169b": {
+  "date": "2026-11-27",
+  "note": "Przypis „**Z wyjątkiem oznaczników…” leży w kotwicy „tabela 5-2” [195001–195679]. Ten sam przypis pod tabelą 5-3 jest poza tą kotwicą, ale cytat pasuje do 5-2. Pkt 5.2.1.3 i 5.2.1.5.6 wspierają resztę. Nieobowiązkowo: dla rozpoznawalności klucza dopisać, że oznacznik użytkownika (np. SPEEDBIRD w tabeli 5-2) wymawia się jako wyraz. Zdanie 1 ma podwójne „a … a” i trzeba je wygładzić. „jeśli nie przeszkodzi to” lepiej zastąpić przez „jeśli jego pominięcie nie przeszkodzi”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "86b0980de5300b83",
+  "verdict": "PASS"
+ },
+ "PL090-0007#8f3e6ec7": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #0a6b169b, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "889f1b4a8ec4df0d",
+  "verdict": "PASS"
+ },
+ "PL090-0008#4aea35c1": {
+  "date": "2026-11-27",
+  "note": "Pułapka jest teraz spójna z kluczem i z definicją. Nie twierdzi już, że łączność wieży z obsługą naziemną nie należy do łączności lotniczej, tylko że dystraktory zawężają łączność do jednego kierunku albo jednej pary rozmówców. Wszystkie fakty są w definicjach „Ruchoma służba lotnicza” i „Stacja lotnicza”. Tekst ma 3 zdania i według mojego liczenia ok. 653 znaków, czyli mieści się w limicie 700.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "fed2def9357df8ed",
+  "verdict": "PASS"
+ },
+ "PL090-0008#f287c0e5": {
+  "date": "2026-11-27",
+  "note": "q_pl i poprawna odpowiedź są identyczne z #4aea35c1, w dystraktorze różni się tylko literówka „pleceń”. Rekord przejmie poprawkę oryginału.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "8ee3d9b31f4603d5",
+  "verdict": "PASS"
+ },
+ "PL090-0009#538f3a84": {
+  "date": "2026-11-27",
+  "note": "Lit. c) i d) pkt 5.2.1.5.3 wprost potwierdzają „stałe natężenie głosu i właściwą odległość od mikrofonu”, a lit. b) (100 słów na minutę) potwierdza pułapkę. Lokatory są najwęższe, cytaty dosłowne.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "328d90f2162aa349",
+  "verdict": "PASS"
+ },
+ "PL090-0009#5989212c": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #538f3a84, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "265899bc7225cfff",
+  "verdict": "PASS"
+ },
+ "PL090-0010#81c9df4a": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.2.1.8.1, 5.2.1.8.2 i 5.2.1.8.4 wspierają klucz (wywołanie z częstotliwością i odpowiedź z oceną słyszalności w skali 1–5). Nieobowiązkowo: „powinny zawierać” zostało oddane jako „zawiera”, a „wymiana raportów” to uogólnienie klucza, bo według źródła słyszalność ocenia tylko stacja odpowiadająca. Lepiej napisać „w odpowiedzi stacja podaje ocenę słyszalności”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "0a833c3895e9bc85",
+  "verdict": "PASS"
+ },
+ "PL090-0010#d5b8e9f5": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #81c9df4a, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "3bb6c4f279932259",
+  "verdict": "PASS"
+ },
+ "PL090-0012#b65fc799": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.3.2.4.1 (pierwszeństwo i zakaz używania częstotliwości przez inne stacje) i 5.3.3.3.1 uzasadniają klucz, a pkt 5.1.8 (kolejność według rodzaju depeszy) uzasadnia pułapkę. „Przerwanie jest uzasadnione” to wniosek z pierwszeństwa, a nie dosłowne zdanie źródła, ale jest uprawniony. Nieobowiązkowo: pierwsze zdanie ma ok. 400 znaków, warto je podzielić.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "16eceb951fee53a9",
+  "verdict": "PASS"
+ },
+ "PL090-0012#c98bf074": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #b65fc799, różnią się tylko kropki.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "a0afd6e814d51273",
+  "verdict": "PASS"
+ },
+ "PL090-0013#8869b934": {
+  "date": "2026-11-27",
+  "note": "Rekord jest już bez sporu. Pierwsze zdanie opiera klucz na Uwadze w kotwicy „definicja Praca simpleks”: „Przy zastosowaniu w służbie ruchomej lotniczej ta metoda może być podzielona…”. Pułapka o braku takiej uwagi przy dupleksie zgadza się z rozdziałem 1. Cytaty są dosłowne, tekst ma 2 zdania i ok. 470 znaków. Nieobowiązkowo: na końcu pierwszego zdania można dopisać wprost „czyli ruchoma służba lotnicza pracuje metodą simpleks”, żeby pierwsze zdanie wprost odpowiadało na pytanie o sieć.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "7691eafe11e29653",
+  "verdict": "PASS"
+ },
+ "PL090-0013#cf3b8d5f": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #8869b934, różnią się tylko kropki. Rekord przejmie poprawkę oryginału (bez sporu).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "500dfaed4b5b17e6",
+  "verdict": "PASS"
+ },
+ "PL090-0015#afc3e779": {
+  "date": "2026-11-27",
+  "note": "Spór jest zasadny. Klucz mówi o „całości korespondencji”, a pkt 5.2.1.9.2.2 o depeszach „lub ich części”, pkt 4.5.7.5.1 Doc 4444 zaś o częściach dotyczących bezpieczeństwa. Według pkt 4.5.7.5.1.1 inne instrukcje „powtarza się lub potwierdza”. disputeNote jest zgodny z §4 (oba punkty są w refs, formuła o kluczu, ok. 340 znaków). Nieobowiązkowo: dodać 4.5.7.5.1.1 i usunąć przecinek przed „oraz instrukcje”, bo bez niego czyta się „części zezwoleń i instrukcji dotyczące bezpieczeństwa”, jak w oryginale ICAO.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "a806988cff8df600",
+  "verdict": "DISPUTED"
+ },
+ "PL090-0015#d9d0cfa7": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #afc3e779, różnią się tylko kropki. Rekord dziedziczy spór.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "486bf27144cc968f",
+  "verdict": "PASS"
+ },
+ "PL090-0016#131e866a": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "0752eafb0bbd18a8",
+  "verdict": "PASS"
+ },
+ "PL090-0016#c5643e10": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "27d433ddc4bcbc4c",
+  "verdict": "PASS"
+ },
+ "PL090-0017#41b50fd5": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "024a16037b40f0ea",
+  "verdict": "PASS"
+ },
+ "PL090-0017#d11c1ef6": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "1d13ac3835c512fc",
+  "verdict": "PASS"
+ },
+ "PL090-0018#33c054ab": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "fcdfbea8b1de4939",
+  "verdict": "PASS"
+ },
+ "PL090-0018#f75f6db8": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "01ce49fbe1444793",
+  "verdict": "PASS"
+ },
+ "PL090-0022#78592087": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "3831b5e736358698",
+  "verdict": "PASS"
+ },
+ "PL090-0044#45f3ebd5": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "b867d97d79d68b52",
+  "verdict": "PASS"
+ },
+ "PL090-0044#c6d7af97": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "b867d97d79d68b52",
+  "verdict": "PASS"
+ },
+ "PL090-0045#433733a8": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "9a83088e04299018",
+  "verdict": "PASS"
+ },
+ "PL090-0045#4ed1d5b5": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "1796b82a4beb3244",
+  "verdict": "PASS"
+ },
+ "PL090-0046#d480ad09": {
+  "date": "2026-11-27",
+  "note": "Dodatek 3 pkt 2.5.3.2.1 Doc 4444 to objaśnienie przykładowej depeszy SPL, a nie przepis. Dosłownie nazywa jednak 121,5 MHz „międzynarodową częstotliwością niebezpieczeństwa”, a normatywne pkt 5.2.2.1.3 i 5.3.1.5 Zał. 10 potwierdzają rolę tej częstotliwości. Jako oparcie faktu nazewniczego jest to dopuszczalne. Nieobowiązkowo: zamiast „Zgodnie z dodatkiem 3 … jest” napisać „PANS-ATM (dodatek 3 pkt 2.5.3.2.1) nazywa 121,5 MHz…”. Można też dodać Zał. 10 pkt 5.3.2.1.1, Uwaga 1 a) („nasłuch na częstotliwości niebezpieczeństwa”), ale ekstraktor wrzucił tę Uwagę do kotwicy „5.3.2.1.1 lit. b”, a „lit. c” tej kotwicy to już c) Uwagi.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "20f2af5efe2537d8",
+  "verdict": "PASS"
+ },
+ "PL090-0047#168fd7a1": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "86e562f105c58113",
+  "verdict": "PASS"
+ },
+ "PL090-0047#31aa5bdc": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "c2c886d0c000733f",
+  "verdict": "PASS"
+ },
+ "PL090-0048#4f414e81": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "4ff55ddfc767bfb1",
+  "verdict": "PASS"
+ },
+ "PL090-0048#9a4f0ff3": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "0c78eee8a576aee9",
+  "verdict": "PASS"
+ },
+ "PL090-0049#6b9f5dec": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "bda8a5099f8b8a62",
+  "verdict": "PASS"
+ },
+ "PL090-0049#7a9feedb": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "e9184869ce4bdf37",
+  "verdict": "PASS"
+ },
+ "PL090-0050#02d2ac08": {
+  "date": "2026-11-27",
+  "note": "Definicja w pkt 1.7 wspiera klucz, a różnicę między „siecią radiotelefoniczną” a „organem ATS” uczciwie zaznaczono w nawiasie. Nieobowiązkowo: zamiast zdania o częstotliwości zapasowej dać pułapkę (123,450 MHz to Interpilot, 121,5 MHz to częstotliwość niebezpieczeństwa) z refs.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "361a22e20b27dd30",
+  "verdict": "PASS"
+ },
+ "PL090-0050#311be382": {
+  "date": "2026-11-27",
+  "note": "Wariant rawMixed (PL+EN), poprawna odpowiedź ta sama co w #02d2ac08.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "abead72af6df18c6",
+  "verdict": "PASS"
+ },
+ "PL090-0051#0164a0ff": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "816777fe7c24e636",
+  "verdict": "PASS"
+ },
+ "PL090-0051#1e24a6d2": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "431c88f008f08668",
+  "verdict": "PASS"
+ },
+ "PL090-0052#f8fdac19": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.2.1.7.3.2.6 (123,45 MHz) i 5.1.8.8 dosłownie wspierają klucz, przeliczenie na 123,450 jest poprawne. Nieobowiązkowo: według definicji w pkt 1.3 Interpilot służy głównie lotom poza zasięgiem naziemnych stacji VHF.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "7c0f904e9d4e4ed0",
+  "verdict": "PASS"
+ },
+ "PL090-0053#3d1ff8ff": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "fc387c80e24fac94",
+  "verdict": "PASS"
+ },
+ "PL090-0054#014a8d7b": {
+  "date": "2026-11-27",
+  "note": "Klucz „8,33/25 kHz” wynika z przytoczonych przepisów. AUR.COM.3005 1) wymaga funkcji 8,33 kHz i możliwości dostrajania do kanałów 25 kHz, a ten wymóg ma sens tylko wtedy, gdy w tej przestrzeni działają kanały obu rodzajów. AUR.COM.3001 zawęża zakres do jednolitej europejskiej przestrzeni powietrznej (region EUR ICAO, pasmo 117,975–137 MHz), a art. 6 rozciąga go na wszystkie państwa członkowskie, więc i na Polskę. disputeNote nie jest potrzebny, bo żaden przepis nie przeczy kluczowi, a dystraktory (25/83,3, 50/100, 25/50) nie są obronne. Cytaty są dosłowne (linie 85, 83 i 49 korpusu), loc istnieją i są najwęższe (AUR.COM.3005 nie ma podkotwic). Tekst ma 2 zdania, ok. 575 znaków, a „r.” nie rwie zdania. Nieobowiązkowo: wniosek „czyli 8,33/25 kHz” zapisać wprost jako wniosek („wymóg obsługi obu rodzajów kanałów oznacza, że w tej przestrzeni, także w Polsce, stosuje się kanały 8,33 i 25 kHz”). Zamiast „AUR.COM.3005 pkt 1” lepiej napisać „pkt 1 AUR.COM.3005”, bo w akcie jest „1)”.",
+  "portion": "P01",
+  "round": 3,
+  "textSha": "6dd87775e77f505b",
+  "verdict": "PASS"
+ },
+ "PL090-0054#c0571f4d": {
+  "date": "2026-11-27",
+  "note": "Wariant rawMixed (PL+EN) tego samego pytania, z identycznymi a_pl i tą samą poprawną odpowiedzią „8,33/25 kHz”. Oryginał jest pełnym draftem.",
+  "portion": "P01",
+  "round": 3,
+  "textSha": "d4e5b36de7f364a3",
+  "verdict": "PASS"
+ },
+ "PL090-0055#caf0edeb": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "014313dced3bf816",
+  "verdict": "PASS"
+ },
+ "PL090-0056#2fc29c57": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d64a88361cfb97fc",
+  "verdict": "PASS"
+ },
+ "PL090-0056#88d211ba": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "81f0c64e6c337d49",
+  "verdict": "PASS"
+ },
+ "PL090-0057#6c0e19ba": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "78de8415d17806a4",
+  "verdict": "PASS"
+ },
+ "PL090-0057#f01e9676": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "221d0d6bb6d52727",
+  "verdict": "PASS"
+ },
+ "PL090-0058#0d85c91a": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "2858c51d00cda81e",
+  "verdict": "PASS"
+ },
+ "PL090-0058#4f89fb74": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "3840ffb04f3bc050",
+  "verdict": "PASS"
+ },
+ "PL090-0059#f4d7b64d": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "c0143e45ca477ed9",
+  "verdict": "PASS"
+ },
+ "PL090-0061#35644867": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "070b5f33f4618260",
+  "verdict": "PASS"
+ },
+ "PL090-0061#85f6ace1": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "ac41fed3c100ea27",
+  "verdict": "PASS"
+ },
+ "PL090-0062#b7c02408": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "310a647da8342f7a",
+  "verdict": "PASS"
+ },
+ "PL090-0063#76622ade": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "18e0cc4f24d97dd0",
+  "verdict": "PASS"
+ },
+ "PL090-0064#04a496a3": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "fda6927d00f1bc17",
+  "verdict": "PASS"
+ },
+ "PL090-0065#072af39d": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "314b254f0a9f5187",
+  "verdict": "PASS"
+ },
+ "PL090-0065#20ab70d0": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "708185d3d7ca09ee",
+  "verdict": "PASS"
+ },
+ "PL090-0066#19eebf4a": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "6c5d38fc2623b281",
+  "verdict": "PASS"
+ },
+ "PL090-0066#b96e1c33": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f6bbf27a9910fa8f",
+  "verdict": "PASS"
+ },
+ "PL090-0069#a54ff98e": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P01u",
+  "round": 1,
+  "textSha": "c8b7636723b1d7e5",
+  "verdict": "PASS"
+ },
+ "PL090-0070#8f4c3b92": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "eb19f8bf58a4e1e6",
+  "verdict": "PASS"
+ },
+ "PL090-0070#a947731b": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "579b6778a5d32dd9",
+  "verdict": "PASS"
+ },
+ "PL090-0071#c12767df": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f7d80dcd299f86ae",
+  "verdict": "PASS"
+ },
+ "PL090-0072#1860917f": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "3a2c41636b68cd63",
+  "verdict": "PASS"
+ },
+ "PL090-0073#210712a7": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "cfa6ad78be540555",
+  "verdict": "PASS"
+ },
+ "PL090-0073#76fbf254": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "736433dfdc988f25",
+  "verdict": "PASS"
+ },
+ "PL090-0074#e8685c2d": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "04ff2dc76613b0d8",
+  "verdict": "PASS"
+ },
+ "PL090-0075#8298efe9": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "aba835420ca9e0ba",
+  "verdict": "PASS"
+ },
+ "PL090-0075#cf00eb68": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "953cc1b3e470675e",
+  "verdict": "PASS"
+ },
+ "PL090-0076#a6b32238": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d52a5b943c45a83d",
+  "verdict": "PASS"
+ },
+ "PL090-0077#7449ef1e": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "33fe22e8e8f7b63d",
+  "verdict": "PASS"
+ },
+ "PL090-0077#c0a68876": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "f2ec786f3be3cb8a",
+  "verdict": "PASS"
+ }
+}

@@ -1,0 +1,27 @@
+[
+{
+"key": "PL040-0137#162373a1",
+"verdict": "PASS",
+"note": "Poprawka z r1 wprowadzona; cytaty dosłowne."
+},
+{
+"key": "PL040-0111#0cf2fa2c",
+"verdict": "DISPUTED",
+"note": "disputeNote zasadny wg §4: źródło mówi tylko „probably more common during ascent”."
+},
+{
+"key": "PL040-0113#22e279f5",
+"verdict": "PASS",
+"note": "sameAs zasadny."
+},
+{
+"key": "PL040-0284#06a63ee8",
+"verdict": "PASS",
+"note": "Cytaty dosłowne (FM 4-25.11 Chapter 4)."
+},
+{
+"key": "PL040-0194#be25fdc6",
+"verdict": "PASS",
+"note": "Cytaty dosłowne (FM 4-25.11 Chapter 2); zastrzeżenie uczciwe."
+}
+]

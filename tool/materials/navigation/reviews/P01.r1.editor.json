@@ -1,0 +1,192 @@
+[
+ {
+  "key": "PL060-0007#56df7bd3",
+  "verdict": "FIX",
+  "note": "Zdanie 2 podaje bezwarunkowo, że igła wskazuje biegun magnetyczny, a cytat jest warunkowy („If the Earth were uniformly magnetized…”): usunąć to zdanie albo przenieść do Chapter 8 z cytatem „which the magnetic compass points is not collocated with”."
+ },
+ {
+  "key": "PL060-0026#482a1dba",
+  "verdict": "FIX",
+  "note": "Wszystkie refs mają loc „rozdział 1”; najwęższa kotwica to „1.1” (uwaga 1 do definicji poziomu lotu) — zmienić loc i tekst („pkt 1.1 Załącznika 4”). Ten sam loc ma PL060-0002."
+ },
+ {
+  "key": "PL060-0032#747226d2",
+  "verdict": "FIX",
+  "note": "Kąt z pytania nie jest „odpowiedzią ULC” — napisać: „Kąt opisany w pytaniu to więc szerokość geograficzna, jak w kluczu ULC”."
+ },
+ {
+  "key": "PL060-0035#262c4858",
+  "verdict": "FIX",
+  "note": "Usunąć/zastąpić zdanie „Pułapka: poprawka na wiatr (WCA)…” (sprzeczne z poprzednim); terminologia: „nakazana linia drogi (course)”, nie „kurs zadany”; opcjonalnie definicja z linii 21396."
+ },
+ {
+  "key": "PL060-0035#4dade30d",
+  "verdict": "FIX",
+  "note": "Terminologia: „nakazana linia drogi (course)” zamiast „kurs zadany”; opcjonalnie cytat „Drift angle—angle between heading and track.”"
+ },
+ {
+  "key": "PL060-0103#a6d89d01",
+  "verdict": "FIX",
+  "note": "„general aviation-type aircraft” = „statki powietrzne lotnictwa ogólnego”; „słownikiem (Appendix C)” → „słowniczkiem (Glossary)” (Appendix C to Airport Signs and Markings); loc Appendix C zostaje."
+ },
+ {
+  "key": "PL060-0103#eba6d047",
+  "verdict": "FIX",
+  "note": "Te same poprawki co a6d89d01 (lub sameAs)."
+ },
+ {
+  "key": "PL060-0109#f46be02a",
+  "verdict": "FIX",
+  "note": "„słownikiem (Appendix C)” → „słowniczkiem (Glossary)”; część klucza „zliczania zmian położenia” bez oparcia — dodać cytat ok. l. 26859–26860 („keep the position updated. An INS does not require any inputs”)."
+ },
+ {
+  "key": "PL060-0112#a3fc420e",
+  "verdict": "FIX",
+  "note": "Cytat 3.7.3.1.1.9 nie potwierdza klucza w całości; dodać ref do Załącznika B pkt 3.1.1.4 „CZAS” (skala czasu GPS w 1 μs UTC (mod 1 s) po korekcji sekund przestępnych; dane łączące czas GPS z UTC) i oprzeć na nim zdanie; ustalić poprawny loc (w anchors brak jawnego „dodatek B 3.1.1.4”) lub zgłosić brak."
+ },
+ {
+  "key": "PL060-0005#31d9e248",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0003#1ac4dc39",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0003#a1bb2766",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0003#daf8b519",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0004#3c51efab",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0016#073661eb",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0013#3bbf180e",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0058#23a76ac3",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0030#1fdb66f3",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0117#16143690",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0125#ab6db243",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0127#55ab87d1",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0006#d202423a",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0040#3eee3d70",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0040#79856184",
+  "verdict": "PASS",
+  "note": "Editor: cytaty dosłowne, klucz potwierdzony."
+ },
+ {
+  "key": "PL060-0005#ebd00f38",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0007#97db2f4a",
+  "verdict": "FIX",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0007#c4a138c3",
+  "verdict": "FIX",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0004#8b84ef82",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0004#b35ef325",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0016#c2fba382",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0013#a7d27d06",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0026#8f3ab769",
+  "verdict": "FIX",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0026#af6d44aa",
+  "verdict": "FIX",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0058#f86713a0",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0030#55ed5fa7",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0030#adad19e6",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0035#9afe3900",
+  "verdict": "FIX",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL060-0125#dadbdacc",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ }
+]

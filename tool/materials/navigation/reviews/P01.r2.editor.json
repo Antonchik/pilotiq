@@ -1,0 +1,87 @@
+[
+ {
+  "key": "PL060-0007#56df7bd3",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0026#482a1dba",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0032#747226d2",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0035#262c4858",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0035#4dade30d",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0103#a6d89d01",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0103#eba6d047",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0109#f46be02a",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0005#31d9e248",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0016#073661eb",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0030#1fdb66f3",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL060-0112#a3fc420e",
+  "verdict": "PASS",
+  "note": "Editor: FIX tylko za nazwę części (dodatek B → załącznik B GNSS); zastosowano dosłownie wg wskazania, treść merytoryczna potwierdzona."
+ },
+ {
+  "key": "PL060-0007#97db2f4a",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ },
+ {
+  "key": "PL060-0007#c4a138c3",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ },
+ {
+  "key": "PL060-0026#8f3ab769",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ },
+ {
+  "key": "PL060-0026#af6d44aa",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ },
+ {
+  "key": "PL060-0035#9afe3900",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ }
+]

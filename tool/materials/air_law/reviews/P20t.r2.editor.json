@@ -1,0 +1,17 @@
+[
+{
+"key": "AL12-1",
+"verdict": "PASS",
+"note": "Runda 2: poprawki wprowadzone, zgodne z tabelą AP1-1 i SERA.14083; 80–200 słów."
+},
+{
+"key": "PL010-0153#d39df1ba",
+"verdict": "PASS",
+"note": "Runda 2: pułapka zgodna z SERA.5005(c)(5); nowy ref dosłowny."
+},
+{
+"key": "PL010-0524#ae7ee2fc",
+"verdict": "DISPUTED",
+"note": "Spór nadal zasadny; formuła o kluczu obecna."
+}
+]

@@ -1,0 +1,33 @@
+Pilotiq pomaga przygotować się do teoretycznego egzaminu Urzędu Lotnictwa Cywilnego (ULC) na licencje PPL(A), PPL(H), SPL i BPL.
+
+CO ZNAJDZIESZ W APLIKACJI
+• Pytania ze wszystkich przedmiotów egzaminu, osobno dla każdej licencji.
+• Naukę z natychmiastową informacją zwrotną, zakładki i statystyki pokrycia oraz poprawności.
+• Symulacje egzaminu dla każdego przedmiotu, z historią podejść.
+• Datę egzaminu, dzienny cel, serię dni nauki i przypomnienia.
+• Polski i angielski interfejs; pytania w języku polskim, dla PPL(A) i PPL(H) z angielskim podglądem.
+• Pytania działają bez internetu.
+
+PREMIUM
+• Nauka bez dziennego limitu odpowiedzi.
+• Nielimitowane symulacje egzaminu z analizą wyników według tematów.
+• „Moje błędy”: ćwiczenie pytań, w których popełniono błąd.
+• Powtórki w odstępach dla pytań do powtórzenia.
+• Szczegółowa gotowość z każdego przedmiotu.
+• Objaśnienia do pytań ze wszystkich dziewięciu przedmiotów (po polsku), z odwołaniami do źródeł, oraz konspekty z prawa lotniczego i meteorologii. W darmowej wersji dostępna jest próbka.
+• Objaśnienia są uzupełniane w kolejnych wersjach.
+
+PLANY
+• Na zawsze: jednorazowa płatność, bez odnawiania.
+• 3 miesiące: subskrypcja z 3-dniowym okresem próbnym.
+• 1 miesiąc: subskrypcja.
+Subskrypcje odnawiają się automatycznie na ten sam okres w pokazanej cenie, dopóki ich nie anulujesz w ustawieniach konta w sklepie, co najmniej 24 godziny przed końcem bieżącego okresu. Okres próbny zamienia się w płatną subskrypcję, jeśli nie anulujesz jej przed jego końcem.
+
+WAŻNE
+• Aplikacja jest niezależna i nie jest powiązana z ULC ani z EASA, ani nie jest ich produktem.
+• Pytania pochodzą z publicznie dostępnych „Przykładowych pytań egzaminacyjnych” ULC (stan strony z 01.08.2024). Na egzaminie liczy się aktualny bank pytań ULC i obowiązujące przepisy.
+• Ocena gotowości jest orientacyjna i nie gwarantuje wyniku egzaminu.
+• Materiały nie zastępują szkolenia w ATO/DTO ani aktualnych przepisów.
+
+Regulamin: https://anton.antonchik.com/terms/pilotiq/
+Polityka prywatności: https://anton.antonchik.com/privacy/pilotiq/

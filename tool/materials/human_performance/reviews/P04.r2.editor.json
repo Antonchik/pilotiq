@@ -1,0 +1,42 @@
+[
+ {
+  "key": "PL040-0067#3a650085",
+  "verdict": "PASS",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora)."
+ },
+ {
+  "key": "PL040-0048#8383d509",
+  "verdict": "PASS",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora)."
+ },
+ {
+  "key": "PL040-0049#4b8a1769",
+  "verdict": "PASS",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora)."
+ },
+ {
+  "key": "PL040-0050#7246d925",
+  "verdict": "PASS",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora)."
+ },
+ {
+  "key": "PL040-0051#ffb5bb90",
+  "verdict": "PASS",
+  "note": "Editor runda 2 (0049: cytat CAMI skrócony do jednej kolumny, 0050: dodany ref art. 12 — wg wskazań editora)."
+ },
+ {
+  "key": "PL040-0049#83faabca",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL040-0050#8391e65f",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL040-0051#41ce523d",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

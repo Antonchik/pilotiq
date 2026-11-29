@@ -1,0 +1,32 @@
+[
+{
+"key": "PL060-0055#3e05cbdd",
+"verdict": "PASS",
+"note": "runda: poprawki przyjęte"
+},
+{
+"key": "PL060-0120#24391971",
+"verdict": "PASS",
+"note": "runda: poprawki przyjęte"
+},
+{
+"key": "PL060-0120#9deb0714",
+"verdict": "PASS",
+"note": "runda: poprawki przyjęte"
+},
+{
+"key": "PL060-0133#0d559e4a",
+"verdict": "PASS",
+"note": "runda: poprawki przyjęte"
+},
+{
+"key": "PL060-0055#7cc50bf9",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL060-0055#da9f5560",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+}
+]

@@ -1,0 +1,690 @@
+{
+ "PL030-0001#269f7980": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "d6dbb29dfd114c1d",
+  "verdict": "PASS"
+ },
+ "PL030-0001#79078e82": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "306d304277ca65ab",
+  "verdict": "PASS"
+ },
+ "PL030-0002#728c82a9": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne: Chapter 8 (linie 10898, 10900, 10917) i Chapter 4 (linie 4170, 4178). Źródło potwierdza klucz: każdy gradient inny niż standardowy to warunki niestandardowe. Opcjonalnie: dopisek „(jednostki amerykańskie)” stoi przy „2 °C na 1000 stóp”, a amerykańska jest tylko stopa; napisać „na 1000 stóp (stopy to jednostka amerykańska)”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "78108b8cbb968628",
+  "verdict": "PASS"
+ },
+ "PL030-0003#3217b1fd": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne i leżą w Chapter 2 (linie 427–428 korpusu). Rachunek się zgadza: 55 × 2,3 = 126,5, 55 / 2,3 ≈ 23,9, 2,3 / 55 ≈ 0,0418. Opcjonalnie: zamiast „to układ SI” lepiej napisać „to jednostki metryczne”, bo kg·m nie jest jednostką momentu w SI (w SI to N·m).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "25622a7b75e6dc25",
+  "verdict": "PASS"
+ },
+ "PL030-0003#33fef7cd": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "023483c30593a746",
+  "verdict": "PASS"
+ },
+ "PL030-0004#526b28f8": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne: Chapter 5 (linie 7179–7180) i Chapter 10 (linie 13288–13289). Źródło wprost potwierdza klucz („reduces the capability to recover from stalls and spins”). Opcjonalnie: „szczególnie ważne w korkociągu” zamienić na „szczególnie ważne przy wyprowadzaniu z korkociągu”, bo źródło mówi „important in spin recovery”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f3864aee5adeeab6",
+  "verdict": "PASS"
+ },
+ "PL030-0006#e0346e49": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne: Chapter 5 (linia 7243) i Chapter 10 (linie 13250, 13276, 13290). „decreased … longitudinal stability” i „very light control forces” potwierdzają obie części klucza. Opcjonalnie: „To odpowiada odpowiedzi ULC” brzmi niezręcznie, lepiej „Odpowiada to kluczowi ULC”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "389b844cfae473d8",
+  "verdict": "PASS"
+ },
+ "PL030-0008#94a1b66c": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "4ea026a7c79aa885",
+  "verdict": "PASS"
+ },
+ "PL030-0008#b44c2f64": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "30d7dea3cfd60972",
+  "verdict": "PASS"
+ },
+ "PL030-0009#81bddb1c": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "ada44bd05634b5aa",
+  "verdict": "PASS"
+ },
+ "PL030-0010#0ad9f8fe": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "6950db90b65513be",
+  "verdict": "PASS"
+ },
+ "PL030-0010#e6bc1e06": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "bb08f9d6960c85ce",
+  "verdict": "PASS"
+ },
+ "PL030-0011#1bac10fe": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "a66c82720bc4ba65",
+  "verdict": "PASS"
+ },
+ "PL030-0011#5c9f11cd": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "95f903940e72b51e",
+  "verdict": "PASS"
+ },
+ "PL030-0012#090f47e9": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "04a1354ad5a48ddf",
+  "verdict": "PASS"
+ },
+ "PL030-0012#591c8f4c": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "653406d241619e5d",
+  "verdict": "PASS"
+ },
+ "PL030-0014#136356a0": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "49e2ccbd612a7912",
+  "verdict": "PASS"
+ },
+ "PL030-0015#10f19159": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "3ef512ff3b3d9e99",
+  "verdict": "PASS"
+ },
+ "PL030-0018#68683c98": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne i leżą w Chapter 3 (linie 1439–1440, wzór percent MAC). Rachunek się zgadza: (2,4 − 1,9) × 100 / 1,5 = 33,3 ≈ 33, czyli klucz ULC. Tekst uczciwie mówi o calach w przykładzie z podręcznika.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "026a146e6cc06883",
+  "verdict": "PASS"
+ },
+ "PL030-0019#5b84bf10": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "892d08b8a2c7a9fa",
+  "verdict": "PASS"
+ },
+ "PL030-0020#8ae9b9e4": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "951881dc397620f4",
+  "verdict": "PASS"
+ },
+ "PL030-0021#abb94929": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "0650dc644fe8dbdb",
+  "verdict": "PASS"
+ },
+ "PL030-0022#b22b77af": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "3e4c7c0acf4547a9",
+  "verdict": "PASS"
+ },
+ "PL030-0023#503d6738": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "30574c746c2adb3c",
+  "verdict": "PASS"
+ },
+ "PL030-0025#5261d23f": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "5864287fec0b8d2f",
+  "verdict": "PASS"
+ },
+ "PL030-0027#b90495f1": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "53048a9ea93768b4",
+  "verdict": "PASS"
+ },
+ "PL030-0028#7d6957c2": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "179207a8c71eea58",
+  "verdict": "PASS"
+ },
+ "PL030-0034#d3d6b86f": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "21e9c7b407ec6aa5",
+  "verdict": "PASS"
+ },
+ "PL030-0035#c629dea9": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "7eb7d91ce05fbe70",
+  "verdict": "PASS"
+ },
+ "PL030-0038#a77aaec2": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "58597538b8c54d0f",
+  "verdict": "PASS"
+ },
+ "PL030-0041#877a0a64": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "8962d51eaf9a346d",
+  "verdict": "PASS"
+ },
+ "PL030-0042#c71e304b": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "dab51338c6c6190c",
+  "verdict": "PASS"
+ },
+ "PL030-0045#9e1c4ed7": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "7f5d9eb8ad6bcdd0",
+  "verdict": "PASS"
+ },
+ "PL030-0046#816dd54d": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "c74ebb8e9f66d974",
+  "verdict": "PASS"
+ },
+ "PL030-0048#38c446c5": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "44812a943978af2d",
+  "verdict": "PASS"
+ },
+ "PL030-0049#f38af90a": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "cf0bf2b086cf3582",
+  "verdict": "PASS"
+ },
+ "PL030-0050#84723f9e": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "be7bebf2db2c99c5",
+  "verdict": "PASS"
+ },
+ "PL030-0055#88642899": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "5ce23a8088f7f062",
+  "verdict": "PASS"
+ },
+ "PL030-0057#b9f6cb58": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "5d87e270bc486b08",
+  "verdict": "PASS"
+ },
+ "PL030-0059#e9458e59": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "01dbe60a7938ca37",
+  "verdict": "PASS"
+ },
+ "PL030-0060#5b73cf4b": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne i leżą w Chapter 11 (linie 15633, 15649). Rachunek się zgadza: kąt 70° z prawej, 22 cos 70° = 7,52 ≈ 8 kt czołowej, 22 sin 70° = 20,67 ≈ 21 kt z prawej, czyli klucz ULC. Zastrzeżenie, że trygonometria to rachunek własny, jest na miejscu.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "698218626df788ab",
+  "verdict": "PASS"
+ },
+ "PL030-0061#b9176557": {
+  "date": "2026-11-28",
+  "note": "Cytaty są dosłowne i leżą w Chapter 11 (linie 15633, 15649). Rachunek się zgadza: kąt 120° z lewej, 13 cos 120° = −6,5, czyli 6,5 kt w ogon zaokrąglone do 7, i 13 sin 120° = 11,26 ≈ 11 kt z lewej, czyli klucz ULC. Tekst ma ok. 510 znaków i 3 zdania.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "415f9be22c91d94e",
+  "verdict": "PASS"
+ },
+ "PL030-0062#8d903384": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "5feeb38eb82e234b",
+  "verdict": "PASS"
+ },
+ "PL030-0063#18a91376": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "99b044bbf49f7125",
+  "verdict": "PASS"
+ },
+ "PL030-0064#a06c3447": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "1dcf3915a2cbf6e6",
+  "verdict": "PASS"
+ },
+ "PL030-0065#e6dd664f": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "ab3ad75ce0d9f8dc",
+  "verdict": "PASS"
+ },
+ "PL030-0066#8f4aa908": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "067a50be375c1aee",
+  "verdict": "PASS"
+ },
+ "PL030-0072#18ef9a43": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "4cda13d8afd18d50",
+  "verdict": "PASS"
+ },
+ "PL030-0078#79220f67": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "05d3a9eeed6eb63c",
+  "verdict": "PASS"
+ },
+ "PL030-0079#6252fbcb": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "1f2e1ae51e3d0dc4",
+  "verdict": "PASS"
+ },
+ "PL030-0079#d06821f7": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "94623eec9dcfeec6",
+  "verdict": "PASS"
+ },
+ "PL030-0080#821aa72a": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "2f0720db9257721a",
+  "verdict": "PASS"
+ },
+ "PL030-0085#920ccd70": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f43e9375dab7e2a5",
+  "verdict": "PASS"
+ },
+ "PL030-0085#940a3703": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "d57fcec12b6f4847",
+  "verdict": "PASS"
+ },
+ "PL030-0086#7978b1b8": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "56d58e8b00391baf",
+  "verdict": "PASS"
+ },
+ "PL030-0086#e3b68db0": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "901bb2b389f3ceb0",
+  "verdict": "PASS"
+ },
+ "PL030-0087#34db1800": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "8e12f0bfac438cd1",
+  "verdict": "PASS"
+ },
+ "PL030-0088#919cdacb": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "6ff4a1dd062db3b7",
+  "verdict": "PASS"
+ },
+ "PL030-0089#34f6341e": {
+  "date": "2026-11-28",
+  "note": "Spór zasadny: pozytywne nachylenie wg Ch11 wydłuża rozbieg; klucz opiera się na „z góry”.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "d92b6cf39bfce198",
+  "verdict": "DISPUTED"
+ },
+ "PL030-0090#38431df8": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "38057ea952c0bb20",
+  "verdict": "PASS"
+ },
+ "PL030-0091#b165391e": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne w Chapter 6 (3C) i Chapter 11 (25C); zastrzeżenie uczciwe; klucz rozpoznawalny.",
+  "portion": "P05b",
+  "round": 1,
+  "textSha": "1cb7b79ec85c925b",
+  "verdict": "PASS"
+ },
+ "PL030-0094#e05d470d": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "fd61a6bfc9631d05",
+  "verdict": "PASS"
+ },
+ "PL030-0095#6998f721": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "6481dca633371357",
+  "verdict": "PASS"
+ },
+ "PL030-0096#1017cfb9": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "1c860914550a1c9e",
+  "verdict": "PASS"
+ },
+ "PL030-0107#034c23c4": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne (3C Ch12, Ch14). Zastrzeżenie o braku danych o rozbiegu jest uczciwe.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "49fa5eb4d4421f24",
+  "verdict": "PASS"
+ },
+ "PL030-0110#5f5fa384": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "31e27fb839984742",
+  "verdict": "PASS"
+ },
+ "PL030-0111#bef7d61b": {
+  "date": "2026-11-28",
+  "note": "Trzy cytaty dosłowne w FAA-H-8083-1 Chapter 3. Obliczenie 10 000 / 11 000 = 0,909 ≈ 0,91 m poprawne; zastrzeżenie o rachunku własnym uczciwe.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "86bf7f6cbf14fb9c",
+  "verdict": "PASS"
+ },
+ "PL030-0120#e88c1868": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne w 15B Chapter 4. Pułapka dla odpowiedzi 2 zgodna ze źródłem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "62f7efece0318c9a",
+  "verdict": "PASS"
+ },
+ "PL030-0222#abb94929": {
+  "date": "2026-11-28",
+  "note": "sameAs: ten sam fp co PL030-0021#abb94929, oryginał ma PASS.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "2e65a1527a1205a7",
+  "verdict": "PASS"
+ },
+ "PL030-0223#8ae9b9e4": {
+  "date": "2026-11-28",
+  "note": "sameAs: ten sam fp co PL030-0020#8ae9b9e4, oryginał ma PASS.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "10b3935d8bf8745e",
+  "verdict": "PASS"
+ },
+ "PL030-0224#1f2a3ca4": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "8e12f0bfac438cd1",
+  "verdict": "PASS"
+ },
+ "PL030-0227#f72d741d": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "7e4fd85b1e97d98d",
+  "verdict": "PASS"
+ },
+ "PL030-0228#ff348052": {
+  "date": "2026-11-28",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f71d57885ea513c4",
+  "verdict": "PASS"
+ },
+ "PL030-0232#ff0ee6cd": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "a8ea9193738d3a8b",
+  "verdict": "PASS"
+ },
+ "PL030-0239#7486805b": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "8df136361e2c31fe",
+  "verdict": "PASS"
+ },
+ "PL030-0241#294c1afa": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "c28a270bccaa7dc1",
+  "verdict": "PASS"
+ },
+ "PL030-0242#4e7673a7": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "a0866e346bd8f5cc",
+  "verdict": "PASS"
+ },
+ "PL030-0243#e9312baf": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "7e47885d801fbf54",
+  "verdict": "DISPUTED"
+ },
+ "PL030-0244#c228cc4d": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "f3b077911d43af82",
+  "verdict": "PASS"
+ },
+ "PL030-0245#18d7a885": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "8e87f1aeddd84850",
+  "verdict": "PASS"
+ },
+ "PL030-0246#e424aeaf": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "37f0ef879b96cc86",
+  "verdict": "PASS"
+ },
+ "PL030-0247#7eea6e1a": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "0201442438afd9e9",
+  "verdict": "PASS"
+ },
+ "PL030-0250#ae3cd1a7": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "65bc8608e37228d2",
+  "verdict": "PASS"
+ },
+ "PL030-0252#f97899ea": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P04",
+  "round": 2,
+  "textSha": "c569a913fc69a510",
+  "verdict": "PASS"
+ },
+ "PL030-0254#05a55da8": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "4fa97ac677d96ae5",
+  "verdict": "PASS"
+ },
+ "PL030-0256#d7a54516": {
+  "date": "2026-11-28",
+  "note": "runda 3: poprawki przyjęte",
+  "portion": "P04",
+  "round": 3,
+  "textSha": "645f55d6067b0050",
+  "verdict": "PASS"
+ }
+}

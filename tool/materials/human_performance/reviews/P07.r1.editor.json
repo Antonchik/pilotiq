@@ -1,0 +1,92 @@
+[
+{
+"key": "PL040-0127#45962bda",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0127#f2f9580c",
+"verdict": "PASS",
+"note": "sameAs zasadny."
+},
+{
+"key": "PL040-0130#3d2301ae",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0137#162373a1",
+"verdict": "FIX",
+"note": "Spójnik „bo udział procentowy tlenu jest stały” odwraca sens źródła: ciśnienie parcjalne spada MIMO stałego udziału procentowego. Zamienić na „choć/mimo że”."
+},
+{
+"key": "PL040-0130#0bfcc41d",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0191#e63dcd25",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0199#b14a5ac5",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0156#3c81f1eb",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0156#ef9fcd50",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0157#30d8b72b",
+"verdict": "PASS",
+"note": "sameAs zasadny."
+},
+{
+"key": "PL040-0131#1f39a492",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0132#e2779f1d",
+"verdict": "PASS",
+"note": "sameAs zasadny."
+},
+{
+"key": "PL040-0275#6248382a",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0111#0cf2fa2c",
+"verdict": "FIX",
+"note": "Klucz: „pod plombą i występuje przy wznoszeniu”; pierwsze zdanie podaje tylko pęcherzyk pod plombą — powiązać klucz z wznoszeniem. Źródło mówi „probably more common during ascent than descent”, nie wyklucza odpowiedzi C; rozważyć disputeNote wg §4."
+},
+{
+"key": "PL040-0111#58f909e6",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0113#f89873b0",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0118#98023747",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL040-0302#418ce3cd",
+"verdict": "DISPUTED",
+"note": "Cytaty dosłowne; disputeNote zasadny: broszura podaje 8 h minimum, 24 h jako zalecenie."
+}
+]

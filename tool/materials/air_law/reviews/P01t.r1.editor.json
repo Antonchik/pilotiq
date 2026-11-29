@@ -1,0 +1,102 @@
+[
+{
+"key": "PL010-0438#02c3f09c",
+"verdict": "DISPUTED",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "PL010-0439#b05b7b8e",
+"verdict": "PASS",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "PL010-0440#89ac2b47",
+"verdict": "PASS",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "PL010-0441#b323e4a1",
+"verdict": "DISPUTED",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "PL010-0442#bcc6166e",
+"verdict": "FIX",
+"note": "Wartości z tabeli poprawne; disputeNote >400 znaków — skrócić (usunąć odsyłacz do konspektu i „rozporządzenia 923/2012”)."
+},
+{
+"key": "PL010-0443#37e90a68",
+"verdict": "FIX",
+"note": "Wartości z tabeli poprawne; disputeNote >400 znaków — skrócić (usunąć odsyłacz do konspektu i „rozporządzenia 923/2012”)."
+},
+{
+"key": "PL010-0444#85cd0b8b",
+"verdict": "FIX",
+"note": "Wartości z tabeli poprawne; disputeNote >400 znaków — skrócić (usunąć odsyłacz do konspektu i „rozporządzenia 923/2012”)."
+},
+{
+"key": "PL010-0445#6c38a9d5",
+"verdict": "DISPUTED",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "PL010-0446#b66d2091",
+"verdict": "FIX",
+"note": "Wartości z tabeli poprawne; disputeNote >400 znaków — skrócić (usunąć odsyłacz do konspektu i „rozporządzenia 923/2012”)."
+},
+{
+"key": "PL010-0447#b66d2091",
+"verdict": "PASS",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "PL010-0448#b66d2091",
+"verdict": "PASS",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "PL010-0449#4fd0f873",
+"verdict": "FIX",
+"note": "Wartości z tabeli poprawne; disputeNote >400 znaków — skrócić (usunąć odsyłacz do konspektu i „rozporządzenia 923/2012”)."
+},
+{
+"key": "PL010-0450#1698d78b",
+"verdict": "FIX",
+"note": "Wartości z tabeli poprawne; disputeNote >400 znaków — skrócić (usunąć odsyłacz do konspektu i „rozporządzenia 923/2012”)."
+},
+{
+"key": "PL010-0451#1698d78b",
+"verdict": "PASS",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "PL010-0452#fb09d002",
+"verdict": "FIX",
+"note": "Wartości z tabeli poprawne; disputeNote >400 znaków — skrócić (usunąć odsyłacz do konspektu i „rozporządzenia 923/2012”)."
+},
+{
+"key": "PL010-1337#bbcc07b5",
+"verdict": "DISPUTED",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "AL11-3",
+"verdict": "DISPUTED",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "AL11-5",
+"verdict": "PASS",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "AL11-6",
+"verdict": "DISPUTED",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+},
+{
+"key": "AL11-9",
+"verdict": "DISPUTED",
+"note": "Wartości z tabeli poprawne; bez uwag blokujących."
+}
+]

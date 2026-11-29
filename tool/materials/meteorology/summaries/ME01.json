@@ -1,0 +1,294 @@
+{
+  "topic": "ME01",
+  "sections": [
+    {
+      "id": "ME01-1",
+      "status": "verified",
+      "heading": "Warstwy atmosfery i troposfera",
+      "body": [
+        "Atmosfera to otoczka gazów i zawieszonych cząstek, utrzymywana przez grawitację Ziemi i coraz rzadsza z wysokością. Dzieli się na pięć warstw, a każda z nich kończy się pauzą, czyli granicą przejściową. Tropopauza to więc granica, a nie warstwa.",
+        "Troposfera to najniższa warstwa: zaczyna się przy powierzchni Ziemi i sięga do ok. 11 km (36 000 ft). Występuje w niej prawie cała pogoda, a temperatura maleje z wysokością od ok. 15 °C do –56,5 °C. Powyżej tropopauzy leży stratosfera, sięgająca do 50 km.",
+        "Wysokość troposfery zależy od szerokości geograficznej i pory roku: maleje od równika do biegunów, a latem jest większa niż zimą.",
+        "- nad równikiem: ok. 18–20 km;",
+        "- na szerokości 50° N i 50° S: 9 km;",
+        "- nad biegunami: 6 km.",
+        "Tropopauza leży na szczycie troposfery, więc jest najwyższa nad równikiem."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.1",
+          "quote": "1.1 Introduction. The Earth’s atmosphere is a cloud of gas and suspended solids extending"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.1",
+          "quote": "from the surface out many thousands of miles, becoming increasingly thinner with"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.1",
+          "quote": "distance, but always held by the Earth’s gravitational pull."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3",
+          "quote": "1.3 Vertical Structure. The Earth’s atmosphere is subdivided into five concentric layers"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3",
+          "quote": "chemical composition, movement, and density. Each of the five layers is topped"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3",
+          "quote": "by a pause, where the maximum changes in thermal characteristics, chemical"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "1.3.1 Troposphere. The troposphere begins at the Earth’s surface and extends up to about"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "11 kilometers (36,000 feet) high. This is where we live. As the gases in this layer"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "about 15 °C (59 °F) to -56.5 °C (-70 °F). Almost all weather occurs in this region."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "closely associated with latitude and season. It decreases from the Equator to the poles,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "and is higher during summer than in winter. At the Equator, it is around 18-20 kilometers"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "(11-12 miles) high, at 50° N and 50° S latitude, 9 kilometers (5.6 miles), and at the poles,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "6 kilometers (3.7 miles) high. The transition boundary between the troposphere and the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "layer above is called the tropopause. Both the tropopause and the troposphere are known"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.2",
+          "quote": "1.3.2 Stratosphere. The stratosphere extends from the tropopause up to 50 kilometers"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0057#1140e846",
+        "PL050-0057#fe69e25d",
+        "PL050-0104#1f524950",
+        "PL050-0104#23745a55",
+        "PL050-0107#5a566c33",
+        "PL050-0107#c4e01685"
+      ]
+    },
+    {
+      "id": "ME01-2",
+      "status": "verified",
+      "heading": "Atmosfera wzorcowa (ISA)",
+      "body": [
+        "Atmosfera wzorcowa (ISA) to hipotetyczny rozkład temperatury, ciśnienia i gęstości z wysokością, uznany w drodze umowy międzynarodowej za reprezentatywny dla atmosfery. Służy do wzorcowania wysokościomierzy ciśnieniowych i obliczeń osiągów statków powietrznych, bo rzeczywiste warunki ciągle się zmieniają, a potrzebny jest stały punkt odniesienia.",
+        "Wartości atmosfery wzorcowej:",
+        "- ciśnienie na poziomie morza: 1013,25 hPa (29,92 inHg);",
+        "- temperatura na poziomie morza: 15 °C;",
+        "- gradient temperatury w troposferze: 6,5 °C na 1000 m (3,57 °F na 1000 ft), czyli 0,65 °C na 100 m; temperatura maleje z wysokością;",
+        "- tropopauza: 11 000 m (36 089 ft), temperatura –56,5 °C.",
+        "Klucz ULC w pytaniu o gradient wilgotnoadiabatyczny w troposferze przyjmuje 0,65 °C na 100 m. Mieści się to w zakresie gradientu wilgotnoadiabatycznego z AC 00-6B (od ok. 1,2 °C na 1000 ft dla bardzo ciepłego do 3 °C na 1000 ft dla bardzo zimnego powietrza nasyconego) i odpowiada ok. 2 °C na 1000 ft, czyli wartości przyjmowanej w przykładach tego dokumentu."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "problems for engineers and meteorologists who require a fixed standard for reference."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "Standard atmosphere is a hypothetical vertical distribution of atmospheric temperature,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "pressure, and density that, by international agreement, is taken to be representative of the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "atmosphere for purposes of pressure altimeter calibrations, aircraft performance"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "Sea level pressure 1013.25 hectopascals 29.92 inches of mercury"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "Sea level temperature 15 °C 59 °F"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "Lapse rate of temperature in the 6.5 °C/1,000 meters 3.57 °F/1,000 feet"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "Pressure altitude of the tropopause 11,000 meters 36,089 feet"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.4",
+          "quote": "Temperature at the tropopause -56.5 °C -69.7 °F"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 1.3.1",
+          "quote": "troposphere also decreases with height. As you climb higher, the temperature drops from"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 2.8",
+          "quote": "decreases 6.5 °C/kilometer (3.57 °F/1,000 feet) in the standard atmosphere"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.3",
+          "quote": "approximately 1.2 °C per 1,000 feet (4 °C per kilometer) for very warm saturated parcels"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.3",
+          "quote": "to 3 °C per 1,000 feet (9.8 °C per kilometer) for very cold saturated parcels."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 11.3",
+          "quote": "examples shown in this AC use a moist adiabatic lapse rate of 2 °C per 1,000 feet."
+        }
+      ],
+      "questionKeys": [
+        "PL050-0100#4ce768e7",
+        "PL050-0100#bf08506d",
+        "PL050-0141#0d6e9f27",
+        "PL050-0173#28ca44f2",
+        "PL050-0173#ba43d39a"
+      ]
+    },
+    {
+      "id": "ME01-3",
+      "status": "verified",
+      "heading": "Ciśnienie atmosferyczne a wysokość",
+      "body": [
+        "Ciśnienie atmosferyczne to siła na jednostkę powierzchni wywierana przez ciężar atmosfery. Im wyżej, tym mniej powietrza nad nami, więc ciśnienie maleje z wysokością. Hektopaskal (hPa) i milibar (mb) są jednostkami równoważnymi.",
+        "Powierzchnia izobaryczna to powierzchnia o jednakowym ciśnieniu. Przybliżone wysokości powierzchni izobarycznych z tabeli 5-3:",
+        "- 925 hPa: ok. 750 m (2500 ft);",
+        "- 850 hPa: ok. 1500 m (5000 ft);",
+        "- 700 hPa: ok. 3000 m (10 000 ft);",
+        "- 500 hPa: ok. 5500 m (18 000 ft).",
+        "Ciśnienie na wysokości 1,5 km wynosi więc ok. 850 hPa. Wysokości standardowe opierają się na temperaturach standardowych; w powietrzu cieplejszym od standardowego ciśnienie spada z wysokością wolniej, w zimniejszym szybciej."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2",
+          "quote": "Atmospheric pressure is the force per unit area exerted by the weight of the atmosphere."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.2",
+          "quote": "term millibars, while others use hectopascals (which are equivalent). The unit inch"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.4.1",
+          "quote": "atmosphere, the weight of the air above us decreases. If we carry a barometer"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.4.1",
+          "quote": "with us, we can measure a decrease in pressure as the weight of the air above"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.4.1",
+          "quote": "These standard altitudes are based on standard temperatures. In the real"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.4.2",
+          "quote": "same in each column, the rate of decrease of pressure with height in warm air"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.4.2",
+          "quote": "is less than standard, while the rate of decrease in pressure with height in cold"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6",
+          "quote": "5.2.6 Constant Pressure Surface. A constant pressure surface is a surface along which the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6",
+          "quote": "atmospheric pressure is everywhere equal at a given instant. For instance, the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "Table 5-3. Common Constant Pressure Charts"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "Chart Pressure Altitude (approximate)"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "500 mb 18,000 ft 5,500 m"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "700 mb 10,000 ft 3,000 m"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "850 mb 5,000 ft 1,500 m"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 5.2.6.2",
+          "quote": "925 mb 2,500 ft 750 m"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0019#39935955",
+        "PL050-0019#d5d7eb01",
+        "PL050-0050#6b1fa7e7",
+        "PL050-0050#bb9257f4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+[
+{
+"key": "PL080-0068#025b7dae",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0068#48ea9f2d",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0074#97937237",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0074#d6975e9d",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0075#12eb1e4f",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0075#18806e5c",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0047#2af52606",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0047#686de124",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0048#d2a58aed",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0048#f6c7b65c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0049#99b58f76",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0049#b63838fa",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0301#e679dea8",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0341#6d82da8b",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0363#83eee2aa",
+"verdict": "FIX",
+"note": "Poprawić na „w miarę dalszego wysuwania klap opór rośnie szybciej niż siła nośna” (l.8180–8182: przy małym wychyleniu odwrotnie); wniosek o spadku doskonałości odnieść do dalszego wysuwania."
+},
+{
+"key": "PL080-0365#9a5a00dc",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0204#711ec54c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0204#95953878",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0205#22635415",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0205#c3e8321f",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0206#8d66261c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0206#b87c576d",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0207#365de36c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0207#b1cb3cc3",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0208#38abacdc",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0208#4095266c",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0090#0ceacc7a",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0090#89de7e62",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0091#555eca7f",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0091#7048fe94",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0103#1feb23de",
+"verdict": "FIX",
+"note": "Zamienić „klapki wyważające (balance tabs)” na „klapki odciążające (balance tabs)” (w banku ULC „wyważająca” = trymer)."
+},
+{
+"key": "PL080-0103#7aedc1cf",
+"verdict": "FIX",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL080-0356#6d8219b5",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0373#274b0708",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0374#e2562196",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0290#443df338",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0291#58811c97",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL080-0320#84cd8fa9",
+"verdict": "FIX",
+"note": "Pytanie o start za wyciągarką, a cytat 1 pochodzi z sekcji o holu za samolotem; zastąpić linią 3750 „During the takeoff roll, the glider tends to weathervane into the wind.” (lub l.3621); cytat 3242 może zostać."
+}
+]

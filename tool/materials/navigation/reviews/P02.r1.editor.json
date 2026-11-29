@@ -1,0 +1,172 @@
+[
+ {
+  "key": "PL060-0027#4d38c7ec",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0027#8517591e",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0028#c1514abb",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0028#e7642257",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0059#1b6a0b6e",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0060#a20ca817",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0061#8ee959a8",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0062#8e73ab90",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0076#51b99338",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0049#4ee5e203",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0075#4d34c903",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0086#793d9dea",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0128#0d8db9df",
+  "verdict": "FIX",
+  "note": "Zdanie 3 niejasne: napisać, że DME pokazuje NM wysokość nad stacją (6076 ft ≈ 1 NM), a utożsamienie wskazanie = wysokość to odczytanie przykładu; „wysokości lotu” → „wysokości nad radiolatarnią”."
+ },
+ {
+  "key": "PL060-0134#26344bc3",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0155#dd62834a",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0140#de4450b5",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0149#18154903",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0162#327410a3",
+  "verdict": "FIX",
+  "note": "Atrybucja: definicja kąta względnego pochodzi ze słowniczka (Glossary, Appendix C), nie z rozdziału 16 — rozdzielić: D = GS × T wg rozdziału 16, RB wg słowniczka."
+ },
+ {
+  "key": "PL060-0173#4fab984e",
+  "verdict": "FIX",
+  "note": "§1.2: zdanie 1 ma dawać odpowiedź ULC (SPI tylko ręcznie przez pilota; pkt 3.1.1.6.3), FAA ident z zastrzeżeniem o wniosku własnym przenieść do zdania 2."
+ },
+ {
+  "key": "PL060-0173#df186cdf",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0204#2c19b56d",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL060-0027#e32bc36a",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0028#f1bbf1da",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0059#93896d6b",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0060#c5674397",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0061#9aa4747d",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0062#d59f1b14",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0076#bc98fdf1",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0076#da723fed",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0049#b9223408",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0049#dd3c99c8",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0075#b34faa4a",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0162#dca5cb34",
+  "verdict": "FIX",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL060-0204#612b3964",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

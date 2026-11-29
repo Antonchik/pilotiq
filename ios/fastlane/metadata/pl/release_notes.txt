@@ -1,0 +1,7 @@
+Wersja 2.0:
+• Aktualna baza pytań ULC dla PPL(A), PPL(H), SPL i BPL.
+• Symulacje egzaminu dla każdego przedmiotu, historia podejść i orientacyjna gotowość.
+• Powtórki w odstępach i „Moje błędy”.
+• Objaśnienia do pytań ze wszystkich przedmiotów oraz konspekty z prawa lotniczego i meteorologii (po polsku).
+• Data egzaminu, dzienny cel, seria i przypomnienia.
+• Nowy sposób obsługi płatności: plany Na zawsze, 3 miesiące i 1 miesiąc.

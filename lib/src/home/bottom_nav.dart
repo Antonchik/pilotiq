@@ -1,40 +1,39 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:pilotiq/src/dashboard/dashboard_providers.dart';
+import 'package:pilotiq/src/localization/generated/app_localizations.dart';
 
-class BottomNavBar extends StatelessWidget {
-  const BottomNavBar({super.key});
+/// Bottom navigation: Today, Subjects, Profile.
+class AppBottomNav extends ConsumerWidget {
+  const AppBottomNav({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final local = AppLocalizations.of(context)!;
-    return BottomNavigationBar(
-      items: [
-        BottomNavigationBarItem(
-          icon: const Icon(
-            FontAwesomeIcons.graduationCap,
-            size: 20,
-          ),
-          label: local.examsTitle,
+    return NavigationBar(
+      selectedIndex: ref.watch(homeTabProvider),
+      onDestinationSelected: (index) =>
+          ref.read(homeTabProvider.notifier).state = index,
+      destinations: [
+        NavigationDestination(
+          key: const Key('tab_today'),
+          icon: const Icon(Icons.today_outlined),
+          selectedIcon: const Icon(Icons.today),
+          label: local.navToday,
         ),
-        BottomNavigationBarItem(
-          icon: const Icon(
-            FontAwesomeIcons.star,
-            size: 20,
-          ),
-          label: local.premiumLabel,
+        NavigationDestination(
+          key: const Key('tab_subjects'),
+          icon: const Icon(Icons.school_outlined),
+          selectedIcon: const Icon(Icons.school),
+          label: local.navSubjects,
+        ),
+        NavigationDestination(
+          key: const Key('tab_profile'),
+          icon: const Icon(Icons.person_outline),
+          selectedIcon: const Icon(Icons.person),
+          label: local.navProfile,
         ),
       ],
-      onTap: (int idx) {
-        switch (idx) {
-          case 0:
-            // do nothing
-            break;
-          case 1:
-            Navigator.pushNamed(context, '/paywall');
-            break;
-        }
-      },
     );
   }
 }

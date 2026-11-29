@@ -1,0 +1,92 @@
+[
+ {
+  "key": "PL070-0011#4d355eef",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0012#61ad3d92",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0013#324c346b",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0015#9c2fa661",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0049#b3518057",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0102#54d0a17e",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0105#b0d609e7",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0106#b43ce733",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0023#bd18648f",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0029#28cb9106",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0032#75791c34",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0033#0a4815bf",
+  "verdict": "PASS",
+  "note": "Editor (0011: pułapka przeformułowana wg wskazania editora)."
+ },
+ {
+  "key": "PL070-0103#34b827ad",
+  "verdict": "DISPUTED",
+  "note": "Spór zasadny (art. 209o ust. 1: kara pieniężna, nie grzywna)."
+ },
+ {
+  "key": "PL070-0011#f18e9e03",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0013#40d85057",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0029#5b92e0b3",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0032#b2e986e4",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0033#1b84526c",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

@@ -1,0 +1,1490 @@
+{
+ "ME01-1": {
+  "date": "2026-11-27",
+  "note": "Każde twierdzenie i liczba mają oparcie w pkt 1.1, 1.3, 1.3.1 i 1.3.2 (pięć warstw zakończonych pauzą, ok. 11 km / 36 000 ft, od 15 °C do –56,5 °C, 18–20 / 9 / 6 km, stratosfera do 50 km); `body` liczy 133 słowa, cytaty są dosłowne i leżą w kotwicach. Wniosek do 0104 jest uprawniony: pkt 1.3.1 definiuje tropopauzę jako granicę między troposferą a warstwą wyżej, więc leży tam, gdzie kończy się troposfera, czyli najwyżej nad równikiem. Klucze 0057, 0104 i 0107 wynikają z treści; nieobowiązkowo dopisać „średnio” przy „ok. 11 km”, żeby nie kłóciło się z 18–20 km nad równikiem.",
+  "portion": "ME01",
+  "round": 1,
+  "textSha": "3d24b3d08f158ada",
+  "verdict": "PASS"
+ },
+ "ME01-2": {
+  "date": "2026-11-27",
+  "note": "Nowy cytat jest dosłowny, z jednej linii (1618) i leży w kotwicy pkt 11.3 [114164, 117748]. Przeliczenie się zgadza: 0,65 °C/100 m × 3,048 = 1,98 °C/1000 ft, więc „ok. 2 °C na 1000 ft” to dopuszczalne zaokrąglenie. Zdanie o PL050-0141 nie nazywa dystraktorów 0,4 i 1 °C/100 m błędnymi, a klucze 0100, 0141 i 0173 (0,65 °C/100 m) nadal wynikają z treści.",
+  "portion": "ME01",
+  "round": 2,
+  "textSha": "e6d59441b32d190f",
+  "verdict": "PASS"
+ },
+ "ME01-3": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.2, 5.2.2, 5.2.4.1, 5.2.4.2, 5.2.6 i 5.2.6.2 potwierdzają definicję ciśnienia, równoważność hPa i mb, spadek ciśnienia z wysokością, wpływ temperatury oraz cztery pary wartości z tabeli 5-3; `body` liczy 109 słów, klucze 0019 i 0050 wynikają z treści. Zdanie „wysokości standardowe opierają się na temperaturach standardowych” w pkt 5.2.4.1 odnosi się do rys. 5-4, ale treść jest prawdziwa także dla wysokości ciśnieniowych z tabeli 5-3; nieobowiązkowo dodać bezpośredni ref do pkt 5.2.6 („The height (altitude) of a constant pressure surface varies primarily due to temperature”).",
+  "portion": "ME01",
+  "round": 1,
+  "textSha": "c827b5010aeb89e9",
+  "verdict": "PASS"
+ },
+ "ME02-1": {
+  "date": "2026-11-27",
+  "note": "Wszystkie twierdzenia mają oparcie w pkt 2.8, 2.8.2 i 2.8.3, a 18 cytatów jest dosłownych i leży w najwęższych paragrafach; klucze 0035 (wyże), 0065 (wypromieniowanie z podłoża), 0089 (noc) i 0151/0183 (inwersja) wynikają z treści, a sekcja jest zrozumiała samodzielnie. Inwersja z osiadania ma oparcie pośrednie, ale wystarczające: pkt 11.4.2 (osiadanie w wyżu), 12.4.2 (górna część warstwy ogrzewa się bardziej) i 21.1.1 (osiadające powietrze w pasach wyżowych, „strong temperature inversions”; pkt 21.1.1 mówi to w trybie warunkowym, ale w tym samym paragrafie potwierdza „strength of the inversion”); nieobowiązkowo usunąć zdanie o termometrze (żaden klucz go nie potrzebuje).",
+  "portion": "ME02",
+  "round": 1,
+  "textSha": "dfe42d2ec1ec1f49",
+  "verdict": "PASS"
+ },
+ "ME02-2": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.4, 3.5, 3.6, 3.2.4 i 16.1.1 potwierdzają każde twierdzenie i każdą liczbę (27 g, 8 g, 30%, 10 °C, poniżej 1 km), „mist” = „zamglenie”, a „frost” = „szron” są oddane poprawnie; klucze 0034, 0097, 0098, 0102 i 0119 wynikają z treści. Uwaga na objaśnienie 0097: pkt 3.5 definiuje punkt rosy jako „condense into water (dew)”, co wspiera też błędną odpowiedź „W której powstaje rosa”, więc może tam być potrzebny disputeNote.",
+  "portion": "ME02",
+  "round": 1,
+  "textSha": "c3d52da4189fa81f",
+  "verdict": "PASS"
+ },
+ "ME02-3": {
+  "date": "2026-11-27",
+  "note": "Punkt o chwiejności warunkowej zgadza się z pkt 12.3.4: gradient między wilgotno- a suchoadiabatycznym, powietrze najpierw stabilne, chwiejne dopiero powyżej pewnego poziomu („to a particular level”). Trzy nowe cytaty i cytat „signposts in the sky indicating convective turbulence.” z pkt 17.2.1 są dosłowne, z jednej linii i leżą w kotwicach. Klucze 0011, 0052, 0081, 0091, 0131 i 0146 nadal wynikają z treści. Drobne, nieobowiązkowe: dopisać „w powietrzu nienasyconym” i „powyżej poziomu kondensacji” (oba sformułowania są w pkt 12.3.4) oraz ujednolicić słowa „stała/stabilne”.",
+  "portion": "ME02",
+  "round": 2,
+  "textSha": "869650c13c8465c9",
+  "verdict": "PASS"
+ },
+ "ME03-1": {
+  "date": "2026-11-27",
+  "note": "Wszystkie twierdzenia mają oparcie w refs sekcji: redukcja do MSL (pkt 5.2.5), izobary i „surface chart is an isobaric analysis” (pkt 5.2.5.1), powierzchnia stałego ciśnienia o zmiennej wysokości (pkt 5.2.6 i 6.5), izohipsy jako „height contours” i mapa 700 mb (pkt 5.2.6.2), niż i wyż z tabeli 5-2, tabela 5-3 oraz hPa = mb (pkt 5.2.2). Zapis w setkach stóp ma oparcie w pkt 3.2.1.4 AC 00-45H (format PIREP, przykład /FL085 = 8500 ft), a wniosek o mapach 850 i 500 hPa dla FL050 i FL180 jest taki sam jak w zatwierdzonych objaśnieniach 0116 i 0164. Klucze 0036, 0037, 0039, 0116, 0160 i 0164 wynikają z treści, sekcja ma ok. 160 słów i jest zrozumiała samodzielnie, a wszystkie loc istnieją i są najwęższe. Nieobowiązkowo: „Ciśnienie ze stacji… przelicza się” lepiej zapisać jako „Ciśnienie zmierzone na stacjach… sprowadza się (redukuje)”.",
+  "portion": "ME03",
+  "round": 1,
+  "textSha": "dce02848d438d98b",
+  "verdict": "PASS"
+ },
+ "ME03-2": {
+  "date": "2026-11-27",
+  "note": "Poprawka spełnia STYLE §7. Fraza „Klucz ULC… przyjmuje wiatr przy ziemi…; równolegle do izohips wieje dopiero wiatr powyżej warstwy tarcia (pkt 7.4)” trafnie opisuje spór, a disputeNote (ok. 270 znaków) ma pkt 7.4 i 7.5 w refs i formułę o kluczu. Daję DISPUTED zamiast PASS dla spójności z objaśnieniami 0113 i 0114 (status sporny przy disputeNote nadaje editor, STYLE §4) i żeby `apply-review` nie zrobił z sekcji z disputeNote zwykłego „verified”. Liczyłem dokładnie: 179 słów bez myślników list, 182 z myślnikami, czyli poniżej limitu 200. Klucze 0027, 0084, 0113, 0114, 0115 i 0188 nadal wynikają z treści, a „terenem nierównym” wiernie oddaje „rugged terrain”. Nieobowiązkowo: zamiast numerów „(0113, 0114)”, które czytelnik konspektu może nie znać, napisać „w pytaniach o kierunek wiatru w niżu”.",
+  "portion": "ME03",
+  "round": 2,
+  "textSha": "2c7df66e9ea64a51",
+  "verdict": "DISPUTED"
+ },
+ "ME03-3": {
+  "date": "2026-11-27",
+  "note": "Fraza o kluczu dla „bryza” i disputeNote (pkt 9.5, 9.6, 9.8 są w refs) spełniają §7, więc DISPUTED z tego samego powodu co w ME03-2. Odpowiedź 0163 wynika teraz z treści: prąd strumieniowy biegnie granicą ciepłego i zimnego powietrza (pkt 8.3.1), front to granica dwóch mas powietrza (pkt 10.2), a 50°–60° podaje pkt 8.3.3. Cytat z pkt 10.2 urwany na „two air” jest do przyjęcia: zaczyna się od „at boundaries called fronts”, a w poprzedniej linii korpusu stoi „periphery of these air masses”, więc sens jest pełny. Nieobowiązkowo można dodać drugi cytat z następnej linii: „masses. Fronts are classified by which type of air mass (cold or warm) is replacing the”. Nowy cytat z linii 1290 jest dosłowny i zawiera „hot and cold air”. Liczyłem dokładnie: 186 słów bez myślników, 189 z myślnikami, poniżej limitu 200. Klucze 0127 (3) i 0163 wynikają z treści.",
+  "portion": "ME03",
+  "round": 2,
+  "textSha": "bc75ba7a648ba5ce",
+  "verdict": "DISPUTED"
+ },
+ "ME04-1": {
+  "date": "2026-11-27",
+  "note": "Wszystkie trzy poprawki wprowadzono poprawnie: „duża ilość powietrza”, „tym bardziej prawdopodobne, że przejmie jego cechy” (zgodnie z „the more likely it will acquire”) i „praktycznie nie powstaje”. Po usunięciu „forms.” i „other (see Figure 10-4).” twierdzenia nadal mają oparcie w cytatach „Note: Maritime Arctic (mA) is not listed since it seldom, if ever,” oraz „…is replacing the” z linii poprzednich. `body` liczy 176 słów (licząc po białych znakach, z myślnikami), a klucze 0020, 0025, 0085 i 0129 nadal wynikają z treści.",
+  "portion": "ME04",
+  "round": 2,
+  "textSha": "ad804edfc56b6792",
+  "verdict": "PASS"
+ },
+ "ME04-2": {
+  "date": "2026-11-27",
+  "note": "Po usunięciu „front.” zdanie o chmurach i opadach przy okluzji nadal wspiera cytat „in the areas of frontal lift along, ahead of, and behind the surface position of an occluded” (pkt 10.2). `body` się nie zmieniło i liczy 133 słowa, a klucze 0033, 0086 i 0093 nadal wynikają z treści.",
+  "portion": "ME04",
+  "round": 2,
+  "textSha": "bd66b24d8aca8930",
+  "verdict": "PASS"
+ },
+ "ME05-1": {
+  "date": "2026-11-27",
+  "note": "Sekcja zawiera trafną frazę sporu o kluczu 0012 („Klucz ULC w pytaniu o Cu przyjmuje grupę chmur o budowie pionowej; FAA zalicza Cu do chmur niskich”), a dystraktor „Piętra niskiego” jest według pkt 13.4.3 obronny. DisputeNote spełnia §4: ma ok. 230 znaków, oba pkt (13.4.3 i 13.4.3.1) są w refs, jest formuła o kluczu ULC. Nowe cytaty są dosłowne: „Surface-6,500 ft (0-2 km) Surface-6,500 ft (0-2 km)” (wiersz 1898, pkt 13.3) i „These elements develop vertically,” (wiersz 2054, pkt 13.4.3.1). Tryb warunkowy („mogą sięgać”, „mogą zaliczać”) jest zgodny ze źródłem. Body ma 179 słów (182 z myślnikami list), a klucze 0012, 0015 i 0077 nadal wynikają z treści. Nieobowiązkowo: w disputeNote „rozwijają się pionowo” to raczej argument za kluczem, więc spójnik „więc” przed „piętro niskie… możliwą do obrony” lepiej zastąpić przez „zarazem”.",
+  "portion": "ME05",
+  "round": 2,
+  "textSha": "287b0f274d364a85",
+  "verdict": "DISPUTED"
+ },
+ "ME05-2": {
+  "date": "2026-11-27",
+  "note": "Spór dotyczy klucza 0137 (St, Ns, As): body podaje go uczciwie („FAA łączy opad ciągły z Ns”), a disputeNote jest identyczny z zatwierdzonym w src/P05.json i opiera się na pkt 13.4.3.3 i 13.4.2.3, które są w refs. Przepisany akapit 4 wynika teraz ze źródła i jest zgodny z objaśnieniem 0017. As tworzy „sheet or layer” (13.4.2.2), a Ns „gray cloud layer” (13.4.2.3). Sc i Ac to „layer or patch” z elementów „rounded… roll-shaped” / „rounded masses, rolls” (13.4.3.2, 13.4.2.1). Nowy cytat „elements of which appear as laminae, rounded masses, rolls, etc. These” (wiersz 1966) jest dosłowny. Body ma 174 słowa, a klucze 0016, 0017, 0072, 0135/0167 i 0138 wynikają z treści.",
+  "portion": "ME05",
+  "round": 2,
+  "textSha": "0f82e5b38228338b",
+  "verdict": "DISPUTED"
+ },
+ "ME05-3": {
+  "date": "2026-11-27",
+  "note": "W tej sekcji nie ma sporu, więc disputeNote nie jest potrzebny. Poprawki są wprowadzone: tryb warunkowy przy Ns („może grozić”) i St („może wystąpić”) jest zgodny z „can pose” i „can create”. Nowe refy „by thunderstorms.” (wiersz 2954, pkt 19.6.6) i „have not turned into ice.” (wiersz 1937, pkt 13.4.1.2) są dosłowne i leżą w najwęższych kotwicach. Terminy „oblodzenie szkliste” i „izotermy 0 °C” są poprawne. Body ma 147 słów (151 z myślnikami), a klucze 0001, 0069 i 0156 wynikają z treści.",
+  "portion": "ME05",
+  "round": 2,
+  "textSha": "b24554f463150673",
+  "verdict": "PASS"
+ },
+ "ME06-1": {
+  "date": "2026-11-27",
+  "note": "Fraza sporu jest zgodna ze STYLE §7 i trafna. Pkt 10.2 mówi, że opady przy froncie ciepłym idą „along, and ahead of, the front”, a front nachyla się nad chłodniejszym powietrzem, więc wraz z pkt 16.1.1.1.4 uzasadnia „pod frontem, czyli przed nim”. Sekcja ma disputeNote identyczny z rekordem 0048#19ca65a9, a pkt 16.1.1.1.4 i 10.2 są w refs, więc właściwy jest DISPUTED, jak w ME03-2/3. Nowe cytaty z pkt 10.2 i 21.1.1.1 oraz skrócony cytat z pkt 16.1.1.1.1 są dosłowne i z jednej linii, a „zwykle” przy mgle adwekcyjnej i radiacyjnej odpowiada „usually” i „generally”. Ogólne ujęcie 0118 jest dopuszczalne, bo „może przynieść” łagodzi przykład z Kalifornii (pkt 21.1.1.1). Wszystkie 18 kluczy z questionKeys wynika z treści. Nieobowiązkowo: przymiotnik „chłodnego” przy powietrzu polarnym opiera się na pkt 10.1.1.1, którego nie ma w refs sekcji.",
+  "portion": "ME06",
+  "round": 2,
+  "textSha": "9e2b82d4a727beb3",
+  "verdict": "DISPUTED"
+ },
+ "ME06-2": {
+  "date": "2026-11-27",
+  "note": "Zdanie o Ns ma oparcie w pkt 13.4.2.3, a nowe cytaty są dosłowne (linie 2037–2038). Zawężenie do „innych niskich i średnich chmur warstwowych” usuwa sprzeczność z kluczem 0056 („Cb, Ns”). „Ogólna wskazówka” obejmuje teraz wszystkie trzy przedziały, jak w pkt 18.3.4. Klucze 0055, 0056 i 0071 wynikają z treści. Nieobowiązkowo: w „Prawie całe oblodzenie występuje” dopisać „zwykle” („tends to”).",
+  "portion": "ME06",
+  "round": 2,
+  "textSha": "3f17e07e8e3bf580",
+  "verdict": "PASS"
+ },
+ "ME06-3": {
+  "date": "2026-11-27",
+  "note": "Wszystkie twierdzenia mają oparcie w pkt 17.1, 17.2, 17.2.1, 17.2.3, 15.3, 15.6, 19.1, 19.3, 19.6.2, 19.6.3 i 19.6.4, czytanych w całości. Front porywów („well in advance… cool, gusty air”, „rapid and sometimes drastic changes in surface winds”) jest oddany wiernie. Klucze 0018, 0074 (trzy klucze) i 0106 wynikają z treści. Wniosek „poryw jako oznaka turbulencji” z pkt 17.1 i 15.3 jest uprawniony jak w objaśnieniach, a pominięcie „10 kt” w body jest słuszne ze względu na klucz 5 m/s w 0079. Body ma 154 słowa. Nieobowiązkowo: „niskopoziomowy uskok” to kalka („low-level”), lepiej „uskok wiatru na małej wysokości”. W definicji turbulencji dodać „zwłaszcza”, bo pkt 17.1 mówi „especially when characterized by…”.",
+  "portion": "ME06",
+  "round": 1,
+  "textSha": "576e2bbbcf860881",
+  "verdict": "PASS"
+ },
+ "ME07-1": {
+  "date": "2026-11-27",
+  "note": "Usunięcie refu z pkt 13.4.3.1 nie zostawiło twierdzeń bez oparcia. „Cu jako oznaka konwekcji i turbulencji” opiera się na pkt 17.2.1 („Billowy cumuliform clouds… are signposts in the sky indicating convective turbulence”). „Wypiętrzone chmury Cu (TCu)” wiernie oddaje „larger towering cumulus” z tego samego punktu i zgadza się z terminem z pytania 0121. Pozostałe twierdzenia nadal mają oparcie w pkt 4.3.1 i 17.2.1, a wszystkie 19 cytatów jest dosłownych. Pominięcie frazy o „termice bezchmurnej” jest słuszne, bo źródło jej nie podaje. Liczyłem dokładnie: 174 słowa, 175 z myślnikiem listy (zamiana „większe chmury kłębiaste” na „wypiętrzone chmury Cu” nie zmienia liczby słów), więc limit 80–200 jest zachowany. Klucze 0073, 0076 i 0103 nadal wynikają z treści.",
+  "portion": "ME07",
+  "round": 2,
+  "textSha": "edb4590911657505",
+  "verdict": "PASS"
+ },
+ "ME07-2": {
+  "date": "2026-11-27",
+  "note": "Wszystkie twierdzenia mają oparcie w pkt 17.2.2.1 i 13.4.2.1.1 (cały punkt, także akapit „The ACSL clouds indicate the position of the wave crests…”), a wszystkie loc istnieją i są najwęższe. Fraza „Klucz ULC w pytaniu o ruchy falowe (0147) przyjmuje góry…” i disputeNote (ok. 360 znaków, poniżej 400; pkt 17.2.2.1 i 13.4.2.1.1 są w refs; jest formuła o kluczu) spełniają STYLE §4 i §7. Spór jest zasadny („mountainous or hilly”, „hills only a few thousand feet high”), dlatego DISPUTED jak przy ME03-2 i ME03-3. Klucze 0145 (lenticularis) i 0147 (góry) wynikają z treści. Liczyłem dokładnie: 162 słowa. Nieobowiązkowo: w zdaniu „…wyparowują na zawietrznym, więc cała chmura zwykle stoi” słowo „więc” wprowadza związek przyczynowy, którego źródło nie podaje (podaje oba fakty obok siebie), lepiej „a cała chmura”. „Silną do ekstremalnej turbulencję” to kalka z „severe to extreme”, lepiej „turbulencję silną, a nawet ekstremalną”.",
+  "portion": "ME07",
+  "round": 1,
+  "textSha": "dfb1fa1d63409cb7",
+  "verdict": "DISPUTED"
+ },
+ "ME08-1": {
+  "date": "2026-11-27",
+  "note": "Sekcja ma jeden spór, o klucz 0186, i jest on podany uczciwie: body mówi „Klucz ULC przyjmuje dla OVC070 chmury As… według Załącznika 3 rodzaj chmur podaje się… tylko dla Cb i Cu congestus”. DisputeNote jest zgodny z §4 (pkt 4.5.1 lit. e jest w refs, jest formuła o kluczu) i identyczny z zatwierdzonym w P07. Pozostałe twierdzenia mają oparcie w całych paragrafach: 3.6.1 i 3.6.1.1 (start „twice a day worldwide… around 1100 UTC and 2300 UTC”, terminy 1200 i 0000 UTC), 4.3.2 i 5.16 (izoterma 0 °C), 4.3.2/4.4.2 lit. b (METAR i SPECI), definicja RVR (wiersze 989–991, w kotwicy „rozdział 1”), 4.6.3.3 oraz 3.1.5.9 (OVC 8/8, setki stóp AGL). Wszystkie nowe cytaty są dosłowne. Para „jeżeli komunikaty METAR nie są wydawane w” + „odstępach półgodzinnych.” to jedno zdanie rozbite zasadą jednej linii i razem dowodzi twierdzenia, więc nie trzeba jej zastępować. Klucze 0078, 0090, 0117, 0122, 0165, 0180 i 0186 wynikają z treści. Body ma 177 słów (178 z myślnikiem). Sekcja jest zrozumiała samodzielnie. Nieobowiązkowo: „jeżeli METAR nie są wydawane” zmienić na „jeżeli komunikatów METAR nie wydaje się co pół godziny”.",
+  "portion": "ME08",
+  "round": 1,
+  "textSha": "e4b68ce0598ebfcd",
+  "verdict": "DISPUTED"
+ },
+ "ME08-2": {
+  "date": "2026-11-27",
+  "note": "Poprawione zdanie wiernie oddaje uwagę do 7.4.1.7: SIGMET dotyczą przestrzeni w granicach bocznych FIR, a obejmują konkretne obszary i/lub poziomy lotu. Nowy cytat jest dosłownym podciągiem wiersza 1996 i leży w kotwicy 7.4.1.7 [145803, 146415], która kończy się przed 7.4.2 i zawiera całą uwagę. Klucz 0182 („dla przestrzeni powietrznej lub trasy”) nadal wynika z treści („na trasie”, „przestrzeni w granicach bocznych FIR”). Body ma 134 słowa. Nieobowiązkowo: drugie zdanie zaczyna się od „Dotyczy”, choć to samo słowo stoi już w zdaniu pierwszym; można napisać „Odnosi się do przestrzeni powietrznej w granicach bocznych FIR…”.",
+  "portion": "ME08",
+  "round": 2,
+  "textSha": "34915c5cfd1d2636",
+  "verdict": "PASS"
+ },
+ "PL050-0001#3143f4d4": {
+  "date": "2026-11-27",
+  "note": "Pkt 18.2 (-40 °C, krople przechłodzone) i pkt 18.3.2.1 (SLD, freezing rain w otoczeniu poniżej zera) potwierdzają odpowiedź. Nieobowiązkowo: wtrącenie „w tekście źródła freezing rain” zastąpić polskim „marznący deszcz (freezing rain)”, w Zał. 3 jest termin „opady marznące”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "67ed0bede5a54664",
+  "verdict": "PASS"
+ },
+ "PL050-0001#bf801a45": {
+  "date": "2026-11-27",
+  "note": "Tekst jak w #3143f4d4, poprawny. Można go zastąpić przez sameAs.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "67ed0bede5a54664",
+  "verdict": "PASS"
+ },
+ "PL050-0011#a189de50": {
+  "date": "2026-11-27",
+  "note": "Wniosek „rozwój pionowy Cu (pkt 13.4.3.1) + chwiejne powietrze wzmacnia ruchy pionowe (pkt 12.6)” jest poprawny, choć źródło nigdzie wprost nie łączy Cu z chwiejnością. Nieobowiązkowo: mocniejszym oparciem jest pkt 17.2.1 („absolutely unstable layer” → „a cumuliform cloud forms”).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "51eb16e26a0dbda2",
+  "verdict": "PASS"
+ },
+ "PL050-0011#c2fef39c": {
+  "date": "2026-11-27",
+  "note": "Tekst jak w #a189de50, poprawny. Można go zastąpić przez sameAs #a189de50.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "51eb16e26a0dbda2",
+  "verdict": "PASS"
+ },
+ "PL050-0012#63c6d4ac": {
+  "date": "2026-11-27",
+  "note": "Writer dobrze odczytał klucz: pierwsza w a_pl jest „Grupy chmur o budowie pionowej”, a „Piętra niskiego” to opcja 4. Pkt 13.3 (trzy piętra) i 13.4.3 („Low Clouds. Cumulus (Cu)…”, w następnej linii „are low clouds”) wspierają tę opcję, zdanie o wierzchołkach ma oparcie w pkt 13.4.3 („tops may reach into the middle and high levels”), a disputeNote jest zgodny z §4 i ma oba punkty w refs.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "875573310928eb44",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0012#f9dd83fc": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #63c6d4ac (różni je tylko kropka), więc sameAs jest poprawne. Rekord nie ma własnego disputeNote, dlatego daję PASS, a status sporny powinien dziedziczyć od oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "fcafe6445b6c884e",
+  "verdict": "PASS"
+ },
+ "PL050-0015#e2c761d4": {
+  "date": "2026-11-27",
+  "note": "Pkt 13.4.2 wprost zalicza Ac, As i Ns do piętra średniego. Pułapkę potwierdzają pkt 13.4.1 (Ci, Cc, Cs to chmury wysokie) i pkt 13.4.3 (Cu, TCu, Sc, St, Cb to chmury niskie). Cytaty są dosłowne, a loc jest najwęższy.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "5d18cc704684a414",
+  "verdict": "PASS"
+ },
+ "PL050-0015#f721594c": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź („Ac, As”) są identyczne z #e2c761d4, różnią się tylko kropki. Oryginał jest pełnym draftem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "9424a097bff49283",
+  "verdict": "PASS"
+ },
+ "PL050-0016#29888800": {
+  "date": "2026-11-27",
+  "note": "Podpis rysunku 13-12 leży w kotwicy pkt 13.4.3.3 (przed pkt 13.4.3.4), więc cytat z niego jest dopuszczalny. „Ragged shreds of low cloud” wspiera odpowiedź „Postrzępione”, a tytuł „…of Bad Weather” wspiera pułapkę. Nieobowiązkowo: dodać zdanie z treści punktu „often occurs in the form of ragged patches or cloud fragments”.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "d52a03fc5fd6d732",
+  "verdict": "PASS"
+ },
+ "PL050-0016#f85b6010": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #29888800, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "1006c6f886f81b38",
+  "verdict": "PASS"
+ },
+ "PL050-0017#0fa9be5a": {
+  "date": "2026-11-27",
+  "note": "Odpowiedź ULC „Ns As” nadal stoi wprost w pierwszym zdaniu i wynika z pkt 13.4.2.2 („gray or bluish… sheet or layer”) oraz pkt 13.4.2.3 („gray cloud layer, often dark”). Nowe cytaty są dosłowne i leżą w najwęższych kotwicach: pkt 13.4.3.2 (linia 2085) i pkt 13.4.2.1 przed pkt 13.4.2.1.1 (linia 1966). Pułapka „a nie z jednolitej warstwy” jest zgodna ze źródłem, bo Sc i Ac to warstwy lub płaty złożone z elementów, a nie jednolita warstwa. Nieobowiązkowo: napisać „z warstwy złożonej z zaokrąglonych mas i wałów”, bo pkt 13.4.3.2 i 13.4.2.1 też mówią o „layer or patch”.",
+  "portion": "P05",
+  "round": 2,
+  "textSha": "ea72bbde27de0be6",
+  "verdict": "PASS"
+ },
+ "PL050-0017#5e00c2f3": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź („Ns As”) są identyczne z #0fa9be5a, różnią się tylko kropki. Oryginał po poprawce przechodzi.",
+  "portion": "P05",
+  "round": 2,
+  "textSha": "cf9d500089905d63",
+  "verdict": "PASS"
+ },
+ "PL050-0018#4d47243b": {
+  "date": "2026-11-27",
+  "note": "Pkt 19.1 („invariably produced by a cumulonimbus… usually with strong gusts of wind”) wspiera odpowiedź Cb. Nieobowiązkowo: drugie zdanie to dosłowny kalkowany przekład („niekorzystny wiatr”); lepiej oddać sens pkt 19.6.2: porywy i nagłe zmiany wiatru występują w każdej burzy.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "da7c374ef8630f0b",
+  "verdict": "PASS"
+ },
+ "PL050-0018#6bcea65c": {
+  "date": "2026-11-27",
+  "note": "Tekst jak w #4d47243b, poprawny. Można go zastąpić przez sameAs.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "da7c374ef8630f0b",
+  "verdict": "PASS"
+ },
+ "PL050-0019#39935955": {
+  "date": "2026-11-27",
+  "note": "Nowy cytat „Chart Pressure Altitude (approximate)” jest dosłowny (nagłówek tabeli 5-3 w pkt 5.2.6.2) i potwierdza słowo „około”, a powtórzone zdanie zniknęło. Nieobowiązkowo: „dlatego” w zdaniu drugim to słaby związek przyczynowy, wystarczyłoby „Wartości w tabeli 5-3 są przybliżone.”.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "382c6d65127c62f2",
+  "verdict": "PASS"
+ },
+ "PL050-0019#d5d7eb01": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź („850 hPa”) są identyczne z #39935955, różnią się tylko kropką. Oryginał jest pełnym draftem.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "f3c7e8eb4e8d7c7a",
+  "verdict": "PASS"
+ },
+ "PL050-0020#8710db2f": {
+  "date": "2026-11-27",
+  "note": "Pkt 10.2 („pressure typically decreases as a front approaches and increases after it passes”) dotyczy wszystkich frontów, więc zawężenie do frontu ciepłego jest uprawnionym wnioskiem, a „zwykle” wiernie oddaje „typically”. Nieobowiązkowo: pułapka powtarza końcówkę zdania pierwszego („a rośnie po jego przejściu”); można ją usunąć albo skrócić zdanie pierwsze.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "50399a3bf893d2f3",
+  "verdict": "PASS"
+ },
+ "PL050-0020#bbf97695": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź („Spada”) są identyczne z #8710db2f, różnią się tylko kropki. Oryginał jest pełnym draftem.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "88085c8e03882d71",
+  "verdict": "PASS"
+ },
+ "PL050-0025#3808c784": {
+  "date": "2026-11-27",
+  "note": "Wniosek „za frontem chłodnym ciśnienie rośnie” wynika z ogólnego zdania pkt 10.2 o wszystkich frontach. Pułapkę potwierdza ta sama linia źródła.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "c077366da48dd0d8",
+  "verdict": "PASS"
+ },
+ "PL050-0025#3bd5e153": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #3808c784, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "64bd57b9e42f2e3a",
+  "verdict": "PASS"
+ },
+ "PL050-0027#a26b9fd4": {
+  "date": "2026-11-27",
+  "note": "Wszystkie trzy cytaty leżą w pkt 7.5; kierunek ruchu, odchylenie ku niższemu ciśnieniu i kąty 10°/45° są zgodne. Nieobowiązkowo: „rugged terrain” lepiej oddać jako „teren nierówny/górzysty” niż „o urozmaiconej rzeźbie”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "cd8a4f17c7823016",
+  "verdict": "PASS"
+ },
+ "PL050-0027#f304e4d1": {
+  "date": "2026-11-27",
+  "note": "Tekst jak w #a26b9fd4, poprawny. Można go zastąpić przez sameAs.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "cd8a4f17c7823016",
+  "verdict": "PASS"
+ },
+ "PL050-0028#05eee905": {
+  "date": "2026-11-27",
+  "note": "Pkt 16.1.1.1.2 („more extensive and much more persistent than radiation fog”) i pkt 16.1.1.1.1 („generally clears before noon”) są zgodne. Nieobowiązkowo: cytat zaczyna się w połowie zdania i nie zawiera słów o rozległości mgły, choć są one w paragrafie.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "ddb584a8f05bc15c",
+  "verdict": "PASS"
+ },
+ "PL050-0028#5dc04a75": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne, a oryginał jest draftem.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "96d93cddf3d488d4",
+  "verdict": "PASS"
+ },
+ "PL050-0033#3428a419": {
+  "date": "2026-11-27",
+  "note": "Pkt 10.2 („catch up to warm fronts. As the two fronts merge, an occluded front forms”) wprost potwierdza odpowiedź ULC. Odsyłacz do pkt 10.3 nie jest błędem, ale zdanie drugie samo przyznaje, że opisuje „to samo”. Nieobowiązkowo: usunąć je albo zastąpić nową informacją z pkt 10.3, np. że okluzja powstaje w czwartym etapie rozwoju niżu na froncie, gdy niż jest dojrzały. Nie pisać „4. etap”, bo walidator potraktuje kropkę jako koniec zdania.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "aeac52977edb7ee9",
+  "verdict": "PASS"
+ },
+ "PL050-0033#55d7f8ea": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #3428a419, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "a08155933c753b0a",
+  "verdict": "PASS"
+ },
+ "PL050-0034#0959e18e": {
+  "date": "2026-11-27",
+  "note": "Pkt 16.1.1 (przed podpunktami) zawiera oba cytaty. Przeliczenie 5/8 mili statutowej = 1 km pochodzi ze źródła, a odpowiedź ULC jest rozpoznawalna.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "7500d063b1b94c2d",
+  "verdict": "PASS"
+ },
+ "PL050-0034#b402f1be": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne (różni je tylko kropka), a oryginał jest pełnym draftem.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "165158289458971c",
+  "verdict": "PASS"
+ },
+ "PL050-0035#7cfaa96d": {
+  "date": "2026-11-27",
+  "note": "Pierwsze zdanie podaje odpowiedź ULC wprost. Mechanizm jest wiernie oddany z pkt 11.4.2 (rozbieżność, opadanie, sprężanie, ogrzewanie) i pkt 12.4.2 (górna część ogrzewa się bardziej, gradient maleje), a pkt 21.1.1 w poprawnym trybie warunkowym („byłyby”). Wszystkie 9 cytatów jest dosłownych, tekst ma 4 zdania i ok. 570 znaków. Nieobowiązkowo: „nad jednolitą wodą” lepiej oddać jako „gdyby pod nimi była wyłącznie woda o jednakowej temperaturze”.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "c107a0a37713f9ba",
+  "verdict": "PASS"
+ },
+ "PL050-0035#928cfcee": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź („Wyżach”) są identyczne z #7cfaa96d, różni je tylko kropka. Oryginał po poprawce przechodzi.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "b2467b2b0e48cf2a",
+  "verdict": "PASS"
+ },
+ "PL050-0036#adeabed3": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.2.5.1 i 5.2.5 potwierdzają, że izobary to linie jednakowego ciśnienia zredukowanego do MSL. Nieobowiązkowo: pierwszy cytat zamienić na „sea level pressure. These lines of equal pressure are isobars.” (ta sama linia, zawiera „sea level”), a w pułapce wprost nazwać odpowiedź „Rozkład ciśnienia atmosferycznego”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "cd2521a30058ed60",
+  "verdict": "PASS"
+ },
+ "PL050-0036#fdfbf99e": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne co do znaku (brak tylko kropki), a oryginał jest draftem.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "ba7b5510fedbeea6",
+  "verdict": "PASS"
+ },
+ "PL050-0037#1db1d822": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.2.5.1 („connecting points of equal sea level pressure… isobars”) i pkt 5.2.5 (redukcja ciśnienia stacji do MSL) potwierdzają odpowiedź „Morza”. Cytaty są dosłowne, a loc jest najwęższy.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "71e018ec07d620c8",
+  "verdict": "PASS"
+ },
+ "PL050-0037#6aaa07fc": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne z #1db1d822, różnią się tylko kropki. Oryginał jest pełnym draftem.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "112251ca623c2eb6",
+  "verdict": "PASS"
+ },
+ "PL050-0039#46c997c8": {
+  "date": "2026-11-27",
+  "note": "Odpowiedź „ciśnienie zredukowane do średniego poziomu morza” wynika z pkt 5.2.5.1 i 5.2.5. Pułapkę o ciśnieniu stacji potwierdza pkt 5.2.3 („Pressure is lower at higher altitudes”).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "2a2c42ced7d63686",
+  "verdict": "PASS"
+ },
+ "PL050-0039#4c8203f6": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #46c997c8, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "4a8ba8a2be72ebb0",
+  "verdict": "PASS"
+ },
+ "PL050-0043#40fb89b0": {
+  "date": "2026-11-27",
+  "note": "Pkt 16.1.1.1.2: wilgotne powietrze nad chłodniejszym podłożem, przykład ciepłego powietrza tropikalnego nad wodami arktycznymi. Słowo „ciepłe” wynika z porównania z chłodniejszym podłożem i z przykładu. Pułapkę potwierdza pkt 16.1.1.1.1.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "91caccb1c3fd4297",
+  "verdict": "PASS"
+ },
+ "PL050-0043#84d844ff": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne, a oryginał jest draftem.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "c13bd0180be76d34",
+  "verdict": "PASS"
+ },
+ "PL050-0045#28d18007": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.2.4 („condensation may appear as clouds, fog…”) i pkt 16.1.1 (mgła z kropelek wody, T = Td) wprost potwierdzają odpowiedź „kondensacji pary wodnej”. Pułapkę o zadymieniu potwierdza pkt 16.1.4, cytaty są dosłowne.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "aec52110594e568d",
+  "verdict": "PASS"
+ },
+ "PL050-0045#941e0100": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne z #28d18007, różnią się tylko kropki i końcówka „Zadymienie”. Oryginał jest pełnym draftem.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "1fa98afc6b5c9c6e",
+  "verdict": "PASS"
+ },
+ "PL050-0046#305c0855": {
+  "date": "2026-11-27",
+  "note": "Pkt 16.1.1.1.1 („generally a nighttime occurrence”, „generally clears before noon unless clouds move in”) potwierdza odpowiedź i pułapkę. Nieobowiązkowo: „często nie rozprasza się do wschodu słońca” jest dwuznaczne, a „does not dissipate until after sunrise” lepiej oddaje „często utrzymuje się jeszcze po wschodzie słońca”.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "c0fd9c7125d01947",
+  "verdict": "PASS"
+ },
+ "PL050-0046#8b958cc5": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #305c0855, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "62227c7b144a3e96",
+  "verdict": "PASS"
+ },
+ "PL050-0048#19ca65a9": {
+  "date": "2026-11-27",
+  "note": "Klucz ULC „Po przejściu frontu ciepłego” jest wyjaśniony łańcuchem z pkt 10.2 (front klasyfikuje się według masy, która zastępuje drugą, więc za frontem ciepłym jest ciepłe powietrze), pkt 10.1.2 (ciepłe, wilgotne powietrze nad zimnym podłożem daje mgłę) i pkt 16.1.1.1.2. Wnioskowanie jest uprawnione. Dystraktor „Przed frontem ciepłym” jest słusznie uznany za obronny. Pkt 16.1.1.1.4 mówi, że mgła frontowa powstaje w zimnym powietrzu pod frontem, z odparowania opadów, i jest „most commonly associated with warm fronts”. Pkt 10.2 mówi o opadach „along, and ahead of” frontu ciepłego. disputeNote spełnia STYLE §4: ma około 330 znaków, 2 zdania i formułę „Na egzaminie ULC zaliczana jest odpowiedź z klucza”, nie mówi, że ULC się myli. Oba paragrafy z disputeNote (16.1.1.1.4 i 10.2) są w refs, a 7 cytatów jest dosłownych i w kotwicach. Nieobowiązkowo: w zdaniu 2 pisać „mgła adwekcyjna powstaje”, bo pkt 16.1.1.1.2 dotyczy tylko tego typu. Do refs 16.1.1.1.4 można dodać wiersz „It is most commonly associated with warm fronts”.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "85ebab5b93fdd6a7",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0048#a533d974": {
+  "date": "2026-11-27",
+  "note": "Pytanie „Mgły w niżu powstają:” jest identyczne, a poprawna odpowiedź to w obu kluczach „Po przejściu frontu ciepłego”. Różnią się tylko kropki, a dystraktory są te same, więc sameAs jest słuszne. build (materials.py, w. 851–858) przez alias pokazuje tekst i disputeNote oryginału, dlatego daję PASS, a nie DISPUTED: przy DISPUTED rekord bez własnego disputeNote stałby się unverified.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "fe5d4308c37b5fb3",
+  "verdict": "PASS"
+ },
+ "PL050-0050#6b1fa7e7": {
+  "date": "2026-11-27",
+  "note": "Tabela 5-3 w pkt 5.2.6.2 podaje 850 mb = 1500 m (oraz 700 mb = 3000 m i 925 mb = 750 m), a pkt 1.4 mówi, że 1 hPa = 1 mb. Wszystkie cytaty są dosłowne, a pułapka mieści się w jednym zdaniu.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f33504a3389261ed",
+  "verdict": "PASS"
+ },
+ "PL050-0050#bb9257f4": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne z #6b1fa7e7, różnią się tylko kropką. Oryginał jest pełnym draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "3ce0986bfed71bb6",
+  "verdict": "PASS"
+ },
+ "PL050-0052#4001a601": {
+  "date": "2026-11-27",
+  "note": "Pkt 11.2 (3 °C/1000 ft = 9,8 °C/km, rozprężanie odbiera ciepło), pkt 11.3 (LCL, kondensacja, chmura) i pkt 1.4 potwierdzają cały tekst, a 1 °C/100 m to uzasadnione zaokrąglenie. Nieobowiązkowo: zamiast „poziom nasycenia” użyć terminu „poziom kondensacji”. Fraza „a nie ogrzewa” jest drugą pułapką obok zdania „Pułapka:” i można ją skrócić.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "9b0985a9220e1837",
+  "verdict": "PASS"
+ },
+ "PL050-0052#537947ef": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #4001a601, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "0431e0ad5bde6ed5",
+  "verdict": "PASS"
+ },
+ "PL050-0054#58dc4f2b": {
+  "date": "2026-11-27",
+  "note": "Zdanie pierwsze jest złagodzone: pkt 16.1.1.1.2 („usually more extensive and much more persistent than radiation fog”) plus „dlatego klucz ULC wskazuje ją”. Wniosek nie wykracza już poza źródło. Pułapka o mgle z wyparowania zgadza się z pkt 16.1.1.1.5 (wiersz „very shallow, for as the steam rises, it reevaporates”), cytaty są dosłowne i leżą w kotwicach. Nieobowiązkowo: „para ponownie paruje” brzmi niezręcznie (para nie paruje), lepiej „unoszące się kłęby pary ponownie odparowują”.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "4a6253af00d31a2a",
+  "verdict": "PASS"
+ },
+ "PL050-0054#77560b58": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #58dc4f2b, różnią się tylko kropki. Rekord przejmie poprawiony tekst oryginału.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "c6ec6db28e6a323a",
+  "verdict": "PASS"
+ },
+ "PL050-0055#3155f509": {
+  "date": "2026-11-27",
+  "note": "disputeNote usunięto, a odpowiedź „od 0°C do -10°C” stoi wprost w zdaniu pierwszym. Pkt 18.2 („Between 0 and -10 °C clouds consist mainly of supercooled water droplets”), pkt 18.3.4 (clear ice „warmer than -10 °C”, „As clouds get colder, SLWC decreases”) i pkt 18.3.2 („Clear icing is a more hazardous ice type”) przeczytałem w całości. Wnioskowanie jest uprawnione, a 6 cytatów jest dosłownych.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "89b05b717243607a",
+  "verdict": "PASS"
+ },
+ "PL050-0055#eef1e29e": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #3155f509, różnią się tylko zapis „Minus” i kropki. Rekord dziedziczy poprawkę oryginału.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "66de1c8f4df17f43",
+  "verdict": "PASS"
+ },
+ "PL050-0056#c0984f39": {
+  "date": "2026-11-27",
+  "note": "Pkt 18.3.6 (od śladowego w małych Cu do silnego w TCu i Cb) i pkt 13.4.2.3 („can pose a serious icing problem” w Ns) potwierdzają klucz „Cb, Ns”. Pułapkę o Ci i Cs potwierdza pkt 18.3.5, cytaty są dosłowne, a loc najwęższe.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "a86e9d4f2dcdc87d",
+  "verdict": "PASS"
+ },
+ "PL050-0056#ede2b0ab": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #c0984f39, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "c66eba9a8797073b",
+  "verdict": "PASS"
+ },
+ "PL050-0057#1140e846": {
+  "date": "2026-11-27",
+  "note": "Pkt 1.3.1 („begins at the Earth’s surface”, „Almost all weather occurs in this region”) i pkt 1.3.2 potwierdzają odpowiedź i pułapkę. Nieobowiązkowo: trzeci cytat urywa się przed słowem „tropopause”, lepiej wziąć następną linię „layer above is called the tropopause. Both the tropopause and the troposphere are known”.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "26a27f1ddcd0cd7f",
+  "verdict": "PASS"
+ },
+ "PL050-0057#fe69e25d": {
+  "date": "2026-11-27",
+  "note": "To samo pytanie i ta sama poprawna odpowiedź („Troposfera”), różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "4fdccbec21376e01",
+  "verdict": "PASS"
+ },
+ "PL050-0065#05d1b7d8": {
+  "date": "2026-11-27",
+  "note": "Pkt 2.8.3 dosłownie opisuje mechanizm: grunt wypromieniowuje ciepło i ochładza się szybciej, powietrze przy gruncie się ochładza, a kilkaset stóp wyżej temperatura prawie się nie zmienia. Odpowiedź ULC jest rozpoznawalna.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "1bd37721226c1ca3",
+  "verdict": "PASS"
+ },
+ "PL050-0065#aafa49ce": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #05d1b7d8, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "eddc91bf7cd1c26c",
+  "verdict": "PASS"
+ },
+ "PL050-0067#393f0484": {
+  "date": "2026-11-27",
+  "note": "„Do 11 km” usunięto, jest „zamglenie (mist)”. Cytat ICAO-ZAL-03 jest dosłowny, mieści się w jednej linii (korpus, w. 1615) i leży w kotwicy „4.6.4.1 lit. b” [118056–118129], liczonej z „b) ” i „; oraz”. Tekst przypisuje Załącznikowi 3 tylko to, że wymienia zamglenia i mgłę jako odrębne zjawiska, i nie sugeruje progów. Pkt 16.1.1 (<5/8 SM, 1 km) i 16.1.2 (≥1 km) są zgodne z korpusem. Nieobowiązkowo: „od 1 km wzwyż” nie ma górnej granicy, a „w tym przy 3000 m” wystarczająco to zawęża.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "7f60ae4e56ce309b",
+  "verdict": "PASS"
+ },
+ "PL050-0067#8325eb1e": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #393f0484, różnią się tylko kropki. Rekord przejmie poprawiony tekst oryginału.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "66b5f6670cd19418",
+  "verdict": "PASS"
+ },
+ "PL050-0069#07dc9528": {
+  "date": "2026-11-27",
+  "note": "Pkt 13.4.3.4 („large water drops, snowflakes, snow pellets, and sometimes hail”) wspiera klucz Cb, a pkt 13.4.2.3 („not accompanied by lightning, thunder, or hail”) wspiera pułapkę o Ns.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "3167d5dc896534f9",
+  "verdict": "PASS"
+ },
+ "PL050-0069#e96c4ae5": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #07dc9528, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "9888108460da60e3",
+  "verdict": "PASS"
+ },
+ "PL050-0071#294f538c": {
+  "date": "2026-11-27",
+  "note": "Pkt 14.4 (głęboka ciepła warstwa nad płytką mroźną, „drops freeze on contact with the ground”) wspiera odpowiedź „gołoledź”, a wniosek jest uprawniony. Nieobowiązkowo: „głęboka warstwa cieplejsza” zastąpić „o temperaturze dodatniej” (above freezing), a „warstwa mrozu” zastąpić „warstwa powietrza o temperaturze ujemnej”.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "4ca254d6b65c872d",
+  "verdict": "PASS"
+ },
+ "PL050-0071#88200ab0": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #294f538c, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "a683b630ee2251e8",
+  "verdict": "PASS"
+ },
+ "PL050-0072#0c0abb08": {
+  "date": "2026-11-27",
+  "note": "Pkt 13.4.3.3 wprost potwierdza mżawkę ze St, a pułapkę potwierdzają pkt 13.4.2.3 (ciągły deszcz lub śnieg z Ns) i pkt 13.4.3.4 (opady z Cb zawsze przelotne).",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "6e690caab579a927",
+  "verdict": "PASS"
+ },
+ "PL050-0072#38248317": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #0c0abb08, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "4c12cf1ee7dbdc0e",
+  "verdict": "PASS"
+ },
+ "PL050-0073#35b74b5d": {
+  "date": "2026-11-27",
+  "note": "Pkt 17.2.1 potwierdza Cu (cumuliform jako „signposts” konwekcji) i Cb. Uwaga: w tym samym paragrafie FAA nazywa „thermals” konwekcję suchą, bez chmur; tekst słusznie nie używa tego słowa, przy redakcji nie wolno tłumaczyć „termika” jako „thermals”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "9e63d4268441bca4",
+  "verdict": "PASS"
+ },
+ "PL050-0073#46b3ceeb": {
+  "date": "2026-11-27",
+  "note": "Tekst jak w #35b74b5d, poprawny. Można go zastąpić przez sameAs.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "9e63d4268441bca4",
+  "verdict": "PASS"
+ },
+ "PL050-0074#2356ec7d": {
+  "date": "2026-11-27",
+  "note": "Wniosek złożony z pkt 15.3 (poryw = wahanie prędkości ≥ 10 kt) i pkt 17.1 (turbulencję wywołuje „rapid variation of atmospheric wind velocities”) jest uprawniony, a odpowiedź „wiatry porywiste” jest rozpoznawalna. Osobny tekst jest słuszny, bo klucz różni się od #4e24c336. Nieobowiązkowo: zdanie o turbulencji mechanicznej (pkt 17.2.2) nie łączy się z porywami, warto je powiązać z „małymi wysokościami”.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "ae0c3d26745b6159",
+  "verdict": "PASS"
+ },
+ "PL050-0074#4e24c336": {
+  "date": "2026-11-27",
+  "note": "Pkt 17.1 wspiera odpowiedź „nagłe nasilenia i zmiany prędkości wiatru”, a pkt 17.2.3 i 15.3 są oddane wiernie. Cytaty są dosłowne, a loc najwęższe.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "1e3c2c5880713b50",
+  "verdict": "PASS"
+ },
+ "PL050-0074#e0710afe": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne z #4e24c336, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "8e8666bbd6aac55c",
+  "verdict": "PASS"
+ },
+ "PL050-0076#188aa4d8": {
+  "date": "2026-11-27",
+  "note": "Pułapka jest teraz logiczna i zgodna z pkt 17.2.1 („above the clouds, air generally is smooth”), a kalkę „gładkie” zastąpiło „spokojne”. Odpowiedź ULC „Turbulencja występuje” jest rozpoznawalna w zdaniu pierwszym.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "051600f908a0915b",
+  "verdict": "PASS"
+ },
+ "PL050-0076#bb1faada": {
+  "date": "2026-11-27",
+  "note": "W inventory.json i p03_questions.json q_pl („Podczas termiki z chmurami:”) i wszystkie cztery a_pl, z poprawną odpowiedzią „Turbulencja występuje” na pierwszym miejscu, są identyczne z PL050-0076#188aa4d8. Różnią się tylko kropki. Oryginał ma w P01 status verified, więc sameAs jest poprawne (§5).",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "74991236ad1f6ce6",
+  "verdict": "PASS"
+ },
+ "PL050-0077#6249bf97": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.1.5.9 AC 00-45H („height of the base of the cloud cover”, „recorded in feet above ground level (AGL)”) i tytuł tabeli 13-2 w pkt 13.3 („Height of Cloud Bases above the Surface”) wspierają klucz „od ziemi do dolnej granicy chmur”. Wniosek opisany słowem „czyli” jest uprawniony. Nieobowiązkowo: zamiast „Podobnie” lepiej „Także”.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "ee577eb08368b595",
+  "verdict": "PASS"
+ },
+ "PL050-0077#f110ce2f": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #6249bf97, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "0667990c0f96b904",
+  "verdict": "PASS"
+ },
+ "PL050-0078#8ba37edb": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.6.1.1 AC 00-45H: start ok. 1100 i 2300 UTC, terminy obserwacji 0000 i 1200 UTC. Nieobowiązkowo: ujednolicić zapis godzin („11 i 23 UTC” zamiast „1100 UTC” obok „00 UTC”).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "bc3726c291997656",
+  "verdict": "PASS"
+ },
+ "PL050-0078#cc65e55a": {
+  "date": "2026-11-27",
+  "note": "Tekst jak w #8ba37edb, poprawny. Można go zastąpić przez sameAs.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "bc3726c291997656",
+  "verdict": "PASS"
+ },
+ "PL050-0081#15be8947": {
+  "date": "2026-11-27",
+  "note": "Pkt 11.2 potwierdza wartość 3 °C/1000 ft (9,8 °C/km, ok. 1 °C/100 m) oraz łańcuch: niższe ciśnienie, rozprężanie, ochładzanie. Cytaty są dosłowne.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "410a6775480e33cc",
+  "verdict": "PASS"
+ },
+ "PL050-0081#e4208088": {
+  "date": "2026-11-27",
+  "note": "To samo pytanie i ta sama odpowiedź, różnią się tylko znacznik <sup> i kropka. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "a900282a8fe5263e",
+  "verdict": "PASS"
+ },
+ "PL050-0084#4f22a5b5": {
+  "date": "2026-11-27",
+  "note": "Wniosek jest uprawniony. Pkt 7.3.3 mówi, że tarcie spowalnia wiatr i że jego opór maleje z wysokością aż do zaniku powyżej kilku tysięcy stóp, więc w dolnej atmosferze wiatr z wysokością słabnie mniej, czyli przybiera na sile. Tekst nie podaje tego jako dosłownego zdania źródła. Nieobowiązkowo: dodać z pkt 7.5 „As frictional force slows the wind speed”.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "5ae7d73c98e3f987",
+  "verdict": "PASS"
+ },
+ "PL050-0084#575f177b": {
+  "date": "2026-11-27",
+  "note": "q_pl i poprawna odpowiedź („Wzrasta”) są identyczne z #4f22a5b5, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "39cf95c865fc4e75",
+  "verdict": "PASS"
+ },
+ "PL050-0084#ca43a5a5": {
+  "date": "2026-11-27",
+  "note": "Osobny tekst jest słuszny, bo pytanie nie zawiera „w dolnej atmosferze”. Wniosek z pkt 7.3.3 jest uprawniony jak w #4f22a5b5, a zdanie o prądach strumieniowych (pkt 8.3.1) nie twierdzi więcej niż źródło. Nieobowiązkowo: drugie zdanie słabo łączy się z pierwszym, warto dodać „a więc wiatr najsilniejszy jest wysoko”.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "26fe800b81af3253",
+  "verdict": "PASS"
+ },
+ "PL050-0085#6056b907": {
+  "date": "2026-11-27",
+  "note": "Zawężenie pkt 10.2 do frontu ciepłego jest uprawnione jak w 0020. Zdanie „Wzrost następuje dopiero po przejściu frontu” poprawnie odbiera sens dystraktorowi „początkowo spada a następnie wzrasta”, bo pytanie dotyczy obszaru przed frontem. Osobny tekst zamiast sameAs do 0020 jest słuszny, bo inne są dystraktory.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "ff921d0f985c6523",
+  "verdict": "PASS"
+ },
+ "PL050-0085#dcbca677": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #6056b907, różnią się tylko wielka litera i kropki. Oryginał jest draftem.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "8f7578e086c32b07",
+  "verdict": "PASS"
+ },
+ "PL050-0086#08cb6cae": {
+  "date": "2026-11-27",
+  "note": "Pkt 10.2 potwierdza łagodne nachylenie frontu ciepłego oraz rozległe zachmurzenie warstwowe i opady wzdłuż frontu i przed nim przy stałej równowadze, a odpowiedź „Warstwowe” jest rozpoznawalna. Nieobowiązkowo: zdanie o froncie chłodnym nie łączy się z dystraktorem „Kłębiaste”; dopisać ze źródła „wąski pas przelotnych opadów i burz”.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "c801761d5a90bf68",
+  "verdict": "PASS"
+ },
+ "PL050-0086#b3840840": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #08cb6cae, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "317efe947cff25df",
+  "verdict": "PASS"
+ },
+ "PL050-0089#7e77ce10": {
+  "date": "2026-11-27",
+  "note": "Pkt 2.8.3 (bezchmurne noce, słaby wiatr, ląd) i pkt 12.4.3 (dzień/noc) potwierdzają odpowiedź i pułapkę. Nieobowiązkowo, ale zalecane: „zmniejsza równowagę stałą powietrza” to błędna kolokacja (równowaga stała to stan, nie wielkość); lepiej „zmniejsza stałość równowagi powietrza”.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "ad8f7414469069a2",
+  "verdict": "PASS"
+ },
+ "PL050-0089#9021601a": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #7e77ce10, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "f78e6d72791ccadb",
+  "verdict": "PASS"
+ },
+ "PL050-0090#6a97c8b1": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.6.1 AC 00-45H potwierdza pomiar profili ciśnienia, temperatury i wilgotności, wznoszenie ok. 300 m/min i transmisję do naziemnej anteny. Cytat leży w najwęższym paragrafie (przed 3.6.1.1).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "ea0881ec054ae4f0",
+  "verdict": "PASS"
+ },
+ "PL050-0090#e27fcec4": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne, a oryginał jest draftem.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "1fc269b0dd7bf735",
+  "verdict": "PASS"
+ },
+ "PL050-0091#42a964f6": {
+  "date": "2026-11-27",
+  "note": "Pkt 12.3.3 (gradient superadiabatyczny, większy od suchoadiabatycznego, przyspieszenie cząstki) i pkt 12.3.1 (gradient mniejszy od wilgotnoadiabatycznego to równowaga stała) są zgodne z tekstem. Nieobowiązkowo: FAA nazywa to „absolute instability”, czyli równowagą chwiejną bezwzględną.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "e26538db038d1ec1",
+  "verdict": "PASS"
+ },
+ "PL050-0091#65cdfc6b": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #42a964f6, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "b70352677a165472",
+  "verdict": "PASS"
+ },
+ "PL050-0093#011cb6d5": {
+  "date": "2026-11-27",
+  "note": "Pkt 10.2 („gentle slope… rising along the frontal surface is gradual”, „slopes over the colder… air mass”) wspiera parafrazę „spokojnie wślizguje się nad chłodniejsze powietrze”. Kontrast z gwałtownym wypychaniem przy froncie chłodnym ma oparcie w tym samym punkcie.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "ab79c33e3316c782",
+  "verdict": "PASS"
+ },
+ "PL050-0093#6820f244": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #011cb6d5, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "ff0da21c9546b1d6",
+  "verdict": "PASS"
+ },
+ "PL050-0097#0e015a67": {
+  "date": "2026-11-27",
+  "note": "Obronne są dwie odpowiedzi. Pkt 3.5 definiuje punkt rosy jako temperaturę, przy której para kondensuje „into water (dew)”, co wspiera dystraktor „W której powstaje rosa”, a pkt 3.6 wspiera klucz (różnica temperatury i punktu rosy zero, wilgotność 100 procent, „saturated”). Tekst w pierwszym zdaniu objaśnia klucz z pkt 3.6. disputeNote (ok. 290 znaków) nazywa oba punkty, ma formułę „Na egzaminie ULC zaliczana jest odpowiedź z klucza” i jest zgodny z §4, a pkt 3.5 i 3.6 są w refs z dosłownymi cytatami. Nieobowiązkowo: w pułapce usunąć fragment „a klucz ULC wskazuje sam stan nasycenia”, bo dubluje disputeNote.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "8d20f16b7d47b28e",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0097#9790df96": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź („W której powietrze osiąga stan nasycenia”) są identyczne z #0e015a67, różni je tylko kropka. Rekord dziedziczy spór oryginału.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "3f83b7876ada0cb4",
+  "verdict": "PASS"
+ },
+ "PL050-0098#6dc73332": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.5 potwierdza obie części: chłodzenie do kondensacji i mniejszą zdolność utrzymania pary przy spadku temperatury. Nieobowiązkowo: końcówka „przy punkcie rosy para zaczyna się skraplać” powtarza zdanie pierwsze.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "070fbb9626f82967",
+  "verdict": "PASS"
+ },
+ "PL050-0098#99daedfc": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #6dc73332, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "5e327ac976e0c1f6",
+  "verdict": "PASS"
+ },
+ "PL050-0100#4ce768e7": {
+  "date": "2026-11-27",
+  "note": "Pkt 1.4 podaje 6,5 °C/1000 m, co daje 0,65 °C/100 m, a pkt 11.2 podaje 9,8 °C/km, czyli 0,98 °C/100 m. „W przybliżeniu 1 °C” to uzasadnione zaokrąglenie.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "9408be71576a613e",
+  "verdict": "PASS"
+ },
+ "PL050-0100#bf08506d": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #4ce768e7, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "bbc6c2d19ea7681f",
+  "verdict": "PASS"
+ },
+ "PL050-0102#b1add3cf": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.5 potwierdza definicję i punkt szronu poniżej 0 °C, więc pułapka o 0 °C wynika ze źródła. Cytaty są dosłowne.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "5e58b0ff606023a2",
+  "verdict": "PASS"
+ },
+ "PL050-0102#d7000876": {
+  "date": "2026-11-27",
+  "note": "Pytanie i poprawna odpowiedź są identyczne. Pułapka odnosi się do wariantu „0°C”, który znaczy to samo co „0 stopni” w oryginale. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "ab7beda6415239e8",
+  "verdict": "PASS"
+ },
+ "PL050-0103#a8be3bea": {
+  "date": "2026-11-27",
+  "note": "Pkt 4.3.1 potwierdza ciepły pęcherz powietrza („thermal”) nad podłożem nagrzanym promieniowaniem słonecznym w ciepłe, słoneczne dni, a drugie zdanie jest dosłownie w pkt 17.2.1. Nieobowiązkowo: „w słoneczny dzień” uzupełnić o „ciepły” („On warm sunny days”).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "9a8839e51b7a866a",
+  "verdict": "PASS"
+ },
+ "PL050-0103#db5c9b31": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #a8be3bea, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "847509d575659b15",
+  "verdict": "PASS"
+ },
+ "PL050-0104#1f524950": {
+  "date": "2026-11-27",
+  "note": "Pkt 1.3.1 potwierdza spadek wysokości troposfery od równika do biegunów oraz wartości 18–20, 9 i 6 km, a tropopauza jest tam granicą nad troposferą. Nieobowiązkowo: zakres zapisać z półpauzą („18–20 km”).",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "530674189f731e8b",
+  "verdict": "PASS"
+ },
+ "PL050-0104#23745a55": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #1f524950, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "4054d15089430115",
+  "verdict": "PASS"
+ },
+ "PL050-0106#41dceb0c": {
+  "date": "2026-11-27",
+  "note": "Zdanie pierwsze podaje odpowiedź Cb z pkt 19.1 („invariably produced by a cumulonimbus”) i łączy ją z uskokiem wiatru z pkt 19.6.3 i 19.6.4. Zawężenie „shower and thunderstorm cells” do komórek burzowych jest bezpieczne, bo to podzbiór, a sugestia, że odpowiedź Cu też byłaby dobra, zniknęła. Wszystkie cytaty są dosłowne i w kotwicach. Nieobowiązkowo: zdanie drugie częściowo powtarza pierwsze.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "06abbf481a18d809",
+  "verdict": "PASS"
+ },
+ "PL050-0106#8d233f30": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #41dceb0c, różnią się tylko kropki. Rekord przejmie poprawiony tekst oryginału.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "5fcdc45289e6673c",
+  "verdict": "PASS"
+ },
+ "PL050-0107#5a566c33": {
+  "date": "2026-11-27",
+  "note": "Pkt 1.3.1 (11 km, 36 000 ft) i pkt 1.4 (tropopauza 11 000 m) są zgodne z odpowiedzią, a pułapkę potwierdza pkt 1.3.2. Wszystkie cytaty są dosłowne.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "c680adcd8fee1bb3",
+  "verdict": "PASS"
+ },
+ "PL050-0107#c4e01685": {
+  "date": "2026-11-27",
+  "note": "To samo pytanie i ta sama odpowiedź, różni się tylko wielkość liter. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "29c19a70d08c7293",
+  "verdict": "PASS"
+ },
+ "PL050-0113#ee66154d": {
+  "date": "2026-11-27",
+  "note": "Spór jest zasadny: pytanie nie mówi o wietrze przy ziemi, a według pkt 7.4 powyżej warstwy tarcia wiatr wieje równolegle do izohips, więc dystraktor „wzdłuż izobar” jest obronny. disputeNote jest zgodny z §4 (pkt 7.4 i 7.5 są w refs, jest formuła o kluczu). Nieobowiązkowo: w pułapce napisać „do izohips” zamiast „do izobar”, jak w pkt 7.4 i w disputeNote.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "695caa692f5de211",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0113#f47da348": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #ee66154d, różni je tylko kropka. Rekord dziedziczy spór oryginału.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "3fdec6c0668c2411",
+  "verdict": "PASS"
+ },
+ "PL050-0114#8b34cfea": {
+  "date": "2026-11-27",
+  "note": "Spór jest zasadny z tego samego powodu co w 0113: pkt 7.4 opisuje wiatr równoległy do izohips na wysokości. Tekst objaśnia klucz z pkt 7.5 („counterclockwise and inward”, „toward lower pressure”), pułapkę o kierunku prostopadłym potwierdza pkt 7.3.1, a disputeNote jest zgodny z §4.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "3e12d1222306dbd2",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0114#bc15b2d2": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #8b34cfea, różni je tylko kropka. Rekord dziedziczy spór oryginału.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "f5abbb8e7d98d7b0",
+  "verdict": "PASS"
+ },
+ "PL050-0115#1943397e": {
+  "date": "2026-11-27",
+  "note": "Pkt 7.2 dosłownie podaje „west from 270°” i nazewnictwo według kierunku, z którego wieje wiatr. Nieobowiązkowo: z pułapki usunąć 180°, bo nie ma go wśród odpowiedzi. Kierunku 315° źródło nie podaje, więc słusznie go pominięto.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "4d3b51f1fad10b04",
+  "verdict": "PASS"
+ },
+ "PL050-0115#ca75f9ff": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #1943397e, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d5718fc6140f4fe3",
+  "verdict": "PASS"
+ },
+ "PL050-0116#cb4626ee": {
+  "date": "2026-11-27",
+  "note": "Tabela 5-3 (850 mb = 5000 ft) i pkt 1.4 (1 hPa = 1 mb) wspierają klucz, a analogię „mapa = pogoda na danej wysokości” podaje sam pkt 5.2.6.2 dla 700 mb. Zapis w setkach stóp jest w pkt 5.2.3 AC 00-45H. Nieobowiązkowo: dopisać, że to standard komunikatów AIRMET, bo w tym samym punkcie FAA stosuje przedrostek FL dopiero od 18 000 ft.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "e96a95bc736aa29e",
+  "verdict": "PASS"
+ },
+ "PL050-0116#f8967a83": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #cb4626ee, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "56d071fa552a92e0",
+  "verdict": "PASS"
+ },
+ "PL050-0117#4641e4bf": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.6.1 AC 00-45H (radiosonda mierzy profile ciśnienia, temperatury i wilgotności, a wiatr wyznacza się, śledząc jej pozycję przez GPS) wprost potwierdza odpowiedź „w pomiarach radiosondażowych”. Balon, 300 m/min i naziemna antena są w tym samym akapicie, cytaty są dosłowne, a loc najwęższe. Nieobowiązkowo: zdanie drugie (prędkość wznoszenia, antena) niewiele wnosi do odpowiedzi.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "a695637be3f4914f",
+  "verdict": "PASS"
+ },
+ "PL050-0117#a1ce87b4": {
+  "date": "2026-11-27",
+  "note": "Pytanie, poprawna odpowiedź i dystraktory są identyczne z #4641e4bf, różnią się tylko kropki. Oryginał jest pełnym draftem.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "e881e37cb4861659",
+  "verdict": "PASS"
+ },
+ "PL050-0118#0a9d048b": {
+  "date": "2026-11-27",
+  "note": "Uogólnienie opiera się na jednym przykładzie regionalnym (pkt 21.1.1.1, „outbreak of polar air brings clear skies with excellent visibility”), ale tekst uczciwie zaznacza, że to przykład z południowej Kalifornii, i łączy go z pkt 10.1.1.1. W AC 00-6B nie znalazłem lepszego, ogólnego oparcia (sprawdziłem wszystkie wystąpienia „visibility”). Pułapkę wspierają pkt 10.1.2 i 16.1.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "21f09554746657d5",
+  "verdict": "PASS"
+ },
+ "PL050-0118#6863094e": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #0a9d048b, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "5636efc345ab9d76",
+  "verdict": "PASS"
+ },
+ "PL050-0119#2f50642c": {
+  "date": "2026-11-27",
+  "note": "Pkt 3.4 podaje „usually expressed as a percentage” oraz „does not indicate the actual water vapor content… how close… to saturation”, a gramy wynikają z przykładu w tym samym punkcie. Odpowiedź „Procentach” jest rozpoznawalna.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "c8d303d73f3b8bdd",
+  "verdict": "PASS"
+ },
+ "PL050-0119#97891d1b": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #2f50642c, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "6106e756ea99f7f9",
+  "verdict": "PASS"
+ },
+ "PL050-0122#0d0e8c39": {
+  "date": "2026-11-27",
+  "note": "Pkt 4.3.2 („skew-T diagram can be used to: Determine the freezing level”, przy analizie radiosondażu) i pkt 5.16 (freezing level = wysokość powierzchni 0 °C) uzasadniają klucz „radiosondażowych”. Cytaty są dosłowne, a loc istnieją i są najwęższe.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "13f5bd95d56ce3a2",
+  "verdict": "PASS"
+ },
+ "PL050-0122#ad5809bb": {
+  "date": "2026-11-27",
+  "note": "Pytanie, poprawna odpowiedź i dystraktory są identyczne z #0d0e8c39, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "923d80e9ce9beecb",
+  "verdict": "PASS"
+ },
+ "PL050-0127#02e2acea": {
+  "date": "2026-11-27",
+  "note": "Klucz wspiera pkt 9.3 (bryza morska, „coastal local wind”) i pkt 9.4. Dystraktor o obszarach górzystych jest obronny, bo pkt 9.6 i 9.8 nazywają wiatry dolinne i górskie „valley/mountain breeze”. disputeNote ma pkt 9.3, 9.6 i 9.8 w refs, formułę o kluczu i mieści się w 400 znakach.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "1973008c65177b4a",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0127#37fc5081": {
+  "date": "2026-11-27",
+  "note": "Osobny rekord jest słuszny, bo inny jest dystraktor („jeziora mazurskie”). Pkt 9.5 opisuje bryzę jeziorną znad dużego jeziora, podobną w genezie do morskiej, więc ta odpowiedź jest obronna. disputeNote wiernie oddaje „large lake”, a pkt 9.5 i 9.3 są w refs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d4e1ba1f17cdebab",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0127#cd1df844": {
+  "date": "2026-11-27",
+  "note": "q_pl i wszystkie a_pl (w tym „Na obszarach górzystych i pagórkowatych”) są identyczne z #02e2acea, różnią się tylko kropki. Rekord dziedziczy spór oryginału.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "9fed3c5e35e1b52f",
+  "verdict": "PASS"
+ },
+ "PL050-0129#b750ad12": {
+  "date": "2026-11-27",
+  "note": "Pkt 10.1.1.1 („develops mostly in winter over arctic surfaces of ice and snow”) i pkt 10.1 („source region”) potwierdzają odpowiedź „Arktyka”. Cytaty są dosłowne, a loc jest najwęższy.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "ecb293b1527abed0",
+  "verdict": "PASS"
+ },
+ "PL050-0129#d4eb8383": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #b750ad12, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "206debc867c10811",
+  "verdict": "PASS"
+ },
+ "PL050-0131#375703d8": {
+  "date": "2026-11-27",
+  "note": "Pkt 11.2 potwierdza cząstkę niewysyconą, 3 °C/1000 ft = 9,8 °C/km i ogrzewanie przy opadaniu w tym samym tempie, a pułapkę potwierdza pkt 1.4. 1 °C/100 m to uzasadnione zaokrąglenie.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "36bb9d1286a4378c",
+  "verdict": "PASS"
+ },
+ "PL050-0135#d62de798": {
+  "date": "2026-11-27",
+  "note": "Pkt 13.4.2.3 (Ns to warstwa z opadem padającym mniej więcej ciągle) i pkt 10.2 (zachmurzenie warstwowe z opadami) wspierają klucz „Warstwowych”, a pułapkę o Cu potwierdza pkt 13.4.3.1. Nieobowiązkowo: tabela 13-1 w pkt 13.2 („Nimbus… bring steady precipitation”) jest jeszcze bliższa pytaniu.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "a82a7929bf800cf2",
+  "verdict": "PASS"
+ },
+ "PL050-0137#a0ca25a7": {
+  "date": "2026-11-27",
+  "note": "Spór jest zasadny, bo źródło częściowo przeczy kluczowi. Według pkt 13.4.3.3 St daje najwyżej drobny opad (mżawkę), a według podpisu rysunku 13-7 w pkt 13.4.2.3 As, który zaczyna dawać opad, nazywa się już Ns. Tekst objaśnia, jak St i As łączą się z opadem, a pułapka o Cu i Cb ma refs. disputeNote jest zgodny z §4: pkt 13.4.3.3 i 13.4.2.3 są w refs, jest formuła o kluczu i mieści się w 400 znakach.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "3c29cd74bc855267",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0137#e527a482": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź („St, Ns, As”) są identyczne z #a0ca25a7, różnią się tylko kropki. Rekord dziedziczy spór oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "f8858f3b4ee1b9be",
+  "verdict": "PASS"
+ },
+ "PL050-0138#6b0403b2": {
+  "date": "2026-11-27",
+  "note": "Pkt 13.4.2.3 wprost potwierdza ciągły opad z Ns, a pułapkę potwierdzają pkt 13.4.3.4 (Cb zawsze przelotny) i pkt 13.4.3.2 („Precipitation rarely occurs with stratocumulus”).",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "e1a22875c65f9924",
+  "verdict": "PASS"
+ },
+ "PL050-0138#abc2b4c8": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #6b0403b2, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "bd7821e96b3441f6",
+  "verdict": "PASS"
+ },
+ "PL050-0141#0d6e9f27": {
+  "date": "2026-11-27",
+  "note": "Klucz rzeczywiście koliduje ze źródłem. W pkt 1.4 6,5 °C/km to gradient atmosfery wzorcowej, a według pkt 11.3 gradient wilgotnoadiabatyczny wynosi 4–9,8 °C/km, więc mieści w sobie także odpowiedzi 0,4 i 1 °C/100 m. disputeNote jest zgodny z §4: ma ok. 250 znaków, formułę „Na egzaminie ULC zaliczana jest odpowiedź z klucza”, a oba punkty z niego są w refs. Nieobowiązkowo: dopisać w disputeNote, że 0,4 i 1 °C/100 m to krańce zakresu z pkt 11.3.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "30ba6340d8e604bf",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0145#a7e320a1": {
+  "date": "2026-11-27",
+  "note": "Pkt 17.2.2.1 (chmury lenticularis w grzbietach fal górskich) i pkt 13.4.2.1.1 (Ac lenticularis powstają z ruchów falowych) wprost potwierdzają odpowiedź. Cytaty są dosłowne.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "cecb2590376edae5",
+  "verdict": "PASS"
+ },
+ "PL050-0145#f7ec098e": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #a7e320a1, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "fe8aeecea0b4af87",
+  "verdict": "PASS"
+ },
+ "PL050-0146#f87fca30": {
+  "date": "2026-11-27",
+  "note": "Pkt 12.3.3 (gradient większy od suchoadiabatycznego, energia kinetyczna rośnie z odległością) i pkt 12.3.1 są zgodne z tekstem. Nieobowiązkowo: ujednolicić z 0091 słowo „wychylonej” albo „przesuniętej”.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "01e518e3171023b4",
+  "verdict": "PASS"
+ },
+ "PL050-0147#730ad533": {
+  "date": "2026-11-27",
+  "note": "Spór jest zasadny: pkt 13.4.2.1.1 wymienia obszary „mountainous or hilly” na równi i mówi, że fale mogą wyzwolić wzgórza wysokie na kilka tysięcy stóp, więc dystraktor o terenach pagórkowatych jest obronny. Słowo „głównie” to interpretacja klucza, nie zdanie źródła. disputeNote jest zgodny z §4 (pkt 13.4.2.1.1 i 17.2.2.1 są w refs, ok. 330 znaków).",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "8daa628e4f8cbcdb",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0151#64558352": {
+  "date": "2026-11-27",
+  "note": "Pkt 2.8.3 (temperatura rośnie z wysokością, inwersja przy powierzchni) i pkt 2.8.2 (izoterma) potwierdzają odpowiedź i pułapkę. Część o „spadku temperatury” wynika z definicji.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "016dbad7dcc50f15",
+  "verdict": "PASS"
+ },
+ "PL050-0151#92af4461": {
+  "date": "2026-11-27",
+  "note": "Pytanie, poprawna odpowiedź („Inwersja”) i błędne odpowiedzi są identyczne z #64558352, różnią się tylko kropki i znaczniki <sup>.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "1af9cf8d8456b1cb",
+  "verdict": "PASS"
+ },
+ "PL050-0156#3ea3070f": {
+  "date": "2026-11-27",
+  "note": "Pkt 13.4.2.3 potwierdza ciągły opad z Ns, zagrożenie oblodzeniem przy temperaturze bliskiej zera lub niższej oraz bardzo słabą turbulencję. Nieobowiązkowo: tekst mówi „deszczu lub śniegu”, a pytanie „deszczu ze śniegiem”; warto wprost dodać, że opad mieszany oznacza temperaturę bliską zera (w pkt 13.4.2.3 jest poziom, na którym śnieg topnieje w deszcz).",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "3700fd2ee3235349",
+  "verdict": "PASS"
+ },
+ "PL050-0156#67387431": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #3ea3070f, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "66031d85909428ad",
+  "verdict": "PASS"
+ },
+ "PL050-0158#87ab44e9": {
+  "date": "2026-11-27",
+  "note": "Writer usunął disputeNote i ref FAA 5.13, tekst bez zmian. Klucz „prognozę pogody dla lotniska” wynika wprost z pkt 6.2.1.3 (prognoza dla lotniska wydawana jako TAF, lista elementów a–e) i pkt 6.2.1.2 („warunków meteorologicznych na lotnisku, na określony okres”). Cytaty są dosłowne (wiersze 1825–1826), loc najwęższe.",
+  "portion": "P07",
+  "round": 2,
+  "textSha": "5990ed14cea2e6d1",
+  "verdict": "PASS"
+ },
+ "PL050-0159#4a2baa73": {
+  "date": "2026-11-27",
+  "note": "Tabela A-1 w Appendix A daje dla EMBD „Thunderstorms or cumulonimbus (CB) clouds that are embedded in cloud layers or concealed by haze”, więc odpowiedź „Cb” jest rozpoznawalna. Oba cytaty są dosłownymi podciągami wierszy 8434–8435 i czytają się spójnie mimo przeplatania kolumn, a pkt 5.1.5.1 zawiera „Embedded (EMBD TS)”. Nieobowiązkowo: zdanie drugie (lista terminów, 5.1.5.1) to raczej dopowiedzenie niż uzasadnienie.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "364f8ffab69e238a",
+  "verdict": "PASS"
+ },
+ "PL050-0160#19cbd769": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.2.6.2 mówi, że na mapie powierzchni stałego ciśnienia rysuje się linie jednakowej wysokości („height contours”, „Varying heights of the pressure surface are contoured”). Utożsamienie ich z izohipsami jest poprawne, a pułapkę potwierdza pkt 5.2.5.1.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "273804317c82540c",
+  "verdict": "PASS"
+ },
+ "PL050-0160#ecf6196d": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #19cbd769, różnią się tylko kropki. Oryginał jest draftem.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "ee32883f0a1fcadf",
+  "verdict": "PASS"
+ },
+ "PL050-0163#317d6e06": {
+  "date": "2026-11-27",
+  "note": "Wniosek złożony z kilku punktów jest uprawniony. Pkt 8.3.1 mówi, że prądy strumieniowe podążają za granicami ciepłego i zimnego powietrza, pkt 10.2 nazywa taką granicę frontem, a pkt 8.3.3 umieszcza polarny prąd strumieniowy na 50–60° N/S. Nieobowiązkowo: „jet polarny” to kalka, lepiej „polarny prąd strumieniowy”; związek „granica mas = front” warto podać przed wnioskiem, nie po nim.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "cbae0292a62a6088",
+  "verdict": "PASS"
+ },
+ "PL050-0164#5b850e99": {
+  "date": "2026-11-27",
+  "note": "Usunięto zdanie o FL od 18 000 ft (standard AIRMET w USA), więc nie ma już sprzeczności z pytaniem 0116 o FL050. Tabela 5-3 w pkt 5.2.6.2 („500 mb 18,000 ft 5,500 m”, wysokości ciśnieniowe przybliżone) i pkt 1.4 (1 hPa = 1 mb) wspierają klucz 500 hPa, a pułapkę potwierdzają wiersze 700 mb i 850 mb tej samej tabeli. Tekst ma 2 zdania, wszystkie cytaty są dosłowne.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "fe0f2f2144ef7165",
+  "verdict": "PASS"
+ },
+ "PL050-0165#3fff24a5": {
+  "date": "2026-11-27",
+  "note": "Nowy ref 4.4.2 („Komunikaty z obserwacji specjalnych są wydawane jako:”, wiersz 1523) leży w zdaniu wstępnym 4.4.2, przed lit. a, więc loc jest najwęższe. Pułapka „obserwacje specjalne podaje SPECI” ma teraz pełne oparcie, symetryczne do 4.3.2 dla METAR.",
+  "portion": "P07",
+  "round": 2,
+  "textSha": "7ccaab78c111b227",
+  "verdict": "PASS"
+ },
+ "PL050-0167#6d67e610": {
+  "date": "2026-11-27",
+  "note": "Numer jest inny (0167 zamiast 0135), ale q_pl („Opady ciągłe występują z chmur:”) i wszystkie cztery a_pl, z kluczem „Warstwowych” na pierwszym miejscu, są identyczne z PL050-0135#d62de798. Różnią się tylko kropki. Oryginał jest pełnym draftem.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "b80d0dc4423ae9a9",
+  "verdict": "PASS"
+ },
+ "PL050-0173#28ca44f2": {
+  "date": "2026-11-27",
+  "note": "Pkt 1.4 (6,5 °C/1000 m) i pkt 2.8 (to średnia, temperatura bywa stała lub rośnie) są dobrze przytoczone, cytaty leżą w pkt 2.8 przed pkt 2.8.1. Nieobowiązkowo: „dokładna wartość rzadko występuje” to kalka z „the exact value seldom exists”; lepiej „rzeczywisty gradient rzadko jest dokładnie taki”.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "cec3141aebc06b33",
+  "verdict": "PASS"
+ },
+ "PL050-0173#ba43d39a": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #28ca44f2, różnią się tylko kropką. Oryginał jest draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "b05324619495fdde",
+  "verdict": "PASS"
+ },
+ "PL050-0175#75fb7af4": {
+  "date": "2026-11-27",
+  "note": "Poprawka jest taka sama jak w #393f0484 i została sprawdzona tak samo: cytat ICAO jest dosłowny, w jednej linii i w kotwicy, a ref nie sugeruje progów. „Nie przekracza 1000 m” oddaje sformułowanie klucza ULC, przy „less than 1 km” w pkt 16.1.1. Osobny tekst bez sameAs jest nadal słuszny.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "90a538b43fad9fa5",
+  "verdict": "PASS"
+ },
+ "PL050-0175#b966626a": {
+  "date": "2026-11-27",
+  "note": "Pytanie i odpowiedź są identyczne z #75fb7af4, różnią się tylko kropki. Rekord przejmie poprawiony tekst oryginału.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "d0f5d9f61a83f50a",
+  "verdict": "PASS"
+ },
+ "PL050-0180#b4659bb6": {
+  "date": "2026-11-27",
+  "note": "Pkt 4.6.3.3 („mniejsze niż 1500 m”) wskazuje próg 1500 m, a tekst uczciwie oddaje „mniejsza niż”. Różnica „<” i „≤” dotyczy tylko granicy, a żaden dystraktor (1000, 2000, 3000 m) nie staje się przez nią obronny, więc brak disputeNote jest dopuszczalny. Nieobowiązkowo: dopisać, że chodzi o drogi startowe z 4.6.3.1/4.6.3.2, bo „przez cały czas” bez tego zastrzeżenia brzmi szerzej niż przepis.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "aac8eaa494b415ae",
+  "verdict": "PASS"
+ },
+ "PL050-0182#c47aced2": {
+  "date": "2026-11-27",
+  "note": "Oba cytaty definicji SIGMET to całe wiersze 818 i 819, a leżą w kotwicy „rozdział 1” [49676, 69911]. Walidator (materials.py, wiersze 581–583) zgłosi tylko ostrzeżenie o węższej kotwicy „definicja Centrum pogody kosmicznej”, a nie błąd. Treść jest zgodna z definicją i z uwagą wewnątrz 7.4.1.7, a termin poprawiono na „zjawiskach meteorologicznych”.",
+  "portion": "P07",
+  "round": 2,
+  "textSha": "020cc83eed15fd1f",
+  "verdict": "PASS"
+ },
+ "PL050-0183#64558352": {
+  "date": "2026-11-27",
+  "note": "Inny numer (0183), ale q_pl i wszystkie cztery a_pl są znak w znak identyczne z PL050-0151#64558352, więc to rzeczywiście to samo pytanie pod dwoma numerami. Oryginał jest pełnym draftem.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "1af9cf8d8456b1cb",
+  "verdict": "PASS"
+ },
+ "PL050-0183#92af4461": {
+  "date": "2026-11-27",
+  "note": "q_pl i a_pl są identyczne z PL050-0151#92af4461 (różni się tylko zapis „0,2°C” bez <sup>) i z oryginałem #64558352 co do treści. Poprawna odpowiedź to „Inwersja”.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "1af9cf8d8456b1cb",
+  "verdict": "PASS"
+ },
+ "PL050-0185#2bf6074e": {
+  "date": "2026-11-27",
+  "note": "Pkt 5.13.2.12.2 („one hour or less in each instance”, „less than half of the period”, w TEMPO są tylko elementy zmieniane chwilowo) wspiera odpowiedź, a tekst wiernie pisze „nie dłużej niż 1 godzinę”. Różnica z kluczem („krócej niż”) dotyczy tylko granicy i nie czyni obronnym dystraktora „krócej niż pół godz.”, więc brak disputeNote jest dopuszczalny. Starszy szablon TAF z Załącznika 3 też mówi „not more than one hour”.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "ef1014e69f0fb18f",
+  "verdict": "PASS"
+ },
+ "PL050-0186#8458ea65": {
+  "date": "2026-11-27",
+  "note": "DisputeNote jest uzasadniony i zgodny z §4: pkt 4.5.1 lit. e) (rodzaj chmur podaje się tylko dla Cb i TCu) jest w refs, a wniosek „OVC 8/8 na 7000 ft → piętro średnie (13.3) → As często pokrywa całe niebo (13.4.2.2)” jest uczciwie podany jako dopasowanie („pasuje do”). Nieobowiązkowo: w disputeNote nazwać Ac, który też jest chmurą piętra średniego (13.4.2) i tworzy warstwy (13.4.2.1), bo to on jest najbardziej obronnym dystraktorem. Można też zacytować wiersz 1034 („coded in hundreds of feet”) jako podstawę odczytu 070 = 7000 ft.",
+  "portion": "P07",
+  "round": 1,
+  "textSha": "7a137131aab3e4ac",
+  "verdict": "DISPUTED"
+ },
+ "PL050-0188#9ce0e450": {
+  "date": "2026-11-27",
+  "note": "Pkt 7.4 dosłownie potwierdza odchylenie o 90°, równowagę sił, wiatr równoległy do izohips i wiatr geostroficzny, a pułapkę potwierdza pkt 7.3.1. Izohipsy dotyczą map górnych, więc kąt przy ziemi (pkt 7.5) nie czyni dystraktora „30°” obronnym.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "21cff13eb1ed61ca",
+  "verdict": "PASS"
+ }
+}

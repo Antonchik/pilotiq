@@ -1,0 +1,519 @@
+{
+  "topic": "ME06",
+  "sections": [
+    {
+      "id": "ME06-1",
+      "status": "disputed",
+      "heading": "Mgła: definicja, widzialność i typy",
+      "body": [
+        "Mgła to widoczny zbiór drobnych kropelek wody, których podstawa leży przy ziemi; zmniejsza widzialność poziomą poniżej 1 km. Powstaje przez kondensację pary wodnej, gdy temperatura powietrza zrównuje się z punktem rosy (lub prawie). Dochodzi do tego przez ochłodzenie powietrza albo dopływ wilgoci.",
+        "- Radiacyjna: powstaje nad lądem, gdy wypromieniowanie ciepła ochładza powietrze do punktu rosy. Sprzyjają jej bezchmurne niebo, słaby wiatr i płytka warstwa wilgotnego powietrza. Zwykle występuje w nocy i ustępuje przed południem.",
+        "- Adwekcyjna: wilgotne powietrze napływa nad chłodniejszą powierzchnię (jest więc od niej cieplejsze) i ochładza się poniżej punktu rosy. Jest zwykle rozleglejsza i znacznie trwalsza niż radiacyjna.",
+        "- Frontowa: opad z ciepłego powietrza wzniesionego nad front może, odparowując w chłodnym powietrzu pod nim (bliskim punktu rosy), je nasycić. Najczęściej towarzyszy frontom ciepłym. Klucz ULC w pytaniu o mgły w niżu przyjmuje mgłę po przejściu frontu ciepłego; według pkt 16.1.1.1.4 i 10.2 mgła frontowa powstaje w chłodnym powietrzu pod frontem, czyli przed nim.",
+        "- Z wyparowania: bardzo zimne powietrze nad względnie ciepłą wodą może się nasycić wilgocią, która z niej wyparuje.",
+        "FAA wymienia też piąty typ: mgłę przy wznoszeniu powietrza po zboczu (upslope fog).",
+        "Wtargnięcie chłodnego powietrza polarnego może przynieść bezchmurne niebo i znakomitą widzialność."
+      ],
+      "disputeNote": "Według pkt 16.1.1.1.4 AC 00-6B (FAA) mgła frontowa powstaje w zimnym powietrzu pod unoszonym ciepłym, gdy odparowujące opady je nasycają, a według pkt 10.2 opady przy froncie ciepłym występują wzdłuż frontu i przed nim, więc odpowiedź „Przed frontem ciepłym” bywa obronna. Na egzaminie ULC zaliczana jest odpowiedź z klucza.",
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1",
+          "quote": "Fog is a visible aggregate of minute water droplets that are based at the Earth’s"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1",
+          "quote": "surface and reduces horizontal visibility to less than 5/8 statute mile (1 kilometer); unlike"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 3.2.4",
+          "quote": "condensation may appear as clouds, fog, mist, dew,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1",
+          "quote": "Fog forms when the temperature and dewpoint of the air become identical (or nearly so)."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1",
+          "quote": "This may occur through cooling of the air to a little beyond its dewpoint (producing"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1",
+          "quote": "radiation fog, advection fog, or upslope fog), or by adding moisture and thereby elevating"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1",
+          "quote": "the dewpoint (producing frontal fog or steam fog)."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.1",
+          "quote": "produced over a land area when radiational cooling reduces the air"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.1",
+          "quote": "temperature to or below its dewpoint. Thus, radiation fog is generally"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.1",
+          "quote": "a nighttime occurrence and often does not dissipate until after sunrise."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.1",
+          "quote": "of relatively moist air beneath a dry layer, 2) clear skies, and 3) light surface"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.1",
+          "quote": "generally clears before noon unless clouds move in over the fog."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.2",
+          "quote": "Advection fog (see Figure 16-2) forms when moist air moves"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.2",
+          "quote": "over a colder surface (see Figure 16-3), and the subsequent cooling of that air"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.2",
+          "quote": "radiation fog. Also, advection fog is usually more extensive and much more"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.2",
+          "quote": "persistent than radiation fog. Advection fog can move in rapidly regardless"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.3",
+          "quote": "Upslope fog forms as a result of moist, stable air being"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.3",
+          "quote": "adiabatically cooled to or below its dewpoint as it moves up sloping terrain."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.4",
+          "quote": "When warm, moist air is lifted over a front, clouds and"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.4",
+          "quote": "precipitation may form. If the cold air below is near its dewpoint, evaporation"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.4",
+          "quote": "(or sublimation) from the precipitation may saturate the cold air and form fog"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.4",
+          "quote": "It is most commonly associated with warm fronts, but can occur"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.5",
+          "quote": "When very cold air moves across relatively warm water, enough"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 16.1.1.1.5",
+          "quote": "moisture may evaporate from the water surface to produce saturation. As the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 10.2",
+          "quote": "layered or stratiform cloudiness and precipitation along, and ahead of, the front if the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 21.1.1.1",
+          "quote": "an occasional wintertime outbreak of polar air brings clear skies with"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 21.1.1.1",
+          "quote": "excellent visibility."
+        }
+      ],
+      "questionKeys": [
+        "PL050-0028#05eee905",
+        "PL050-0028#5dc04a75",
+        "PL050-0043#40fb89b0",
+        "PL050-0043#84d844ff",
+        "PL050-0045#28d18007",
+        "PL050-0045#941e0100",
+        "PL050-0046#305c0855",
+        "PL050-0046#8b958cc5",
+        "PL050-0048#19ca65a9",
+        "PL050-0048#a533d974",
+        "PL050-0054#58dc4f2b",
+        "PL050-0054#77560b58",
+        "PL050-0067#393f0484",
+        "PL050-0067#8325eb1e",
+        "PL050-0118#0a9d048b",
+        "PL050-0118#6863094e",
+        "PL050-0175#75fb7af4",
+        "PL050-0175#b966626a"
+      ]
+    },
+    {
+      "id": "ME06-2",
+      "status": "verified",
+      "heading": "Oblodzenie: temperatury, rodzaje i chmury",
+      "body": [
+        "Oblodzenie płatowca powstaje, gdy przechłodzone krople wody uderzają w samolot i zamarzają; temperatura powietrza musi być wtedy poniżej 0 °C.",
+        "Skład chmury zależy od temperatury: od 0 do -10 °C to głównie przechłodzone krople, od -10 do -20 °C krople współistnieją z kryształkami lodu, a poniżej -20 °C chmury zwykle składają się wyłącznie z kryształków lodu. Prawie całe oblodzenie występuje między 0 a -20 °C; silne prądy wznoszące (np. w Cb) mogą jednak wynieść przechłodzoną wodę nawet do -40 °C.",
+        "- lód chropowaty, mleczny, nieprzezroczysty (rime) tworzą małe krople; sprzyjają mu niższe temperatury, zwykle poniżej -15 °C;",
+        "- lód szklisty, przezroczysty (clear) tworzą duże krople; sprzyjają mu wyższe temperatury, zwykle powyżej -10 °C; jest groźniejszy od rime;",
+        "- lód mieszany (połączenie obu) pojawia się w temperaturach pośrednich.",
+        "Przedziały temperatur to tylko ogólna wskazówka.",
+        "Silne oblodzenie daje Cb (i duże Cu): najsilniejsze jest w górnej części chmury; poważny problem może stwarzać też Ns, gdy temperatura jest bliska zera lub niższa. W innych niskich i średnich chmurach warstwowych oblodzenie jest zwykle śladowe lub słabe, a wysokie chmury lodowe dają go mało.",
+        "Opady marznące (marznący deszcz) zamarzają po zetknięciu z ziemią lub przedmiotami; na ziemi tworzą wtedy gołoledź."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3",
+          "quote": "It occurs when supercooled water droplets strike the airframe and freeze."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.4",
+          "quote": "temperature must be below 0 °C. As clouds get colder, SLWC decreases until only"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.2",
+          "quote": "Supercooled water content of clouds varies with temperature. Between 0 and -10 °C"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.2",
+          "quote": "clouds consist mainly of supercooled water droplets. Between -10 and -20 °C, liquid"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.2",
+          "quote": "droplets coexist with ice crystals. Below -20 °C, clouds are generally composed entirely"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.2",
+          "quote": "of ice crystals. However, strong vertical currents (e.g., cumulonimbus) may carry"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.2",
+          "quote": "supercooled water to great heights where temperatures are as low as -40 °C."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.4",
+          "quote": "ice crystals remain. Thus, almost all icing tends to occur in the temperature interval"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.4",
+          "quote": "between 0 °C and -20 °C, with about half of all reports occurring between -8 °C and -12"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.4",
+          "quote": "In general, rime icing tends to occur at temperatures colder than -15 °C, clear when the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.4",
+          "quote": "temperature is warmer than -10 °C, and mixed ice at temperatures in between. This"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.4",
+          "quote": "is only general guidance. The type of icing will vary depending on the liquid water"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.1",
+          "quote": "Rime ice is rough, milky, and opaque ice formed by the instantaneous"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.1",
+          "quote": "Rime icing formation favors colder temperatures, lower liquid water content, and small"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.2",
+          "quote": "Clear ice (or glaze ice) is a glossy, clear, or translucent ice formed by the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.2",
+          "quote": "relatively slow freezing of large, supercooled water droplets. Clear icing conditions exist"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.2",
+          "quote": "more often in an environment with warmer temperatures, higher liquid water contents,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.2",
+          "quote": "Clear icing is a more hazardous ice type for many reasons. It tends to form horns near the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.3",
+          "quote": "Mixed ice is a mixture of clear ice and rime ice. It forms as an airplane"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.6",
+          "quote": "Icing intensities may range from a trace in small"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.6",
+          "quote": "cumulus to severe in a large towering cumulus or cumulonimbus. Although icing occurs"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.6",
+          "quote": "at all levels above the freezing level in a building cumuliform cloud, it is most intense"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.6",
+          "quote": "in the upper portion of the cloud where the updraft is concentrated and SLDs are"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.5",
+          "quote": "Icing in middle and low-level stratiform clouds is confined,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.5",
+          "quote": "Icing intensity generally ranges from a trace to light, with the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.5",
+          "quote": "High-level stratiform clouds (i.e., at temperatures colder than -20 °C) are"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.5",
+          "quote": "composed mostly of ice crystals and produce little icing."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "produces very little turbulence, but can pose a serious icing problem"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "if temperatures are near or below freezing."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 14.4",
+          "quote": "Freezing rain occurs when there is a deep layer aloft with above freezing temperatures"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 14.4",
+          "quote": "The drops freeze on contact with the ground or exposed"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0055#3155f509",
+        "PL050-0055#eef1e29e",
+        "PL050-0056#c0984f39",
+        "PL050-0056#ede2b0ab",
+        "PL050-0071#294f538c",
+        "PL050-0071#88200ab0"
+      ]
+    },
+    {
+      "id": "ME06-3",
+      "status": "verified",
+      "heading": "Turbulencja, uskok wiatru i porywy w Cb",
+      "body": [
+        "Turbulencja to nieregularny ruch samolotu spowodowany szybkimi zmianami prędkości wiatru. Wywołują ją prądy konwekcyjne, przeszkody w przepływie wiatru (turbulencja mechaniczna) i uskok wiatru, czyli zmiana prędkości i/lub kierunku wiatru.",
+        "Prądy konwekcyjne są najaktywniejsze w ciepłe letnie popołudnia przy słabym wietrze. Kłębiaste chmury (np. Cu) są oznaką turbulencji konwekcyjnej; należy się jej spodziewać pod chmurami i w nich, a nad nimi powietrze jest zwykle spokojne. Cb zapowiada gwałtowną turbulencję.",
+        "Poryw to wahanie prędkości wiatru. Skoro turbulencja wynika z szybkich zmian prędkości wiatru, przy ziemi zdradzają ją nagłe nasilenia i zmiany prędkości wiatru, czyli wiatr porywisty.",
+        "Chwilowe wzrosty prędkości wiatru (porywy) i uskok wiatru towarzyszą chmurze Cb. Groźne wiatry występują w każdej burzy, a przed nią spływa chłodne, porywiste powietrze, którego czoło (front porywów) wywołuje gwałtowne zmiany wiatru przy ziemi. Silne prądy zstępujące (downburst) mogą dawać niskopoziomowy uskok wiatru, szczególnie groźny podczas startu i podejścia do lądowania. Turbulencja występuje w każdej burzy, często silna lub ekstremalna."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.1",
+          "quote": "Aircraft turbulence is irregular motion of an aircraft in flight, especially"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.1",
+          "quote": "when characterized by rapid up-and-down motion caused by a rapid variation"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.1",
+          "quote": "of atmospheric wind velocities. Turbulence varies from annoying bumpiness to severe"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2",
+          "quote": "Turbulence is caused by convective currents (called convective"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2",
+          "quote": "turbulence), obstructions in the wind flow (called mechanical turbulence), and"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 15.6",
+          "quote": "Wind shear is the change in wind speed and/or direction,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.3",
+          "quote": "per unit distance. Wind shear generates turbulence between two wind currents"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "Convective currents are most active on warm summer afternoons when winds are light."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "Billowy cumuliform clouds, usually seen over land during sunny afternoons, are"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "signposts in the sky indicating convective turbulence."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "turbulence beneath or in the clouds, while above the clouds, air generally is smooth"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "cumulonimbus with anvil-like tops. The cumulonimbus gives visual"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 17.2.1",
+          "quote": "warning of violent convective turbulence."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 15.3",
+          "quote": "A gust is a fluctuation of wind speed with variations of 10 knots or more between"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.1",
+          "quote": "A thunderstorm is a local storm, invariably produced by a cumulonimbus"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.1",
+          "quote": "cloud, and always accompanied by lightning and thunder, usually with strong gusts"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.3",
+          "quote": "well in advance of the parent thunderstorm cell, as a mass of cool, gusty air."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.3",
+          "quote": "is called a gust front. Uplift along the gust front may trigger the formation of new cells,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.2",
+          "quote": "Adverse winds are always found within thunderstorms and often many"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.2",
+          "quote": "and immediately behind the gust front is particularly dangerous because this is where"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.2",
+          "quote": "rapid and sometimes drastic changes in surface winds occur."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.3",
+          "quote": "Shower and thunderstorm cells sometimes produce intense downdrafts called"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.3",
+          "quote": "create hazardous conditions for pilots and have been responsible for many low-level wind"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.3",
+          "quote": "shear accidents. Smaller, shorter-lived downbursts are called microbursts."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.3",
+          "quote": "A downburst is especially dangerous to airplanes when it is encountered when climbing"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.3",
+          "quote": "from takeoff or approaching to land. During this phase, the aircraft is operating"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.4",
+          "quote": "Turbulence is present in all thunderstorms. Severe or extreme turbulence"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.4",
+          "quote": "is common. Gust loads can be severe enough to stall an aircraft at maneuvering speed"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0018#4d47243b",
+        "PL050-0018#6bcea65c",
+        "PL050-0074#2356ec7d",
+        "PL050-0074#4e24c336",
+        "PL050-0074#e0710afe",
+        "PL050-0106#41dceb0c",
+        "PL050-0106#8d233f30"
+      ]
+    }
+  ]
+}

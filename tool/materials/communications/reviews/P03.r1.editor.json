@@ -1,0 +1,72 @@
+[
+ {
+  "key": "PL090-0045#433733a8",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0048#4f414e81",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0049#6b9f5dec",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0051#0164a0ff",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0053#3d1ff8ff",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0056#2fc29c57",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0076#a6b32238",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0077#7449ef1e",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0045#4ed1d5b5",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0048#9a4f0ff3",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0049#7a9feedb",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0051#1e24a6d2",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0056#88d211ba",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0077#c0a68876",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

@@ -1,0 +1,172 @@
+[
+{
+"key": "PL080-0077#172d54f7",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0079#a4e947fa",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0079#e0f0e0ad",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0080#f31ce2f2",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0080#17d6754c",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0060#d2b32393",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0060#01d4391e",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0403#0fbf5601",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0498#f1a40be3",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0209#edd7c94a",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0209#b0065625",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0217#5de914d8",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0217#00b7c3df",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0218#ce05015b",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0218#4fcbc0da",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0122#8646f93f",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0122#da238f19",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0123#b88e1dfc",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0123#8a80b724",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0127#3f298092",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0127#ee522bbe",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0132#8f607d63",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0132#0c127233",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0512#b1a432d5",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0513#4366f92b",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0322#d34dcf9a",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0343#25bda4e2",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0688#c3f83552",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0689#26bd0dab",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, claims w granicach źródła."
+},
+{
+"key": "PL080-0520#09429587",
+"verdict": "FIX",
+"note": "Cytaty 2 i 3 (25C l. 8180–8182) dotyczą klap krawędzi natarcia; dopisać, że podręcznik mówi tak o klapach przedniej i tylnej krawędzi."
+},
+{
+"key": "PL080-0210#4d755fbf",
+"verdict": "FIX",
+"note": "Terminologia: ujednolicić „statecznością poprzeczną (lateral stability)” zgodnie z terminem z pytania; usunąć niespójne „boczną”."
+},
+{
+"key": "PL080-0342#20517d07",
+"verdict": "FIX",
+"note": "Część klucza „oddanie drążka” bez pokrycia: dodać/zamienić cytat z 13A Chapter 7 l. 4864 „elevator pressure or by moving the elevator control forward.”"
+},
+{
+"key": "PL080-0692#cb083952",
+"verdict": "FIX",
+"note": "Pułapka wychodzi poza źródło: źródło nie porównuje wybuchowości propanu i butanu. Przeformułować (podręcznik jako powód podaje tylko niższą temperaturę wrzenia) albo usunąć pułapkę."
+},
+{
+"key": "PL080-0444#52f22d24",
+"verdict": "DISPUTED",
+"note": "Spór zasadny: 25C Chapter 11 definiuje power loading jako ciężar/moc, odwrotnie niż klucz."
+}
+]

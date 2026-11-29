@@ -1,0 +1,134 @@
+{
+  "appTitle": "Pilotiq",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "copyright": "© 2023–2026 Anton Antonchik.\nAll rights reserved.",
+  "@copyright": {
+    "description": "Copyright message"
+  },
+  "no": "No",
+  "@no": {
+    "description": "The label for No option"
+  },
+  "subjectsTitle": "Subjects",
+  "@subjectsTitle": {
+    "description": "The title of the subjects screen"
+  },
+  "aboutTitle": "About",
+  "@aboutTitle": {
+    "description": "The title of the about screen"
+  },
+  "airLawSubjectTitle": "Air law",
+  "@airLawSubjectTitle": {
+    "description": "The title of the Air law subject"
+  },
+  "communicationsSubjectTitle": "Communications",
+  "@communicationsSubjectTitle": {
+    "description": "The title of the Communications subject"
+  },
+  "meteorologySubjectTitle": "Meteorology",
+  "@meteorologySubjectTitle": {
+    "description": "The title of the Meteorology subject"
+  },
+  "navigationSubjectTitle": "Navigation",
+  "@navigationSubjectTitle": {
+    "description": "The title of the Navigation subject"
+  },
+  "performanceSubjectTitle": "Performance and flight planning",
+  "@performanceSubjectTitle": {
+    "description": "The title of the Performance subject"
+  },
+  "generalKnowledgeSubjectTitle": "Aircraft general knowledge",
+  "@generalKnowledgeSubjectTitle": {
+    "description": "The title of the Aircraft general knowledge subject"
+  },
+  "humanPerformanceSubjectTitle": "Human performance and limitations",
+  "@humanPerformanceSubjectTitle": {
+    "description": "The title of the Human performance and limitations subject"
+  },
+  "operationalProcedureSubjectTitle": "Operational procedures",
+  "@operationalProcedureSubjectTitle": {
+    "description": "The title of the Operational procedures subject"
+  },
+  "principlesOfFlightSubjectTitle": "Principles of flight",
+  "@principlesOfFlightSubjectTitle": {
+    "description": "The title of the Principles of flight subject"
+  },
+  "airLawSubjectTooltip": "Air law",
+  "@airLawSubjectTooltip": {
+    "description": "The title of the Air law subject"
+  },
+  "communicationsSubjectTooltip": "Communications",
+  "@communicationsSubjectTooltip": {
+    "description": "The title of the Communications subject"
+  },
+  "meteorologySubjectTooltip": "Meteorology",
+  "@meteorologySubjectTooltip": {
+    "description": "The title of the Meteorology subject"
+  },
+  "navigationSubjectTooltip": "Navigation",
+  "@navigationSubjectTooltip": {
+    "description": "The title of the Navigation subject"
+  },
+  "performanceSubjectTooltip": "Performance and flight planning",
+  "@performanceSubjectTooltip": {
+    "description": "The title of the Performance subject"
+  },
+  "generalKnowledgeSubjectTooltip": "Aircraft general knowledge",
+  "@generalKnowledgeSubjectTooltip": {
+    "description": "The title of the Aircraft general knowledge subject"
+  },
+  "humanPerformanceSubjectTooltip": "Human performance and limitations",
+  "@humanPerformanceSubjectTooltip": {
+    "description": "The title of the Human performance and limitations subject"
+  },
+  "operationalProcedureSubjectTooltip": "Operational procedures",
+  "@operationalProcedureSubjectTooltip": {
+    "description": "The title of the Operational procedures subject"
+  },
+  "principlesOfFlightSubjectTooltip": "Principles of flight",
+  "@principlesOfFlightSubjectTooltip": {
+    "description": "The title of the Principles of flight subject"
+  },
+  "returnToSubjectTitle": "Return to subject",
+  "@returnToSubjectTitle": {
+    "description": "The title of the return to subjects button"
+  },
+  "nextQuestion": "Next question",
+  "@nextQuestion": {
+    "description": "The label for the next question button"
+  },
+  "fullQuizTitle": "ALL QUESTIONS",
+  "@fullQuizTitle": {
+    "description": "The label for the Full Quiz"
+  },
+  "examQuizTitle": "EXAM SIMULATOR",
+  "@examQuizTitle": {
+    "description": "The label for the Exam Quiz"
+  },
+  "fullModeDescription": "Practise all questions of the subject and learn from your mistakes.",
+  "@fullModeDescription": {
+    "description": "Description for the All questions mode Quiz"
+  },
+  "examModeDescription": "Simulates the real exam.",
+  "@examModeDescription": {
+    "description": "Description for the Exam mode Quiz"
+  },
+  "goPremiumLabel": "Go Premium!",
+  "@goPremiumLabel": {
+    "description": "Label for Go Premium"
+  },
+  "privacyPolicyLabel": "Privacy Policy",
+  "@privacyPolicyLabel": {
+    "description": "Privacy policy label"
+  },
+  "premiumTitle": "Premium",
+  "@premiumTitle": {
+    "description": "The title of the premium (paywall) screen"
+  },
+  "termsOfServiceLabel": "Terms of Service",
+  "@termsOfServiceLabel": {
+    "description": "The label of the Terms of Service link"
+  }
+}

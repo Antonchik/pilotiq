@@ -1,0 +1,7 @@
+[
+{"key":"PL050-0019#39935955","verdict":"PASS","note":"Nowy cytat „Chart Pressure Altitude (approximate)” jest dosłowny (nagłówek tabeli 5-3 w pkt 5.2.6.2) i potwierdza słowo „około”, a powtórzone zdanie zniknęło. Nieobowiązkowo: „dlatego” w zdaniu drugim to słaby związek przyczynowy, wystarczyłoby „Wartości w tabeli 5-3 są przybliżone.”."},
+{"key":"PL050-0019#d5d7eb01","verdict":"PASS","note":"Pytanie i poprawna odpowiedź („850 hPa”) są identyczne z #39935955, różnią się tylko kropką. Oryginał jest pełnym draftem."},
+{"key":"PL050-0012#63c6d4ac","verdict":"DISPUTED","note":"Writer dobrze odczytał klucz: pierwsza w a_pl jest „Grupy chmur o budowie pionowej”, a „Piętra niskiego” to opcja 4. Pkt 13.3 (trzy piętra) i 13.4.3 („Low Clouds. Cumulus (Cu)…”, w następnej linii „are low clouds”) wspierają tę opcję, zdanie o wierzchołkach ma oparcie w pkt 13.4.3 („tops may reach into the middle and high levels”), a disputeNote jest zgodny z §4 i ma oba punkty w refs."},
+{"key":"PL050-0012#f9dd83fc","verdict":"PASS","note":"Pytanie i odpowiedź są identyczne z #63c6d4ac (różni je tylko kropka), więc sameAs jest poprawne. Rekord nie ma własnego disputeNote, dlatego daję PASS, a status sporny powinien dziedziczyć od oryginału."},
+{"key":"PL050-0076#188aa4d8","verdict":"PASS","note":"Pułapka jest teraz logiczna i zgodna z pkt 17.2.1 („above the clouds, air generally is smooth”), a kalkę „gładkie” zastąpiło „spokojne”. Odpowiedź ULC „Turbulencja występuje” jest rozpoznawalna w zdaniu pierwszym."}
+]

@@ -1,0 +1,82 @@
+[
+{
+"key": "PL010-0144#8920eace",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0146#8418c2c3",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0147#bd2debc1",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0148#8bc50331",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0150#9448007a",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0151#d4863966",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0152#cdf8bd49",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0350#1e07d083",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0355#3433e35e",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0514#5de0da8e",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0520#010a0ea1",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0522#5f4bec9a",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0597#77740433",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0598#43478e3d",
+"verdict": "PASS",
+"note": "Wartości zgodne z tabelą S5-1, brak ślepych odwołań, cytaty dosłowne."
+},
+{
+"key": "PL010-0153#d39df1ba",
+"verdict": "FIX",
+"note": "Pułapka nieprecyzyjna: 300 m nad przeszkodą w nocy dotyczy tylko terenu innego niż wyżynny i górski (SERA.5005(c)(5)(ii)); nad wyżynnym i górskim 600 m (c)(5)(i), linia 614. Dopisać zastrzeżenie i ref SERA.5005(c)(5)(i) z cytatem; limit 700 znaków."
+},
+{
+"key": "PL010-0524#ae7ee2fc",
+"verdict": "FIX",
+"note": "Spór nadal zasadny. Sprzeczność w tekście: zdanie 2 podaje 300 m w pionie od chmur w klasach C i D, a pułapka twierdzi, że przepisy nie wiążą lotu nocnego z wysokością pod pułapem chmur — 300 m to odległość od chmur z tabeli S5-1 (A–E), nie odrębny warunek. Przeformułować lub usunąć pułapkę; „C i D” zastąpić „A–E”. disputeNote ≤400 znaków."
+}
+]

@@ -1,0 +1,4 @@
+[
+{"key":"PL050-0164#5b850e99","verdict":"PASS","note":"Usunięto zdanie o FL od 18 000 ft (standard AIRMET w USA), więc nie ma już sprzeczności z pytaniem 0116 o FL050. Tabela 5-3 w pkt 5.2.6.2 („500 mb 18,000 ft 5,500 m”, wysokości ciśnieniowe przybliżone) i pkt 1.4 (1 hPa = 1 mb) wspierają klucz 500 hPa, a pułapkę potwierdzają wiersze 700 mb i 850 mb tej samej tabeli. Tekst ma 2 zdania, wszystkie cytaty są dosłowne."},
+{"key":"PL050-0076#bb1faada","verdict":"PASS","note":"W inventory.json i p03_questions.json q_pl („Podczas termiki z chmurami:”) i wszystkie cztery a_pl, z poprawną odpowiedzią „Turbulencja występuje” na pierwszym miejscu, są identyczne z PL050-0076#188aa4d8. Różnią się tylko kropki. Oryginał ma w P01 status verified, więc sameAs jest poprawne (§5)."}
+]

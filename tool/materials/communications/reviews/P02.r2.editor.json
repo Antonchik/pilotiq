@@ -1,0 +1,37 @@
+[
+ {
+  "key": "PL090-0016#131e866a",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL090-0047#168fd7a1",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL090-0047#31aa5bdc",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL090-0058#0d85c91a",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL090-0062#b7c02408",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS."
+ },
+ {
+  "key": "PL090-0016#c5643e10",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0058#4f89fb74",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

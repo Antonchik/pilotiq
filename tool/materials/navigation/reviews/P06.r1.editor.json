@@ -1,0 +1,82 @@
+[
+{
+"key": "PL060-0069#6a8165c8",
+"verdict": "PASS",
+"note": "Cytaty dosłowne w Chapter 16. Klucz NM/h rozpoznawalny."
+},
+{
+"key": "PL060-0069#82d4b76c",
+"verdict": "PASS",
+"note": "sameAs zasadny."
+},
+{
+"key": "PL060-0069#cc97a4f3",
+"verdict": "PASS",
+"note": "sameAs zasadny (rawMixed)."
+},
+{
+"key": "PL060-0071#92ebefa3",
+"verdict": "PASS",
+"note": "Cytaty dosłowne; wniosek własny oznaczony."
+},
+{
+"key": "PL060-0071#b0072e02",
+"verdict": "PASS",
+"note": "sameAs zasadny."
+},
+{
+"key": "PL060-0071#df6f18b6",
+"verdict": "PASS",
+"note": "sameAs zasadny."
+},
+{
+"key": "PL060-0072#973954b6",
+"verdict": "PASS",
+"note": "Rachunek poprawny: 15×3,6=54 km/h, 54/1,852≈29,2 kt."
+},
+{
+"key": "PL060-0072#c73fd6e4",
+"verdict": "FIX",
+"note": "disputeNote niezasadny wg §4: 30 jest najbliższe 29,2 i żadna inna odpowiedź nie jest do obrony. Usunąć disputeNote, zostawić text i refs."
+},
+{
+"key": "PL060-0130#bc3a403a",
+"verdict": "FIX",
+"note": "Cytat „Hg = 1,013.2 mb (hPa)” nie zawiera liczby 29.92; rozszerzyć do „29.92 \"Hg = 1,013.2 mb (hPa)” z wiersza 16079; ujednolicić zapis „29,92 inHg”; rozdzielić zbitkę „rozdziału 12 29.92”."
+},
+{
+"key": "PL060-0130#e9e10525",
+"verdict": "PASS",
+"note": "sameAs zasadny."
+},
+{
+"key": "PL060-0151#6b850a75",
+"verdict": "PASS",
+"note": "2×10000 cm=200 m; cytat dosłowny."
+},
+{
+"key": "PL060-0152#76543ebd",
+"verdict": "PASS",
+"note": "Rachunek poprawny: 54 km / (1/3 h) = 162 km/h."
+},
+{
+"key": "PL060-0153#cabef529",
+"verdict": "PASS",
+"note": "20×10000 cm=2 km."
+},
+{
+"key": "PL060-0246#911a1232",
+"verdict": "PASS",
+"note": "Cytaty dosłowne; tłumaczenie ADF=radiokompas zaznaczone."
+},
+{
+"key": "PL060-0248#f1ede734",
+"verdict": "PASS",
+"note": "Cytaty dosłowne; pułapka dotyczy błędnej odpowiedzi."
+},
+{
+"key": "PL060-0249#383b0c42",
+"verdict": "PASS",
+"note": "Cytaty dosłowne; wniosek własny oznaczony."
+}
+]

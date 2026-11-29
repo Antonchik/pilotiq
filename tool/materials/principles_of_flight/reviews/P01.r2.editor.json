@@ -1,0 +1,52 @@
+[
+ {
+  "key": "PL080-0009#047e9e37",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL080-0102#88376502",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL080-0021#83ae5ad5",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL080-0124#8ca0a7b3",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL080-0019#d3908d07",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL080-0020#368a1e3e",
+  "verdict": "PASS",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne)."
+ },
+ {
+  "key": "PL080-0009#5103af6f",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ },
+ {
+  "key": "PL080-0102#9a89d875",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ },
+ {
+  "key": "PL080-0021#bb1a4112",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ },
+ {
+  "key": "PL080-0124#ccb3543d",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy PASS oryginału."
+ }
+]

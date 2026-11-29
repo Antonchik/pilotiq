@@ -1,0 +1,17 @@
+[
+{
+"key": "PL040-0057#edc1ca24",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0056#e1bfdbb3",
+"verdict": "DISPUTED",
+"note": "Spór zasadny: klasa 2 wg MED.B.070(b)(2)(i) to 0,5 w każdym oku i 0,7 obuocznie; 0,8 brak."
+},
+{
+"key": "PL040-0048#261307ce",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+}
+]

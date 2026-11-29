@@ -1,0 +1,117 @@
+[
+ {
+  "key": "PL090-0016#131e866a",
+  "verdict": "FIX",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0017#41b50fd5",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0018#33c054ab",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0022#78592087",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0047#168fd7a1",
+  "verdict": "FIX",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0047#31aa5bdc",
+  "verdict": "FIX",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0070#8f4c3b92",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0071#c12767df",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0073#210712a7",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0055#caf0edeb",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0057#6c0e19ba",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0058#0d85c91a",
+  "verdict": "FIX",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0062#b7c02408",
+  "verdict": "FIX",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0066#19eebf4a",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0072#1860917f",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL090-0016#c5643e10",
+  "verdict": "FIX",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0017#d11c1ef6",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0018#f75f6db8",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0070#a947731b",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0073#76fbf254",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0057#f01e9676",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0058#4f89fb74",
+  "verdict": "FIX",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL090-0066#b96e1c33",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

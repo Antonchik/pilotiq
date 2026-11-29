@@ -1,0 +1,107 @@
+[
+ {
+  "key": "PL030-0025#5261d23f",
+  "verdict": "FIX",
+  "note": "Dodać refs Ch4 „29.92 \"Hg (1,013.2 mb)” (l. 4192) i Ch12 „1,013.2 mb (hPa)” (l. 16079) dla mb = hPa; Ch4 „Density altitude is determined by first finding pressure” (l. 4191) dla wysokości gęstościowej."
+ },
+ {
+  "key": "PL030-0027#b90495f1",
+  "verdict": "FIX",
+  "note": "Dodać refs Ch5 „drag is only 1.4 percent” (l. 5165) i „ground effect with a deficiency of speed, the greater induced” (l. 5220); opcjonalnie usunąć zdanie o braku terminu."
+ },
+ {
+  "key": "PL030-0028#7d6957c2",
+  "verdict": "FIX",
+  "note": "„zmienia się trójwymiarowy opływ” spoza źródła: przeformułować (zmniejszenie wirów brzegowych zmienia rozkład siły nośnej wzdłuż rozpiętości) i dodać ref Ch5 „reduction of the wingtip vortices due to ground effect alters” (l. 5178)."
+ },
+ {
+  "key": "PL030-0227#f72d741d",
+  "verdict": "FIX",
+  "note": "Dodać refs Ch3: „Balloon flight manuals list the maximum launch winds” (l. 1751), „Balloons do not fly in significant (or unstable) weather.” (l. 1754), zdanie o przestrzeni powietrznej (l. 1802), „potential landing sites” (l. 1830); „niebezpiecznej, niestabilnej pogodzie” → „znaczącej (niestabilnej) pogodzie”."
+ },
+ {
+  "key": "PL030-0009#81bddb1c",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0010#0ad9f8fe",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0011#1bac10fe",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0012#090f47e9",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0019#5b84bf10",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0034#d3d6b86f",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0062#8d903384",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0063#18a91376",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0078#79220f67",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0085#940a3703",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0086#7978b1b8",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0228#ff348052",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, rachunki zgodne z kluczem)."
+ },
+ {
+  "key": "PL030-0010#e6bc1e06",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL030-0011#5c9f11cd",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL030-0012#591c8f4c",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL030-0085#920ccd70",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL030-0086#e3b68db0",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ }
+]

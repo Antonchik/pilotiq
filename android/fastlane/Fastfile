@@ -1,0 +1,33 @@
+default_platform(:android)
+
+# Ключ сервисного аккаунта лежит вне репозитория (~/keys).
+KEY = File.expand_path(ENV.fetch("PLAY_JSON_KEY_PATH", Dir.glob(File.expand_path("~/keys/play-publisher-*.json")).first.to_s))
+
+platform :android do
+  desc "Проверить метаданные на сервере Google Play, ничего не сохраняя"
+  lane :validate do
+    supply(json_key: KEY, package_name: "antonchik.anton.pilotiq", metadata_path: "fastlane/metadata/android",
+           skip_upload_apk: true, skip_upload_aab: true, skip_upload_images: true,
+           skip_upload_screenshots: true, skip_upload_changelogs: true, validate_only: true)
+  end
+
+  desc "ОПУБЛИКУЕТ тексты карточки приложения (она общая для всех версий, видна сразу) — запускать только после выхода 2.0"
+  lane :metadata do
+    supply(json_key: KEY, package_name: "antonchik.anton.pilotiq", metadata_path: "fastlane/metadata/android",
+           skip_upload_apk: true, skip_upload_aab: true, skip_upload_images: true, skip_upload_screenshots: true, skip_upload_changelogs: true)
+  end
+  desc "Загрузить AAB во внутреннее тестирование (не публичный выпуск)"
+  lane :internal do
+    supply(json_key: KEY, package_name: "antonchik.anton.pilotiq", track: "internal",
+           aab: "../build/app/outputs/bundle/release/app-release.aab", release_status: "completed",
+           skip_upload_metadata: true, skip_upload_images: true, skip_upload_screenshots: true,
+           skip_upload_changelogs: true)
+  end
+
+  desc "Production release 29 with the store listing, 20% rollout; with managed publishing it waits for Publish"
+  lane :production do
+    supply(json_key: KEY, package_name: "antonchik.anton.pilotiq", metadata_path: "fastlane/metadata/android",
+           track: "internal", track_promote_to: "production", version_code: 29, skip_upload_aab: true, skip_upload_apk: true,
+           release_status: "inProgress", rollout: "0.2")
+  end
+end

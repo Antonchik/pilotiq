@@ -1,0 +1,4 @@
+[
+{"key":"ME04-1","verdict":"PASS","note":"Wszystkie trzy poprawki wprowadzono poprawnie: „duża ilość powietrza”, „tym bardziej prawdopodobne, że przejmie jego cechy” (zgodnie z „the more likely it will acquire”) i „praktycznie nie powstaje”. Po usunięciu „forms.” i „other (see Figure 10-4).” twierdzenia nadal mają oparcie w cytatach „Note: Maritime Arctic (mA) is not listed since it seldom, if ever,” oraz „…is replacing the” z linii poprzednich. `body` liczy 176 słów (licząc po białych znakach, z myślnikami), a klucze 0020, 0025, 0085 i 0129 nadal wynikają z treści."},
+{"key":"ME04-2","verdict":"PASS","note":"Po usunięciu „front.” zdanie o chmurach i opadach przy okluzji nadal wspiera cytat „in the areas of frontal lift along, ahead of, and behind the surface position of an occluded” (pkt 10.2). `body` się nie zmieniło i liczy 133 słowa, a klucze 0033, 0086 i 0093 nadal wynikają z treści."}
+]

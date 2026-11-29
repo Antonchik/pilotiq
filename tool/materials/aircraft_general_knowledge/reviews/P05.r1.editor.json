@@ -1,0 +1,162 @@
+[
+{
+"key": "PL020-0044#134f1aea",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0044#a5e8ede5",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL020-0052#eb6ea153",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0058#683652c5",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0062#db790670",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0065#9d27953c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0073#185fc213",
+"verdict": "FIX",
+"note": "Pułapka nie rozróżnia: oprzeć na źródle, że EGT służy głównie do regulacji składu mieszanki (25C Ch7 l.9277 „accurate in indicating the correct fuel-air mixture setting.” lub l.9276 „for regulating the fuel-air mixture.”) albo uczciwie napisać, że podręczniki nie stawiają temperatury oleju ponad EGT."
+},
+{
+"key": "PL020-0080#bef16ffa",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0103#164c3fe7",
+"verdict": "FIX",
+"note": "Zamienić „ciśnienie oleju jest najważniejszym przyrządem” na „manometr ciśnienia oleju jest najważniejszym przyrządem”."
+},
+{
+"key": "PL020-0104#2d45fcd8",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0109#08c6f01b",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0163#1f808cb2",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0164#5c4886a8",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0214#e748267c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0219#f45b3356",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0038#b9d009cf",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0041#1e34e289",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0043#3ed443ee",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL020-0043#4ee32524",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL020-0051#13d9524d",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL025-0016#d9c65162",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL025-0018#4974c7df",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL025-0019#1bdce232",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL025-0022#39f501ba",
+"verdict": "FIX",
+"note": "„Wręgi” wyprowadzono z opisu konstrukcji półskorupowej (pasuje do błędnej odpowiedzi); zamiast cytatów l.3586–3587 użyć słowniczka 25C (l.27110–27113 „stresses. Monocoque fuselage design may include bulkheads” / „but not stringers.”) z loc Appendix C; zdanie o laminatach zostawić."
+},
+{
+"key": "PL025-0023#4e6bb7cc",
+"verdict": "FIX",
+"note": "Utożsamienie klapki odciążającej z trim tab ryzykowne; oprzeć tekst na servo tab (13A Ch2 l.182 „A servo tab relieves”), dopisać że to własne odwzorowanie terminu; zastrzeżenie o lotkach zostawić."
+},
+{
+"key": "PL024-0001#c4c1ccc5",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL024-0002#7e5eed34",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL024-0003#7bc45fdf",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL024-0005#be2b69cf",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL021-0010#aaddc338",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL021-0011#604715df",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL021-0014#18146fd6",
+"verdict": "PASS",
+"note": "ok"
+}
+]

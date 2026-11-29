@@ -1,0 +1,3 @@
+[
+{"key":"ME08-2","verdict":"PASS","note":"Poprawione zdanie wiernie oddaje uwagę do 7.4.1.7: SIGMET dotyczą przestrzeni w granicach bocznych FIR, a obejmują konkretne obszary i/lub poziomy lotu. Nowy cytat jest dosłownym podciągiem wiersza 1996 i leży w kotwicy 7.4.1.7 [145803, 146415], która kończy się przed 7.4.2 i zawiera całą uwagę. Klucz 0182 („dla przestrzeni powietrznej lub trasy”) nadal wynika z treści („na trasie”, „przestrzeni w granicach bocznych FIR”). Body ma 134 słowa. Nieobowiązkowo: drugie zdanie zaczyna się od „Dotyczy”, choć to samo słowo stoi już w zdaniu pierwszym; można napisać „Odnosi się do przestrzeni powietrznej w granicach bocznych FIR…”."}
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "key": "PL040-0025#05f19be9",
+  "verdict": "FIX",
+  "note": "Dodać ref Ch17 „receiving conflicting messages about the state of the body.” (l. 23675) i „of motion sickness include general discomfort, nausea,” (l. 23685) lub usunąć nudności; odpowiedź ULC (synonim choroby lokomocyjnej) do zdania 1."
+ },
+ {
+  "key": "PL040-0008#c9adcfd9",
+  "verdict": "PASS",
+  "note": "Cytaty dosłowne (11A Ch9, 25C Ch17); opcjonalnie „orzeczenie lekarskie (medical certificate)” i odpowiedź ULC w zdaniu 1."
+ },
+ {
+  "key": "PL040-0009#6db3e0d4",
+  "verdict": "PASS",
+  "note": "Jak PL040-0008#c9adcfd9."
+ },
+ {
+  "key": "PL040-0010#28db4f1f",
+  "verdict": "FIX",
+  "note": "Dodać ref „of histotoxic hypoxia.” (l. 7419) i rozszerzyć cytat do całej l. 7417 (obejmuje „two drinks may”)."
+ },
+ {
+  "key": "PL040-0002#b6a37b82",
+  "verdict": "FIX",
+  "note": "Dodać ref Ch17 „While the cones adapt rapidly to changes in light intensities,” (l. 24357), oprzeć na nim uogólnienie do danego oświetlenia, usunąć zastrzeżenie „podręcznik definiuje wprost tylko adaptację do ciemności”, odpowiedź ULC w zdaniu 1; nie cytować glosariusza."
+ },
+ {
+  "key": "PL040-0005#e129d5d5",
+  "verdict": "FIX",
+  "note": "Jak PL040-0002#b6a37b82."
+ }
+]

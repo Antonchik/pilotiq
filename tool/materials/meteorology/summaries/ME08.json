@@ -1,0 +1,276 @@
+{
+  "topic": "ME08",
+  "sections": [
+    {
+      "id": "ME08-1",
+      "status": "disputed",
+      "heading": "Obserwacje i komunikaty: radiosonda, METAR, SPECI, RVR, OVC",
+      "body": [
+        "Rozkład temperatury z wysokością oraz wiatry i temperaturę na wyższych wysokościach mierzy się w pomiarach radiosondażowych: radiosonda zawieszona pod balonem mierzy profile ciśnienia, temperatury i wilgotności, a wiatr wyznacza się, śledząc jej położenie przez GPS. Z radiosondażu na wykresie skew-T wyznacza się też poziom zamarzania, czyli wysokość izotermy 0 °C. Balony startują dwa razy na dobę, około 1100 i 2300 UTC, a dane dostają terminy obserwacji 00 UTC i 12 UTC.",
+        "METAR podaje obserwacje regularne, a SPECI – specjalne; oba rozpowszechnia się poza lotnisko macierzyste, a SPECI jest wydawany, jeżeli METAR nie są wydawane w odstępach półgodzinnych.",
+        "RVR to zasięg widzialności wzdłuż drogi startowej: odległość, w której pilot na linii środkowej drogi startowej może zobaczyć jej oznakowanie lub światła. Podaje się go w metrach przez cały czas, gdy widzialność lub RVR jest mniejsza niż 1500 m.",
+        "Grupa OVC070 oznacza zachmurzenie całkowite (8/8) z podstawą na 7000 ft nad gruntem. Klucz ULC przyjmuje dla OVC070 chmury As (piętro średnie, podstawy od ok. 6500 ft); według Załącznika 3 rodzaj chmur podaje się w komunikacie tylko dla Cb i Cu congestus."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.6.1",
+          "quote": "radiosonde measure profiles of pressure, temperature, and moisture."
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.6.1",
+          "quote": "500 g) that is suspended below a large balloon inflated with hydrogen or helium gas. As"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.6.1",
+          "quote": "Wind speed and direction aloft are also obtained by tracking the"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.6.1",
+          "quote": "position of the radiosonde in flight using Global Positioning Satellites (GPS)."
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.6.1.1",
+          "quote": "Weather balloons with radiosondes are launched twice a day worldwide from"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.6.1.1",
+          "quote": "at around 1100 UTC and 2300 UTC. It takes approximately"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.6.1.1",
+          "quote": "collected is assigned the observation times of 1200 UTC and 0000 UTC."
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 4.3.2",
+          "quote": "A common means of analyzing radiosonde observations (see paragraph 3.6.1) is the"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 4.3.2",
+          "quote": "skew-T diagram (see Figure 4-22, Skew-T Diagram"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 4.3.2",
+          "quote": "Determine the freezing level (or levels);"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 5.16",
+          "quote": "The freezing level is the lowest altitude in the atmosphere over a given location at which"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 5.16",
+          "quote": "the air temperature reaches 0 °C. This altitude is also known as the height of the 0 °C"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "4.3.2",
+          "quote": "Komunikaty z obserwacji regularnych są wydawane jako:"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "4.3.2 lit. b",
+          "quote": "komunikaty METAR do rozpowszechniania poza lotnisko macierzyste"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "4.4.2",
+          "quote": "Komunikaty z obserwacji specjalnych są wydawane jako:"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "4.4.2 lit. b",
+          "quote": "komunikaty SPECI do rozpowszechniania poza lotnisko macierzyste"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "4.4.2 lit. b",
+          "quote": "jeżeli komunikaty METAR nie są wydawane w"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "4.4.2 lit. b",
+          "quote": "odstępach półgodzinnych."
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "rozdział 1",
+          "quote": "Zasięg widzialności wzdłuż drogi startowej (RVR)/Runway visual range (RVR). Zakres odległości, w której"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "rozdział 1",
+          "quote": "pilot statku powietrznego znajdującego się na linii środkowej drogi startowej, może zobaczyć oznakowanie"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "rozdział 1",
+          "quote": "nawierzchni drogi startowej, światła krawędziowe lub światła linii środkowej drogi startowej."
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "4.6.3.3",
+          "quote": "metrach przez cały czas, kiedy widzialność lub zasięg widzialności wzdłuż drogi startowej są mniejsze niż 1500 m."
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.1.5.9",
+          "quote": "OVC Overcast 8/8"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.1.5.9",
+          "quote": "The height of the layer is recorded in feet above ground level (AGL)."
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.1.5.9",
+          "quote": "The height is coded in hundreds of feet above the surface using three digits in"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.3",
+          "quote": "6,500-23,000 ft (2-7 km) 6,500-25,000 ft (2-8 km)"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2",
+          "quote": "Altocumulus (Ac), Altostratus (As), and Nimbostratus (Ns) are mid-level"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "4.5.1 lit. e",
+          "quote": "rodzaj (tylko dla chmur Cumulonimbus i chmur Cumulus congestus)"
+        }
+      ],
+      "disputeNote": "Według pkt 4.5.1 lit. e) Załącznika 3 rodzaj chmur podaje się w komunikacie tylko dla Cumulonimbus i Cumulus congestus, więc sama grupa OVC070 nie koduje As; klucz opiera się na zachmurzeniu całkowitym i wysokości podstawy. Na egzaminie ULC zaliczana jest odpowiedź z klucza.",
+      "questionKeys": [
+        "PL050-0078#8ba37edb",
+        "PL050-0078#cc65e55a",
+        "PL050-0090#6a97c8b1",
+        "PL050-0090#e27fcec4",
+        "PL050-0117#4641e4bf",
+        "PL050-0117#a1ce87b4",
+        "PL050-0122#0d0e8c39",
+        "PL050-0122#ad5809bb",
+        "PL050-0165#3fff24a5",
+        "PL050-0180#b4659bb6",
+        "PL050-0186#8458ea65"
+      ]
+    },
+    {
+      "id": "ME08-2",
+      "status": "verified",
+      "heading": "Prognozy i ostrzeżenia: TAF, TEMPO, SIGMET, EMBD",
+      "body": [
+        "Prognoza dla lotniska jest wydawana jako komunikat TAF; jest to zwięzłe przedstawienie prognozowanych warunków meteorologicznych na lotnisku na określony okres, wraz z prognozowanymi istotnymi zmianami w okresie ważności.",
+        "Grupa TEMPO w TAF (według AC 00-45H, FAA) opisuje krótkotrwałe zmiany: każda trwa nie dłużej niż godzinę, a łącznie obejmują mniej niż połowę okresu grupy. Podaje się w niej tylko elementy, które mają się chwilowo zmienić.",
+        "Informacja SIGMET, wydawana przez meteorologiczne biuro nadzoru, dotyczy określonych zjawisk meteorologicznych na trasie i innych zjawisk w atmosferze, które mogą mieć wpływ na bezpieczeństwo statków powietrznych. Dotyczy przestrzeni w granicach bocznych FIR, a obejmuje konkretne obszary lub poziomy lotu, na które wpływają te zjawiska.",
+        "Skrót EMBD, używany w prognozach i informacjach trasowych (m.in. w SIGMET), oznacza burze lub chmury Cb zatopione w warstwach innych chmur albo ukryte w zmętnieniu (haze)."
+      ],
+      "refs": [
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "6.2.1.2",
+          "quote": "początkiem jej okresu ważności i składa się ze zwięzłego przedstawienia prognozowanych warunków"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "6.2.1.2",
+          "quote": "meteorologicznych na lotnisku, na określony okres."
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "6.2.1.3",
+          "quote": "Prognoza dla lotniska oraz jej zmiana jest wydawana jako komunikat TAF i zawiera następujące"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "6.2.1.3 lit. e",
+          "quote": "prognozowane istotne zmiany jednego lub więcej z powyższych elementów, w okresie ważności prognozy."
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 5.13.2.12.2",
+          "quote": "temporary fluctuations to forecast meteorological conditions that are"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 5.13.2.12.2",
+          "quote": "Last for one hour or less in each instance; and"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 5.13.2.12.2",
+          "quote": "In the aggregate, cover less than half of the period"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 5.13.2.12.2",
+          "quote": "forecast to temporarily change are required to be included in the TEMPO"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "rozdział 1",
+          "quote": "Informacja SIGMET/SIGMET information. Informacja wydana przez meteorologiczne biuro nadzoru,"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "rozdział 1",
+          "quote": "dotycząca określonych zjawisk meteorologicznych występujących lub mogących wystąpić na określonej"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "rozdział 1",
+          "quote": "trasie i innych zjawisk w atmosferze, które mogą mieć wpływ na bezpieczeństwo statków powietrznych."
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "7.4.1.7",
+          "quote": "Informacje SIGMET dotyczą całej przestrzeni powietrznej w granicach bocznych FIR"
+        },
+        {
+          "src": "ICAO-ZAL-03",
+          "loc": "7.4.1.7",
+          "quote": "Informacje SIGMET obejmują konkretne obszary i/lub poziomy lotu, na które mają wpływ istotne"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "Appendix A",
+          "quote": "(FA, SIGMET, AIRMET, TCA, VAA, ROFOR)"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "Appendix A",
+          "quote": "EMBD Embedded Thunderstorms or cumulonimbus (CB) clouds that"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "Appendix A",
+          "quote": "are embedded in cloud layers or concealed by"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "Appendix A",
+          "quote": "haze."
+        }
+      ],
+      "questionKeys": [
+        "PL050-0158#87ab44e9",
+        "PL050-0159#4a2baa73",
+        "PL050-0182#c47aced2",
+        "PL050-0185#2bf6074e"
+      ]
+    }
+  ]
+}

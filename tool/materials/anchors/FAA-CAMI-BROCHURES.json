@@ -1,0 +1,21 @@
+{
+  "textSha": "4455305a4c9d2b8e0a03d61997023ebf2b2e5d1a131cd52fe25c6d57bfe910a5",
+  "anchors": {
+    "Brochure Hypoxia": [0, 6153],
+    "Brochure Altitude-induced decompression sickness": [6153, 19630],
+    "Brochure Acceleration": [19630, 31111],
+    "Brochure Spatial disorientation": [31111, 43174],
+    "Brochure Pilot vision": [43174, 60799],
+    "Brochure Sunglasses": [60799, 71756],
+    "Brochure Hearing": [71756, 84331],
+    "Brochure Alcohol": [84331, 95086],
+    "Brochure Medications": [95086, 102865],
+    "Brochure Fatigue in aviation": [102865, 109905],
+    "Brochure Circadian rhythm": [109905, 122463],
+    "Brochure Fit for flight": [122463, 129988],
+    "Brochure Carbon monoxide": [129988, 139326],
+    "Brochure Oxygen equipment": [139326, 153397],
+    "Brochure Physiological training": [153397, 160048]
+  },
+  "langs": {"FAA-CAMI-BROCHURES": "en"}
+}

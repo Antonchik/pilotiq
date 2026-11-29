@@ -1,23 +1,128 @@
 {
+  "licencePplaTitle": "PPL(A)",
+  "@licencePplaTitle": {
+    "description": "Name of the PPL(A) licence"
+  },
+  "licencePplhTitle": "PPL(H)",
+  "@licencePplhTitle": {
+    "description": "Name of the PPL(H) licence"
+  },
+  "licenceSplTitle": "SPL",
+  "@licenceSplTitle": {
+    "description": "Name of the SPL licence"
+  },
+  "licenceBplTitle": "BPL",
+  "@licenceBplTitle": {
+    "description": "Name of the BPL licence"
+  },
+  "licencePplaSubtitle": "Aeroplane pilot licence",
+  "@licencePplaSubtitle": {
+    "description": "Subtitle of the PPL(A) card"
+  },
+  "licencePplhSubtitle": "Helicopter pilot licence",
+  "@licencePplhSubtitle": {
+    "description": "Subtitle of the PPL(H) card"
+  },
+  "licenceSplSubtitle": "Sailplane pilot licence",
+  "@licenceSplSubtitle": {
+    "description": "Subtitle of the SPL card"
+  },
+  "licenceBplSubtitle": "Balloon pilot licence",
+  "@licenceBplSubtitle": {
+    "description": "Subtitle of the BPL card"
+  },
+  "questionLanguageLabel": "Question language",
+  "@questionLanguageLabel": {
+    "description": "Label of the question language selector"
+  },
+  "questionLanguagePolish": "Polish",
+  "@questionLanguagePolish": {
+    "description": "Polish option of the question language selector"
+  },
+  "questionLanguageEnglish": "English",
+  "@questionLanguageEnglish": {
+    "description": "English option of the question language selector"
+  },
+  "questionLanguageEnglishHint": "English questions are available for PPL(A) and PPL(H).",
+  "@questionLanguageEnglishHint": {
+    "description": "Hint under the language selector"
+  },
+  "questionShownAsPublishedNote": "Question shown as published by ULC.",
+  "@questionShownAsPublishedNote": {
+    "description": "Note when a question falls back to Polish"
+  },
+  "bankLoadError": "Could not load the question bank.",
+  "@bankLoadError": {
+    "description": "Shown when the question bank cannot be loaded"
+  },
+  "bankRetryLabel": "Try again",
+  "@bankRetryLabel": {
+    "description": "Retry button after a loading error"
+  },
+  "bankSourceNote": "Source: {source}; database date {date}",
+  "@bankSourceNote": {
+    "description": "Source and date of the question database",
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "subjectQuestionCount": "{count, plural, one{{count} question} other{{count} questions}}",
+  "@subjectQuestionCount": {
+    "description": "Number of questions of a subject",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subjectModeMistakesTitle": "MY MISTAKES",
+  "@subjectModeMistakesTitle": {
+    "description": "Title of the mistakes mode tile"
+  },
+  "subjectModeMistakesDescription": "Questions you answered wrongly and have not mastered yet.",
+  "@subjectModeMistakesDescription": {
+    "description": "Description of the mistakes mode"
+  },
+  "subjectModeReviewTitle": "REVIEW",
+  "@subjectModeReviewTitle": {
+    "description": "Title of the spaced review mode tile"
+  },
+  "subjectModeReviewDescription": "Questions that are due for repetition.",
+  "@subjectModeReviewDescription": {
+    "description": "Description of the review mode"
+  },
+  "subjectModeBookmarksTitle": "BOOKMARKS",
+  "@subjectModeBookmarksTitle": {
+    "description": "Title of the bookmarks mode tile"
+  },
+  "subjectModeBookmarksDescription": "Questions you saved for later.",
+  "@subjectModeBookmarksDescription": {
+    "description": "Description of the bookmarks mode"
+  },
+  "subjectModeHistoryTitle": "HISTORY",
+  "@subjectModeHistoryTitle": {
+    "description": "Title of the exam history tile"
+  },
+  "subjectModeHistoryDescription": "Results of your exam simulations.",
+  "@subjectModeHistoryDescription": {
+    "description": "Description of the history tile"
+  },
   "appTitle": "Pilotiq",
   "@appTitle": {
     "description": "The title of the application"
   },
-  "copyright": "© 2023 Anton Antonchik.\nAll rights reserved.",
+  "copyright": "© 2023–2026 Anton Antonchik.\nAll rights reserved.",
   "@copyright": {
     "description": "Copyright message"
-  },
-  "yes": "Yes",
-  "@yes": {
-    "description": "The label for Yes option"
   },
   "no": "No",
   "@no": {
     "description": "The label for No option"
-  },
-  "examsTitle": "Exams",
-  "@examsTitle": {
-    "description": "The title of the exams screen"
   },
   "subjectsTitle": "Subjects",
   "@subjectsTitle": {
@@ -26,30 +131,6 @@
   "aboutTitle": "About",
   "@aboutTitle": {
     "description": "The title of the about screen"
-  },
-  "pplaExamTitle": "PPL(A)",
-  "@pplaExamTitle": {
-    "description": "The title of the PPL(A) exam"
-  },
-  "pplaEngExamTitle": "PPL(A)",
-  "@pplaEngExamTitle": {
-    "description": "The title of the PPL(A) ENG exam"
-  },
-  "pplhExamTitle": "PPL(H)",
-  "@pplhExamTitle": {
-    "description": "The title of the PPL(H) exam"
-  },
-  "pplhEngExamTitle": "PPL(H)",
-  "@pplhEngExamTitle": {
-    "description": "The title of the PPL(H) ENG exam"
-  },
-  "plgExamTitle": "PL(G)",
-  "@plgExamTitle": {
-    "description": "The title of the PL(G) exam"
-  },
-  "plfbExamTitle": "PL(FB)",
-  "@plfbExamTitle": {
-    "description": "The title of the PL(FB) exam"
   },
   "airLawSubjectTitle": "Air law",
   "@airLawSubjectTitle": {
@@ -123,57 +204,13 @@
   "@principlesOfFlightSubjectTooltip": {
     "description": "The title of the Principles of flight subject"
   },
-  "startQuizTitle": "Start",
-  "@startQuizTitle": {
-    "description": "The title of the start quiz button"
-  },
-  "continueQuizTitle": "Continue",
-  "@continueQuizTitle": {
-    "description": "The title of the continue quiz button"
-  },
-  "startNewQuizTitle": "Restart",
-  "@startNewQuizTitle": {
-    "description": "The title of the restart quiz button"
-  },
   "returnToSubjectTitle": "Return to subject",
   "@returnToSubjectTitle": {
     "description": "The title of the return to subjects button"
   },
-  "reviewAnswersTitle": "Review answers",
-  "@reviewAnswersTitle": {
-    "description": "The title of the review results button"
-  },
-  "restartMessage": "Would you like to continue the test you started before or start over?",
-  "@restartMessage": {
-    "description": "Message for the test restart options"
-  },
-  "congratsMessage": "Congrats!\nYou have completed the test",
-  "@congratsMessage": {
-    "description": "Message for the test completion"
-  },
-  "failMessage": "Oh no!\nYou have failed completion of the test",
-  "@failMessage": {
-    "description": "Message for the test fail"
-  },
-  "rightAnswer": "Good Job!",
-  "@rightAnswer": {
-    "description": "The message for the right answer"
-  },
-  "wrongAnswer": "Wrong answer!",
-  "@wrongAnswer": {
-    "description": "The message for the wrong answer"
-  },
   "nextQuestion": "Next question",
   "@nextQuestion": {
     "description": "The label for the next question button"
-  },
-  "tryAgain": "Try again!",
-  "@tryAgain": {
-    "description": "The label for the Try again button"
-  },
-  "demoQuizTitle": "DEMO",
-  "@demoQuizTitle": {
-    "description": "The label for the Demo Quiz"
   },
   "fullQuizTitle": "ALL QUESTIONS",
   "@fullQuizTitle": {
@@ -183,76 +220,1853 @@
   "@examQuizTitle": {
     "description": "The label for the Exam Quiz"
   },
-  "demoModeDescription": "The demo mode of the test is a version with a limited set of questions.",
-  "@demoModeDescription": {
-    "description": "Description for the Demo mode Quiz"
-  },
-  "fullModeDescription": "This mode allows test takers to practice and review a large number of questions, and to learn from their mistakes.",
+  "fullModeDescription": "Practise all questions of the subject and learn from your mistakes.",
   "@fullModeDescription": {
     "description": "Description for the All questions mode Quiz"
   },
-  "examModeDescription": "The exam simulator mode simulates the actual exam experience.",
+  "examModeDescription": "Simulates the real exam.",
   "@examModeDescription": {
     "description": "Description for the Exam mode Quiz"
-  },
-  "languageButtonTooltip": "Language",
-  "@languageButtonTooltip": {
-    "description": "Label for the 'Language' button"
-  },
-  "exitQuizTitle": "Exit the test?",
-  "@exitQuizTitle": {
-    "description": "Label for the 'Exit test' button"
-  },
-  "timeIsUpTitle": "Time is up!",
-  "@timeIsUpTitle": {
-    "description": "Title for the 'Time is up' dialog"
-  },
-  "timeIsUpMessage": "You have run out of time.\nYour test is over.",
-  "@timeIsUpMessage": {
-    "description": "Message for the 'Time is up' dialog"
   },
   "goPremiumLabel": "Go Premium!",
   "@goPremiumLabel": {
     "description": "Label for Go Premium"
   },
-  "featuresDescriptionTitle": "All features at a glance",
-  "@featuresDescriptionTitle": {
-    "description": "Features description title"
-  },
-  "allExamsAccessLabel": "Access to all exams",
-  "@allExamsAccessLabel": {
-    "description": "All exams access label"
-  },
-  "darkModeAccessLabel": "Dark mode unlocked",
-  "@darkModeAccessLabel": {
-    "description": "Dark mode unlocked label"
-  },
-  "allSubjectsAccessLabel": "Access to all questions",
-  "@allSubjectsAccessLabel": {
-    "description": "All subjects access label"
-  },
-  "specialPriceLabel": "Get it now!",
-  "@specialPriceLabel": {
-    "description": "Special price label"
-  },
   "privacyPolicyLabel": "Privacy Policy",
   "@privacyPolicyLabel": {
     "description": "Privacy policy label"
   },
-  "premiumUserGreeting": "You're a Premium User!",
-  "@premiumUserGreeting": {
-    "description": "Premium user greeting"
+  "premiumTitle": "Premium",
+  "@premiumTitle": {
+    "description": "The title of the premium (paywall) screen"
   },
-  "thankYouMessage": "Thanks for your Support!",
-  "@thankYouMessage": {
-    "description": "Thanks for supporting"
+  "termsOfServiceLabel": "Terms of Service",
+  "@termsOfServiceLabel": {
+    "description": "The label of the Terms of Service link"
   },
-  "letsGoMessage": "Let's go!",
-  "@letsGoMessage": {
-    "description": "Let's go!"
+  "navToday": "Today",
+  "@navToday": {
+    "description": "Bottom navigation: dashboard tab"
   },
-  "premiumLabel": "Go Premium!",
-  "@premiumLabel": {
-    "description": "Premium paywall"
+  "navSubjects": "Subjects",
+  "@navSubjects": {
+    "description": "Bottom navigation: subjects tab"
+  },
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "Bottom navigation: profile and settings tab"
+  },
+  "dashboardTitle": "Today",
+  "@dashboardTitle": {
+    "description": "Dashboard title"
+  },
+  "dashboardExamCountdown": "{days, plural, =0{The exam is today} one{1 day to the exam} other{{days} days to the exam}}",
+  "@dashboardExamCountdown": {
+    "description": "Days left until the exam",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardExamPassed": "The exam date has passed",
+  "@dashboardExamPassed": {
+    "description": "Exam date is in the past"
+  },
+  "dashboardExamNotSet": "Set your exam date to see the countdown",
+  "@dashboardExamNotSet": {
+    "description": "Hint when no exam date is set"
+  },
+  "dashboardExamSetDate": "Set date",
+  "@dashboardExamSetDate": {
+    "description": "Button that opens the exam date picker"
+  },
+  "dashboardGoalTitle": "Daily goal",
+  "@dashboardGoalTitle": {
+    "description": "Daily goal card title"
+  },
+  "dashboardGoalValue": "{answered}/{goal}",
+  "@dashboardGoalValue": {
+    "description": "Answers given today out of the daily goal",
+    "placeholders": {
+      "answered": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardGoalReached": "Goal reached, well done!",
+  "@dashboardGoalReached": {
+    "description": "Shown when the daily goal is met"
+  },
+  "dashboardGoalRemaining": "{count, plural, one{1 more answer to reach the goal} other{{count} more answers to reach the goal}}",
+  "@dashboardGoalRemaining": {
+    "description": "Answers left to reach the daily goal",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardStreakTitle": "Streak",
+  "@dashboardStreakTitle": {
+    "description": "Streak card title"
+  },
+  "dashboardStreak": "{count, plural, =0{No streak yet} one{1 day in a row} other{{count} days in a row}}",
+  "@dashboardStreak": {
+    "description": "Current streak in days",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardStreakHint": "Answer at least one question every day.",
+  "@dashboardStreakHint": {
+    "description": "Streak rule"
+  },
+  "dashboardDueTitle": "To review today",
+  "@dashboardDueTitle": {
+    "description": "Spaced repetition card title"
+  },
+  "dashboardDue": "{count, plural, =0{Nothing to review today} one{1 question to review today} other{{count} questions to review today}}",
+  "@dashboardDue": {
+    "description": "Questions due for repetition today",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardDueHint": "Open a subject and choose Review.",
+  "@dashboardDueHint": {
+    "description": "Where to start the review"
+  },
+  "dashboardDueLocked": "Spaced repetition is part of Premium.",
+  "@dashboardDueLocked": {
+    "description": "Teaser for free users"
+  },
+  "dashboardDataError": "Could not open your progress data.",
+  "@dashboardDataError": {
+    "description": "Shown when the progress storage fails to open"
+  },
+  "dashboardOverviewTitle": "Your progress",
+  "@dashboardOverviewTitle": {
+    "description": "Basic statistics card title"
+  },
+  "dashboardCoverage": "Coverage {percent}%",
+  "@dashboardCoverage": {
+    "description": "Share of the bank answered at least once",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardAccuracy": "Accuracy {percent}%",
+  "@dashboardAccuracy": {
+    "description": "Share of correct answers",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardReadinessTitle": "Exam readiness",
+  "@dashboardReadinessTitle": {
+    "description": "Readiness card title"
+  },
+  "dashboardReadinessApprox": "approximate",
+  "@dashboardReadinessApprox": {
+    "description": "Label next to the readiness values"
+  },
+  "dashboardReadinessLocked": "Readiness by subject is part of Premium.",
+  "@dashboardReadinessLocked": {
+    "description": "Teaser for free users"
+  },
+  "dashboardPercentValue": "{percent}%",
+  "@dashboardPercentValue": {
+    "description": "A percentage",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "dashboardWeakTitle": "Weak subjects",
+  "@dashboardWeakTitle": {
+    "description": "Weak subjects card title"
+  },
+  "dashboardWeakNone": "Answer at least 10 questions in a subject to see it here.",
+  "@dashboardWeakNone": {
+    "description": "Hint when no subject has enough answers"
+  },
+  "dashboardLastExamTitle": "Last simulation",
+  "@dashboardLastExamTitle": {
+    "description": "Last exam simulation card title"
+  },
+  "dashboardLastExamNone": "No exam simulations yet.",
+  "@dashboardLastExamNone": {
+    "description": "Hint when there is no simulation"
+  },
+  "dashboardPassed": "Passed",
+  "@dashboardPassed": {
+    "description": "Exam passed badge"
+  },
+  "dashboardFailed": "Not passed",
+  "@dashboardFailed": {
+    "description": "Exam failed badge"
+  },
+  "dashboardAttemptResult": "{percent}% · {date}",
+  "@dashboardAttemptResult": {
+    "description": "Result and date of an attempt",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dashboardLegacyAttempts": "{count, plural, one{1 attempt before version 2.0} other{{count} attempts before version 2.0}}",
+  "@dashboardLegacyAttempts": {
+    "description": "Attempts migrated from version 1.x",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsTitle": "Profile and settings",
+  "@settingsTitle": {
+    "description": "Settings screen title"
+  },
+  "settingsPremiumActive": "Premium is active",
+  "@settingsPremiumActive": {
+    "description": "Shown to premium users"
+  },
+  "settingsPremiumUntil": "Active until {date}",
+  "@settingsPremiumUntil": {
+    "description": "Premium card of a subscriber: the end of the paid period",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPremiumGet": "Unlock all features",
+  "@settingsPremiumGet": {
+    "description": "Subtitle of the premium card for free users"
+  },
+  "settingsSectionLearning": "Learning",
+  "@settingsSectionLearning": {
+    "description": "Settings section"
+  },
+  "settingsSectionAppearance": "Appearance",
+  "@settingsSectionAppearance": {
+    "description": "Settings section"
+  },
+  "settingsLicenceTitle": "Licence",
+  "@settingsLicenceTitle": {
+    "description": "Licence setting"
+  },
+  "settingsExamDateTitle": "Exam date",
+  "@settingsExamDateTitle": {
+    "description": "Exam date setting"
+  },
+  "settingsExamDateNotSet": "Not set",
+  "@settingsExamDateNotSet": {
+    "description": "Exam date is empty"
+  },
+  "settingsExamDateClear": "Remove date",
+  "@settingsExamDateClear": {
+    "description": "Button that clears the exam date"
+  },
+  "settingsExamDateHelp": "Exam date",
+  "@settingsExamDateHelp": {
+    "description": "Help text of the date picker"
+  },
+  "settingsDailyGoalValue": "{count, plural, one{1 question per day} other{{count} questions per day}}",
+  "@settingsDailyGoalValue": {
+    "description": "Daily goal value",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsDailyGoalTitle": "Daily goal",
+  "@settingsDailyGoalTitle": {
+    "description": "Daily goal setting"
+  },
+  "settingsThemeTitle": "Theme",
+  "@settingsThemeTitle": {
+    "description": "Theme setting"
+  },
+  "settingsThemeSystem": "System",
+  "@settingsThemeSystem": {
+    "description": "Follow the system theme"
+  },
+  "settingsThemeLight": "Light",
+  "@settingsThemeLight": {
+    "description": "Light theme"
+  },
+  "settingsThemeDark": "Dark",
+  "@settingsThemeDark": {
+    "description": "Dark theme"
+  },
+  "settingsSaveError": "Could not save the setting.",
+  "@settingsSaveError": {
+    "description": "Shown when saving fails"
+  },
+  "settingsRetry": "Try again",
+  "@settingsRetry": {
+    "description": "Retry action of a failed save"
+  },
+  "settingsAboutSubtitle": "Version, sources and legal information",
+  "@settingsAboutSubtitle": {
+    "description": "Subtitle of the About tile"
+  },
+  "settingsStartupError": "The app could not read its data.",
+  "@settingsStartupError": {
+    "description": "Shown when the settings cannot be opened"
+  },
+  "startupErrorTitle": "Pilotiq could not start",
+  "@startupErrorTitle": {
+    "description": "Title of the start-up error screen"
+  },
+  "onboardingWelcomeTitle": "Welcome to Pilotiq",
+  "@onboardingWelcomeTitle": {
+    "description": "Onboarding first step title"
+  },
+  "onboardingWelcomeBody": "Choose the licence you are preparing for and the language of the questions.",
+  "@onboardingWelcomeBody": {
+    "description": "Onboarding first step text"
+  },
+  "onboardingLegacyBanner": "We found your results from the previous version and kept them. Check that the licence is right.",
+  "@onboardingLegacyBanner": {
+    "description": "Shown to users who upgrade from version 1.x"
+  },
+  "onboardingExamDateTitle": "When is your exam?",
+  "@onboardingExamDateTitle": {
+    "description": "Onboarding exam date step title"
+  },
+  "onboardingExamDateBody": "We count the days and adapt the repetitions to it. You can skip this.",
+  "@onboardingExamDateBody": {
+    "description": "Onboarding exam date step text"
+  },
+  "onboardingGoalTitle": "How many questions a day?",
+  "@onboardingGoalTitle": {
+    "description": "Onboarding goal step title"
+  },
+  "onboardingGoalBody": "A small daily goal builds a streak. You can change it any time.",
+  "@onboardingGoalBody": {
+    "description": "Onboarding goal step text"
+  },
+  "onboardingNext": "Next",
+  "@onboardingNext": {
+    "description": "Onboarding: next step"
+  },
+  "onboardingBack": "Back",
+  "@onboardingBack": {
+    "description": "Onboarding: previous step"
+  },
+  "onboardingSkip": "Skip",
+  "@onboardingSkip": {
+    "description": "Onboarding: skip a step"
+  },
+  "onboardingFinish": "Start learning",
+  "@onboardingFinish": {
+    "description": "Onboarding: finish"
+  },
+  "onboardingStepOf": "Step {current} of {total}",
+  "@onboardingStepOf": {
+    "description": "Onboarding progress",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "aboutVersion": "Version {version} ({build})",
+  "@aboutVersion": {
+    "description": "App version",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "build": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutDisclaimer": "Pilotiq is not affiliated with ULC or EASA and is not their product.",
+  "@aboutDisclaimer": {
+    "description": "Legal disclaimer"
+  },
+  "aboutBankTitle": "Question database",
+  "@aboutBankTitle": {
+    "description": "About: section title"
+  },
+  "aboutBankSourceLine": "{licence}: {source}, {date}",
+  "@aboutBankSourceLine": {
+    "description": "Source and date of the question database of one licence",
+    "placeholders": {
+      "licence": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutQuestionsNote": "Question texts are given as published by ULC.",
+  "@aboutQuestionsNote": {
+    "description": "Questions are not reworded"
+  },
+  "recoveryNoticeTitle": "Saved data was damaged",
+  "@recoveryNoticeTitle": {
+    "description": "Title of the one-time notice shown after damaged progress data was recovered"
+  },
+  "recoveryNoticeRestored": "Part of your saved data was damaged. The readable part was restored.",
+  "@recoveryNoticeRestored": {
+    "description": "Recovery notice: the file was truncated and the rest kept"
+  },
+  "recoveryNoticeReset": "Part of your saved data was damaged and had to be reset.",
+  "@recoveryNoticeReset": {
+    "description": "Recovery notice: some data could not be read and was reset to empty"
+  },
+  "recoveryNoticeBackup": "A backup copy of the damaged file was saved on this device.",
+  "@recoveryNoticeBackup": {
+    "description": "Recovery notice: a backup copy exists"
+  },
+  "recoveryNoticeOk": "OK",
+  "@recoveryNoticeOk": {
+    "description": "Button that closes the recovery notice"
+  },
+  "examScreenTitle": "Exam simulation",
+  "@examScreenTitle": {
+    "description": "Title of the exam simulation screen"
+  },
+  "examRulesHeading": "Before you start",
+  "@examRulesHeading": {
+    "description": "Heading of the rules page"
+  },
+  "examRulesQuestions": "{count, plural, one{{count} question} other{{count} questions}}",
+  "@examRulesQuestions": {
+    "description": "Number of questions of the exam",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examRulesTime": "Time limit: {minutes, plural, one{{minutes} minute} other{{minutes} minutes}}",
+  "@examRulesTime": {
+    "description": "Time limit of the exam",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "examRulesPass": "Pass mark: {percent}% of all questions. An unanswered question counts as wrong.",
+  "@examRulesPass": {
+    "description": "Pass mark rule",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examRulesNavigate": "You can move between questions freely and change your answers until you finish the exam.",
+  "@examRulesNavigate": {
+    "description": "Navigation rule"
+  },
+  "examRulesNoFeedback": "The correct answer is not shown during the exam. Mark a question to come back to it later.",
+  "@examRulesNoFeedback": {
+    "description": "No feedback and flag rule"
+  },
+  "examRulesTimer": "The timer keeps running when you leave the app. When time runs out the exam ends and the result is saved.",
+  "@examRulesTimer": {
+    "description": "Timer rule"
+  },
+  "examRulesFresh": "Every attempt draws a new random set of questions of this subject, spread across its topics.",
+  "@examRulesFresh": {
+    "description": "Fresh sample rule"
+  },
+  "examStartButton": "Start exam",
+  "@examStartButton": {
+    "description": "Start button"
+  },
+  "examStartFailed": "The exam could not be started because the attempt could not be saved on this device.",
+  "@examStartFailed": {
+    "description": "Error when the attempt cannot be stored at start"
+  },
+  "examSaveRetry": "Try again",
+  "@examSaveRetry": {
+    "description": "Retry button of the save errors"
+  },
+  "examLimitTitle": "Free simulation used",
+  "@examLimitTitle": {
+    "description": "Title when the free exam is used"
+  },
+  "examLimitBody": "You have used the free simulation of this subject. Premium gives unlimited simulations and topic breakdown.",
+  "@examLimitBody": {
+    "description": "Body when the free exam is used"
+  },
+  "examLimitHistory": "Open history",
+  "@examLimitHistory": {
+    "description": "Button that opens the exam history"
+  },
+  "examResumeTitle": "Unfinished exam",
+  "@examResumeTitle": {
+    "description": "Title of the resume page"
+  },
+  "examResumeBody": "You have an exam in progress: {answered} of {total} answered, {minutes, plural, one{{minutes} minute} other{{minutes} minutes}} left.",
+  "@examResumeBody": {
+    "description": "Body of the resume page",
+    "placeholders": {
+      "answered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "examResumeContinue": "Continue exam",
+  "@examResumeContinue": {
+    "description": "Resume button"
+  },
+  "examResumeFinish": "Finish exam now",
+  "@examResumeFinish": {
+    "description": "Finish the unfinished exam button"
+  },
+  "examQuestionOf": "Question {current} of {total}",
+  "@examQuestionOf": {
+    "description": "Position in the exam",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examAnsweredCount": "{count, plural, one{{count} answered} other{{count} answered}}",
+  "@examAnsweredCount": {
+    "description": "Number of answered questions",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examTimeLeftSemantics": "{minutes, plural, one{{minutes} minute left} other{{minutes} minutes left}}",
+  "@examTimeLeftSemantics": {
+    "description": "Accessibility label of the timer",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "examTimeLow": "Low time",
+  "@examTimeLow": {
+    "description": "Shown when little time is left"
+  },
+  "examPrevious": "Previous",
+  "@examPrevious": {
+    "description": "Previous question button"
+  },
+  "examNext": "Next",
+  "@examNext": {
+    "description": "Next question button"
+  },
+  "examFlagAdd": "Mark to come back later",
+  "@examFlagAdd": {
+    "description": "Flag button"
+  },
+  "examFlagRemove": "Marked: tap to unmark",
+  "@examFlagRemove": {
+    "description": "Unflag button"
+  },
+  "examGridTooltip": "Question grid",
+  "@examGridTooltip": {
+    "description": "Tooltip of the grid button"
+  },
+  "examFinishTooltip": "Finish exam",
+  "@examFinishTooltip": {
+    "description": "Tooltip of the finish button"
+  },
+  "examFinishButton": "Finish exam",
+  "@examFinishButton": {
+    "description": "Finish button"
+  },
+  "examAnswerSemantics": "Answer {position} of {total}: {text}",
+  "@examAnswerSemantics": {
+    "description": "Accessibility label of an answer",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "examPersistError": "Your progress could not be saved on this device. Your answers are kept for now.",
+  "@examPersistError": {
+    "description": "Error when the running attempt cannot be stored"
+  },
+  "examGridTitle": "Questions",
+  "@examGridTitle": {
+    "description": "Title of the grid"
+  },
+  "examGridLegendAnswered": "Answered",
+  "@examGridLegendAnswered": {
+    "description": "Legend of the grid"
+  },
+  "examGridLegendUnanswered": "Not answered",
+  "@examGridLegendUnanswered": {
+    "description": "Legend of the grid"
+  },
+  "examGridLegendFlagged": "Marked",
+  "@examGridLegendFlagged": {
+    "description": "Legend of the grid"
+  },
+  "examGridClose": "Close",
+  "@examGridClose": {
+    "description": "Close button of the grid"
+  },
+  "examGridCell": "Question {number}",
+  "@examGridCell": {
+    "description": "Accessibility label of a grid cell",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "examGridStateAnswered": "answered",
+  "@examGridStateAnswered": {
+    "description": "State in the label of a grid cell"
+  },
+  "examGridStateUnanswered": "not answered",
+  "@examGridStateUnanswered": {
+    "description": "State in the label of a grid cell"
+  },
+  "examGridStateFlagged": "marked to come back",
+  "@examGridStateFlagged": {
+    "description": "State in the label of a grid cell"
+  },
+  "examGridStateCurrent": "current question",
+  "@examGridStateCurrent": {
+    "description": "State in the label of a grid cell"
+  },
+  "examFinishDialogTitle": "Finish the exam?",
+  "@examFinishDialogTitle": {
+    "description": "Title of the confirmation"
+  },
+  "examFinishUnanswered": "{count, plural, =0{All questions are answered.} one{{count} question is not answered.} other{{count} questions are not answered.}}",
+  "@examFinishUnanswered": {
+    "description": "Unanswered questions in the confirmation",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examFinishUnansweredNote": "Questions without an answer count as wrong.",
+  "@examFinishUnansweredNote": {
+    "description": "Note in the confirmation"
+  },
+  "examFinishFlagged": "{count, plural, =0{No questions are marked.} one{{count} question is marked to come back to.} other{{count} questions are marked to come back to.}}",
+  "@examFinishFlagged": {
+    "description": "Marked questions in the confirmation",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examFinishKeepWorking": "Keep working",
+  "@examFinishKeepWorking": {
+    "description": "Cancel of the confirmation"
+  },
+  "examFinishConfirm": "Finish exam",
+  "@examFinishConfirm": {
+    "description": "Confirm of the confirmation"
+  },
+  "examLeaveTitle": "Leave the exam?",
+  "@examLeaveTitle": {
+    "description": "Title of the leave dialog"
+  },
+  "examLeaveBody": "The timer keeps running. You can continue from the subject screen until time runs out.",
+  "@examLeaveBody": {
+    "description": "Body of the leave dialog"
+  },
+  "examLeaveStay": "Stay",
+  "@examLeaveStay": {
+    "description": "Stay button"
+  },
+  "examLeaveConfirm": "Leave",
+  "@examLeaveConfirm": {
+    "description": "Leave button"
+  },
+  "examSavingResult": "Saving your result…",
+  "@examSavingResult": {
+    "description": "Shown while the result is saved"
+  },
+  "examFinishSaveError": "Your result could not be saved yet. It is not shown as saved until it is.",
+  "@examFinishSaveError": {
+    "description": "Error when the attempt cannot be stored at the end"
+  },
+  "examTimeUpNotice": "Time is up. The exam was finished automatically and your result was saved.",
+  "@examTimeUpNotice": {
+    "description": "Notice after a timeout"
+  },
+  "examExpiredOnOpenNotice": "Time ran out while the exam was not open. It was finished and saved automatically.",
+  "@examExpiredOnOpenNotice": {
+    "description": "Notice after an expired attempt was restored"
+  },
+  "examResultTitle": "Exam result",
+  "@examResultTitle": {
+    "description": "Title of the result screen"
+  },
+  "examPassed": "PASSED",
+  "@examPassed": {
+    "description": "Passed badge"
+  },
+  "examFailed": "NOT PASSED",
+  "@examFailed": {
+    "description": "Failed badge"
+  },
+  "examResultCorrect": "{correct} of {total} correct",
+  "@examResultCorrect": {
+    "description": "Score line",
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultPassMark": "Pass mark: {percent}%",
+  "@examResultPassMark": {
+    "description": "Pass mark line",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultTime": "Time used: {time}",
+  "@examResultTime": {
+    "description": "Time used line",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "examResultUnanswered": "{count, plural, =0{Every question was answered.} one{{count} question without an answer (counted as wrong).} other{{count} questions without an answer (counted as wrong).}}",
+  "@examResultUnanswered": {
+    "description": "Unanswered questions line",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examBreakdownTitle": "Results by topic",
+  "@examBreakdownTitle": {
+    "description": "Title of the topic breakdown"
+  },
+  "examBreakdownRow": "{topic}: {correct} of {total} ({percent}%)",
+  "@examBreakdownRow": {
+    "description": "Row of the topic breakdown",
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      },
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examTeaserTitle": "Topic breakdown and answer review",
+  "@examTeaserTitle": {
+    "description": "Title of the premium teaser"
+  },
+  "examTeaserBody": "With Premium you see where you lose points, review every answer and train the questions you missed.",
+  "@examTeaserBody": {
+    "description": "Body of the premium teaser"
+  },
+  "examReviewButton": "Review answers",
+  "@examReviewButton": {
+    "description": "Review button"
+  },
+  "examTrainMistakes": "Train mistakes of this attempt",
+  "@examTrainMistakes": {
+    "description": "Train mistakes button"
+  },
+  "examRepeat": "Repeat exam",
+  "@examRepeat": {
+    "description": "Repeat button"
+  },
+  "examHistoryButton": "History",
+  "@examHistoryButton": {
+    "description": "History button"
+  },
+  "examReviewTitle": "Answer review",
+  "@examReviewTitle": {
+    "description": "Title of the review"
+  },
+  "examReviewFilterAll": "All",
+  "@examReviewFilterAll": {
+    "description": "Filter of the review"
+  },
+  "examReviewFilterWrong": "Wrong or unanswered",
+  "@examReviewFilterWrong": {
+    "description": "Filter of the review"
+  },
+  "examReviewQuestionNumber": "Question {index} of {total}",
+  "@examReviewQuestionNumber": {
+    "description": "Heading of a reviewed question",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examReviewYourAnswer": "Your answer",
+  "@examReviewYourAnswer": {
+    "description": "Label in the review"
+  },
+  "examReviewCorrectAnswer": "Correct answer",
+  "@examReviewCorrectAnswer": {
+    "description": "Label in the review"
+  },
+  "examReviewNoAnswer": "No answer given",
+  "@examReviewNoAnswer": {
+    "description": "Label in the review"
+  },
+  "examReviewMissing": "This question is no longer in the question bank.",
+  "@examReviewMissing": {
+    "description": "Shown when the bank no longer has the question"
+  },
+  "examReviewMarkCorrect": "Correct",
+  "@examReviewMarkCorrect": {
+    "description": "Result mark in the review"
+  },
+  "examReviewMarkWrong": "Wrong",
+  "@examReviewMarkWrong": {
+    "description": "Result mark in the review"
+  },
+  "examReviewMarkUnanswered": "Not answered",
+  "@examReviewMarkUnanswered": {
+    "description": "Result mark in the review"
+  },
+  "examReviewEmptyWrong": "No wrong answers in this attempt.",
+  "@examReviewEmptyWrong": {
+    "description": "Empty filtered review"
+  },
+  "examReviewFlagged": "Marked to come back",
+  "@examReviewFlagged": {
+    "description": "Mark in the review"
+  },
+  "examHistoryTitle": "Exam history",
+  "@examHistoryTitle": {
+    "description": "Title of the history"
+  },
+  "examHistoryEmpty": "No simulations yet. Your results will appear here.",
+  "@examHistoryEmpty": {
+    "description": "Empty history"
+  },
+  "examHistoryLegacy": "Before version 2.0",
+  "@examHistoryLegacy": {
+    "description": "Label of a legacy attempt"
+  },
+  "examHistoryLoadError": "The history could not be loaded.",
+  "@examHistoryLoadError": {
+    "description": "Error of the history"
+  },
+  "examHistoryChartTitle": "Last results",
+  "@examHistoryChartTitle": {
+    "description": "Title of the chart"
+  },
+  "examHistoryChartSemantics": "Last results, oldest first: {results}",
+  "@examHistoryChartSemantics": {
+    "description": "Accessibility label of the chart",
+    "placeholders": {
+      "results": {
+        "type": "String"
+      }
+    }
+  },
+  "examHistoryTimedOut": "Time ran out",
+  "@examHistoryTimedOut": {
+    "description": "Mark of an attempt that ended by timeout"
+  },
+  "examHistoryPassLine": "Pass mark {percent}%",
+  "@examHistoryPassLine": {
+    "description": "Label of the pass line",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examTileInProgress": "Unfinished attempt, {minutes, plural, one{{minutes} minute} other{{minutes} minutes}} left",
+  "@examTileInProgress": {
+    "description": "Status of the exam tile with an unfinished attempt",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "examTileLastPassed": "Last result: {percent}%, passed",
+  "@examTileLastPassed": {
+    "description": "Status of the exam tile",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examTileLastFailed": "Last result: {percent}%, not passed",
+  "@examTileLastFailed": {
+    "description": "Status of the exam tile",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examLeaveUnsavedBody": "Your latest answers could not be saved on this device and will be lost if you leave. The timer keeps running.",
+  "@examLeaveUnsavedBody": {
+    "description": "Leave dialog when answers are not stored"
+  },
+  "examLeaveUnsavedResultBody": "Your result is not saved yet. If you leave now, the exam stays unfinished and its result is saved when you open it again. It cannot be continued.",
+  "@examLeaveUnsavedResultBody": {
+    "description": "Leave dialog while the result is not stored"
+  },
+  "examLeaveResultSavedBody": "Your result is saved. Some answers are not yet added to your progress; they will be added automatically.",
+  "@examLeaveResultSavedBody": {
+    "description": "Leave dialog: the result is stored, only counting is left"
+  },
+  "examLeaveNotMarkedBody": "The end of the exam could not be saved, but your answers are. If you leave, the exam can be continued and the time keeps running.",
+  "@examLeaveNotMarkedBody": {
+    "description": "Leave dialog: nothing about the ending is stored"
+  },
+  "examLeaveContinueLostBody": "The end of the exam and your latest answers could not be saved. The latest answers will be lost. If you leave, the exam can be continued from the last saved state and the time keeps running.",
+  "@examLeaveContinueLostBody": {
+    "description": "Leave dialog while the ending is not stored"
+  },
+  "examLeaveTimeoutSavedBody": "Time is up, but the result could not be saved yet. If you leave, it will be calculated from the saved answers when you open the exam again.",
+  "@examLeaveTimeoutSavedBody": {
+    "description": "Leave dialog while the ending is not stored"
+  },
+  "examLeaveTimeoutLostBody": "Time is up, but the result could not be saved yet. If you leave, it will be calculated from the saved answers when you open the exam again. Your latest answers were not saved and will not count.",
+  "@examLeaveTimeoutLostBody": {
+    "description": "Leave dialog while the ending is not stored"
+  },
+  "examClockPersistError": "The time of your exam could not be saved on this device. Your answers are saved.",
+  "@examClockPersistError": {
+    "description": "Banner when only the time of the running exam could not be stored"
+  },
+  "materialsTileTitle": "Study notes",
+  "@materialsTileTitle": {
+    "description": "Subject screen tile opening the study notes of the subject"
+  },
+  "materialsTileDescription": "Study notes with references to the regulations (in Polish)",
+  "@materialsTileDescription": {
+    "description": "Description of the study notes tile"
+  },
+  "materialsTitle": "Study notes",
+  "@materialsTitle": {
+    "description": "Title of the study notes screen"
+  },
+  "materialsEmpty": "No study materials for this subject yet.",
+  "@materialsEmpty": {
+    "description": "Shown when a subject has no study materials (or they cannot be read)"
+  },
+  "materialsDisclaimer": "The materials do not replace training at an ATO/DTO or the current regulations.",
+  "@materialsDisclaimer": {
+    "description": "Disclaimer of the study materials"
+  },
+  "materialsLegalState": "Legal state as of {date}",
+  "@materialsLegalState": {
+    "description": "Date of the legal state the materials describe",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "materialsPolishOnly": "The study materials are available in Polish only.",
+  "@materialsPolishOnly": {
+    "description": "Note that the study materials are only in Polish"
+  },
+  "materialsSectionCount": "{count, plural, one{{count} section} other{{count} sections}}",
+  "@materialsSectionCount": {
+    "description": "Number of sections of a topic summary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "materialsUnlock": "Unlock in Premium",
+  "@materialsUnlock": {
+    "description": "Button of a locked explanation or summary section; opens the paywall"
+  },
+  "materialsSourcesTitle": "Sources ({count})",
+  "@materialsSourcesTitle": {
+    "description": "Title of the collapsed list of the sources of a study-notes section",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "materialsDisputedTitle": "Disputed question",
+  "@materialsDisputedTitle": {
+    "description": "Title of the block of a disputed question"
+  },
+  "materialsDisputedExam": "In the exam, the answer from the ULC key counts.",
+  "@materialsDisputedExam": {
+    "description": "Reminder in the block of a disputed question"
+  },
+  "materialsReportError": "Report an error",
+  "@materialsReportError": {
+    "description": "Button to report an error in the study materials"
+  },
+  "materialsReportDialogTitle": "Report an error in the materials",
+  "@materialsReportDialogTitle": {
+    "description": "Title of the dialog with the text of an error report"
+  },
+  "materialsReportDialogBody": "Copy this text, add a description of the error and send it to the authors of the app.",
+  "@materialsReportDialogBody": {
+    "description": "Explanation in the dialog with the text of an error report"
+  },
+  "materialsReportCopy": "Copy",
+  "@materialsReportCopy": {
+    "description": "Button that copies the text of an error report"
+  },
+  "materialsReportCopied": "Copied",
+  "@materialsReportCopied": {
+    "description": "Confirmation that the report text was copied"
+  },
+  "materialsReportClose": "Close",
+  "@materialsReportClose": {
+    "description": "Button that closes the error report dialog"
+  },
+  "explanationTitle": "Explanation",
+  "@explanationTitle": {
+    "description": "Title of the explanation panel under an answered question"
+  },
+  "explanationPolishOnly": "Explanation available in Polish only",
+  "@explanationPolishOnly": {
+    "description": "Note above an explanation when the questions are shown in English"
+  },
+  "explanationLockedTitle": "Explanation available in Premium",
+  "@explanationLockedTitle": {
+    "description": "Teaser of a locked explanation"
+  },
+  "summaryLockedTitle": "This section is available in Premium",
+  "@summaryLockedTitle": {
+    "description": "Teaser of a locked summary section"
+  },
+  "summaryTopicQuestions": "Questions of this topic ({count})",
+  "@summaryTopicQuestions": {
+    "description": "Button that opens practice with the questions of a summary section",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aboutMaterialsTitle": "Study materials",
+  "@aboutMaterialsTitle": {
+    "description": "Heading of the study materials part of the About screen"
+  },
+  "materialsOutdatedTitle": "Outdated regulations",
+  "@materialsOutdatedTitle": {
+    "description": "Header of the mark of a question based on repealed norms"
+  },
+  "materialsOutdatedBody": "The question is based on outdated regulations. If it appears in the exam, the answer from the ULC key counts.",
+  "@materialsOutdatedBody": {
+    "description": "Text of the mark of a question based on repealed norms; shown to every user"
+  },
+  "materialsOutdatedLocked": "What changed in the regulations is described in Premium.",
+  "@materialsOutdatedLocked": {
+    "description": "Teaser of the Premium note of an outdated question"
+  },
+  "reminderChannelName": "Study reminders",
+  "@reminderChannelName": {
+    "description": "Android notification channel name"
+  },
+  "reminderChannelDescription": "A daily reminder to study for the exam",
+  "@reminderChannelDescription": {
+    "description": "Android notification channel description"
+  },
+  "reminderStudyTitle": "Time to study",
+  "@reminderStudyTitle": {
+    "description": "Title of the daily study reminder"
+  },
+  "reminderDaysToExam": "{days, plural, one{1 day to the exam} other{{days} days to the exam}}",
+  "@reminderDaysToExam": {
+    "description": "Days left until the exam, part of a reminder",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderGoalLeft": "{count, plural, one{1 answer to today's goal} other{{count} answers to today's goal}}",
+  "@reminderGoalLeft": {
+    "description": "Answers left to the daily goal, part of a reminder",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderDueQuestions": "{count, plural, one{1 question to review} other{{count} questions to review}}",
+  "@reminderDueQuestions": {
+    "description": "Questions due for review, part of a reminder",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderExamWeekTitle": "One week to the exam",
+  "@reminderExamWeekTitle": {
+    "description": "Title of the reminder seven days before the exam"
+  },
+  "reminderExamEveTitle": "Your exam is tomorrow",
+  "@reminderExamEveTitle": {
+    "description": "Title of the reminder the day before the exam"
+  },
+  "reminderExamEveBody": "Go over your mistakes once more and get a good night's sleep.",
+  "@reminderExamEveBody": {
+    "description": "Body of the reminder the day before the exam"
+  },
+  "reminderAfterExamTitle": "How did the exam go?",
+  "@reminderAfterExamTitle": {
+    "description": "Title of the reminder the day after the exam"
+  },
+  "reminderAfterExamBody": "Good luck with the result! If you need another go, set a new exam date in Profile.",
+  "@reminderAfterExamBody": {
+    "description": "Body of the reminder the day after the exam"
+  },
+  "remindersSectionTitle": "Reminders",
+  "@remindersSectionTitle": {
+    "description": "Settings section title"
+  },
+  "remindersToggleTitle": "Daily study reminder",
+  "@remindersToggleTitle": {
+    "description": "Switch title"
+  },
+  "remindersToggleOff": "Off",
+  "@remindersToggleOff": {
+    "description": "Subtitle of the reminder switch when off"
+  },
+  "remindersToggleOn": "Every day at {time}",
+  "@remindersToggleOn": {
+    "description": "Subtitle of the reminder switch when on",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "remindersTimeTitle": "Reminder time",
+  "@remindersTimeTitle": {
+    "description": "Time tile title and time picker help text"
+  },
+  "remindersBlocked": "Notifications are blocked for the app, so no reminders will be shown.",
+  "@remindersBlocked": {
+    "description": "Shown when the system permission is missing"
+  },
+  "remindersOpenSettings": "Open system settings",
+  "@remindersOpenSettings": {
+    "description": "Button that opens the system notification settings"
+  },
+  "remindersOpenSettingsFailed": "Could not open the settings. Open your phone's Settings, then Apps, Pilotiq, Notifications.",
+  "@remindersOpenSettingsFailed": {
+    "description": "Snack bar when the system settings cannot be opened"
+  },
+  "remindersScheduleFailed": "The reminders could not be scheduled.",
+  "@remindersScheduleFailed": {
+    "description": "Shown when scheduling failed"
+  },
+  "remindersRetry": "Try again",
+  "@remindersRetry": {
+    "description": "Button that repeats scheduling"
+  },
+  "onboardingRemindersTitle": "When should we remind you?",
+  "@onboardingRemindersTitle": {
+    "description": "Onboarding reminders page title"
+  },
+  "onboardingRemindersBody": "One reminder a day at the time you choose. The app asks the system for permission to show notifications only after you tap the button below.",
+  "@onboardingRemindersBody": {
+    "description": "Onboarding reminders page text"
+  },
+  "onboardingRemindersEnable": "Turn on reminders",
+  "@onboardingRemindersEnable": {
+    "description": "Onboarding button that turns reminders on and asks for permission"
+  },
+  "onboardingRemindersEnabled": "Reminders are on, every day at {time}.",
+  "@onboardingRemindersEnabled": {
+    "description": "Onboarding: reminders are on",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingRemindersDenied": "Notifications are not allowed. You can turn the reminders on later in Profile.",
+  "@onboardingRemindersDenied": {
+    "description": "Onboarding: permission was refused"
+  },
+  "reminderRenewalTitle": "Subscription renewal",
+  "@reminderRenewalTitle": {
+    "description": "Title of the notification before a Premium subscription renews"
+  },
+  "reminderRenewalTrialBody": "Your Pilotiq Premium free trial ends on {date}. The subscription then renews automatically. If you don't need it, cancel it in your {store} settings.",
+  "@reminderRenewalTrialBody": {
+    "description": "Notification one day before a free trial ends; store is App Store or Google Play",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderRenewalBody": "Your Pilotiq Premium subscription renews on {date}. If you don't need it, cancel it in your {store} settings.",
+  "@reminderRenewalBody": {
+    "description": "Notification three days before a paid subscription renews; store is App Store or Google Play",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMMd"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallClose": "Close",
+  "@paywallClose": {
+    "description": "Tooltip of the close button of the paywall"
+  },
+  "paywallTitleDailyLimit": "Today's free limit is used up",
+  "@paywallTitleDailyLimit": {
+    "description": "Paywall title when the daily free limit is used up"
+  },
+  "paywallSubtitleDailyLimit": "{count, plural, one{Free access includes {count} answer per day. Premium has no daily limit.} other{Free access includes {count} answers per day. Premium has no daily limit.}}",
+  "@paywallSubtitleDailyLimit": {
+    "description": "Paywall subtitle for the daily limit; count is the free daily limit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallTitleExamLimit": "The free simulation is used",
+  "@paywallTitleExamLimit": {
+    "description": "Paywall title when the free simulation of a subject is used"
+  },
+  "paywallSubtitleExamLimit": "{count, plural, one{Free access includes {count} simulation per subject. Premium gives unlimited simulations and topic breakdown.} other{Free access includes {count} simulations per subject. Premium gives unlimited simulations and topic breakdown.}}",
+  "@paywallSubtitleExamLimit": {
+    "description": "Paywall subtitle for the simulation limit; count is the free simulations per subject",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallTitleLocked": "This feature is part of Premium",
+  "@paywallTitleLocked": {
+    "description": "Paywall title for a locked feature"
+  },
+  "paywallSubtitleLocked": "My mistakes and spaced repetition help you return to the questions you still get wrong.",
+  "@paywallSubtitleLocked": {
+    "description": "Paywall subtitle for a locked feature"
+  },
+  "paywallTitleResults": "Topic breakdown is part of Premium",
+  "@paywallTitleResults": {
+    "description": "Paywall title opened from the exam result"
+  },
+  "paywallSubtitleResults": "See where you lose points, review every answer and train the questions you missed.",
+  "@paywallSubtitleResults": {
+    "description": "Paywall subtitle opened from the exam result"
+  },
+  "paywallTitleProfile": "Pilotiq Premium",
+  "@paywallTitleProfile": {
+    "description": "Paywall title opened from the profile"
+  },
+  "paywallSubtitleProfile": "Study without limits and see where you stand in each subject.",
+  "@paywallSubtitleProfile": {
+    "description": "Paywall subtitle opened from the profile"
+  },
+  "paywallBenefitsTitle": "With Premium",
+  "@paywallBenefitsTitle": {
+    "description": "Heading of the list of Premium benefits"
+  },
+  "paywallBenefitUnlimited": "{count, plural, one{Practice without a daily limit (free: {count} answer a day)} other{Practice without a daily limit (free: {count} answers a day)}}",
+  "@paywallBenefitUnlimited": {
+    "description": "Benefit: no daily limit; count is the free daily limit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallBenefitSimulations": "Unlimited exam simulations with topic breakdown of the results (free: {count} per subject)",
+  "@paywallBenefitSimulations": {
+    "description": "Benefit: unlimited simulations; count is the free simulations per subject",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallBenefitMistakes": "My mistakes: train the questions you got wrong",
+  "@paywallBenefitMistakes": {
+    "description": "Benefit: my mistakes"
+  },
+  "paywallBenefitReview": "Spaced repetition of the questions due for review",
+  "@paywallBenefitReview": {
+    "description": "Benefit: spaced repetition"
+  },
+  "paywallBenefitReadiness": "Detailed readiness by subject (approximate)",
+  "@paywallBenefitReadiness": {
+    "description": "Benefit: readiness by subject"
+  },
+  "paywallChoosePlan": "Choose a plan",
+  "@paywallChoosePlan": {
+    "description": "Heading above the plans"
+  },
+  "paywallBestChoice": "Best choice",
+  "@paywallBestChoice": {
+    "description": "Label of the lifetime plan"
+  },
+  "paywallPlanLifetime": "Lifetime",
+  "@paywallPlanLifetime": {
+    "description": "Name of the one-time lifetime plan"
+  },
+  "paywallLifetimePrice": "{price} · one-time payment",
+  "@paywallLifetimePrice": {
+    "description": "Price line of the lifetime plan; price comes from the store",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallDurationDay": "{count, plural, one{{count} day} other{{count} days}}",
+  "@paywallDurationDay": {
+    "description": "Length of a period, for example \"3 months\"",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallDurationWeek": "{count, plural, one{{count} week} other{{count} weeks}}",
+  "@paywallDurationWeek": {
+    "description": "Length of a period, for example \"3 months\"",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallDurationMonth": "{count, plural, one{{count} month} other{{count} months}}",
+  "@paywallDurationMonth": {
+    "description": "Length of a period, for example \"3 months\"",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallDurationYear": "{count, plural, one{{count} year} other{{count} years}}",
+  "@paywallDurationYear": {
+    "description": "Length of a period, for example \"3 months\"",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallPerDay": "day",
+  "@paywallPerDay": {
+    "description": "Single unit after the slash in a price, for example \"/ month\""
+  },
+  "paywallPerWeek": "week",
+  "@paywallPerWeek": {
+    "description": "Single unit after the slash in a price, for example \"/ month\""
+  },
+  "paywallPerMonth": "month",
+  "@paywallPerMonth": {
+    "description": "Single unit after the slash in a price, for example \"/ month\""
+  },
+  "paywallPerYear": "year",
+  "@paywallPerYear": {
+    "description": "Single unit after the slash in a price, for example \"/ month\""
+  },
+  "paywallPricePer": "{price} / {period}",
+  "@paywallPricePer": {
+    "description": "Price per period, for example \"PLN 24,99 / month\"; both parts come from the store data",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallIntroFree": "{trial} free, then {price}",
+  "@paywallIntroFree": {
+    "description": "Free trial line; trial is a length such as \"3 days\"; price is the price after the trial",
+    "placeholders": {
+      "trial": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallIntroPaid": "{period}: {introPrice}, then {price}",
+  "@paywallIntroPaid": {
+    "description": "Reduced-price introductory period line",
+    "placeholders": {
+      "period": {
+        "type": "String"
+      },
+      "introPrice": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallContinue": "Continue",
+  "@paywallContinue": {
+    "description": "Button that buys the selected plan"
+  },
+  "paywallRestore": "Restore purchases",
+  "@paywallRestore": {
+    "description": "Button that restores purchases"
+  },
+  "paywallRenewalNotice": "Subscriptions renew automatically for the same period at the price shown until you cancel. Payment is charged to your store account. To avoid the next charge, cancel in your account settings in the store at least 24 hours before the current period ends.",
+  "@paywallRenewalNotice": {
+    "description": "Auto-renewal and cancellation terms of subscriptions (any store)"
+  },
+  "paywallRenewalNoticeIos": "Subscriptions renew automatically for the same period at the price shown until you cancel. Payment is charged to your Apple ID account. To avoid the next charge, cancel in your Apple ID account settings (App Store) at least 24 hours before the current period ends.",
+  "@paywallRenewalNoticeIos": {
+    "description": "Auto-renewal and cancellation terms of subscriptions (Ios)"
+  },
+  "paywallRenewalNoticeAndroid": "Subscriptions renew automatically for the same period at the price shown until you cancel. Payment is charged to your Google Play account. To avoid the next charge, cancel in your Google Play account settings at least 24 hours before the current period ends.",
+  "@paywallRenewalNoticeAndroid": {
+    "description": "Auto-renewal and cancellation terms of subscriptions (Android)"
+  },
+  "paywallTrialNotice": "A free trial becomes a paid subscription at the price shown unless you cancel before it ends.",
+  "@paywallTrialNotice": {
+    "description": "Terms of a free trial"
+  },
+  "paywallOneTimeNotice": "Lifetime is a one-time payment: it does not renew and is not a subscription.",
+  "@paywallOneTimeNotice": {
+    "description": "Terms of the lifetime plan"
+  },
+  "paywallLoading": "Loading plans…",
+  "@paywallLoading": {
+    "description": "Shown while the plans load"
+  },
+  "paywallErrorNetwork": "No connection. Check your internet and try again.",
+  "@paywallErrorNetwork": {
+    "description": "Error: no connection"
+  },
+  "paywallErrorStore": "The store could not complete the request. Please try again later.",
+  "@paywallErrorStore": {
+    "description": "Error: the store reported a problem"
+  },
+  "paywallErrorUnknown": "Something went wrong. Please try again.",
+  "@paywallErrorUnknown": {
+    "description": "Error: anything else"
+  },
+  "paywallEmpty": "No plans are available right now. Please try again later.",
+  "@paywallEmpty": {
+    "description": "The store has no plans to offer"
+  },
+  "paywallUnavailable": "Purchases are not available in this build of the app.",
+  "@paywallUnavailable": {
+    "description": "Build without store keys"
+  },
+  "paywallRetry": "Try again",
+  "@paywallRetry": {
+    "description": "Retry button"
+  },
+  "paywallPurchasing": "Processing the purchase…",
+  "@paywallPurchasing": {
+    "description": "Shown while a purchase is processed"
+  },
+  "paywallPending": "Your purchase is waiting for approval (for example Ask to Buy or a delayed payment). Premium unlocks as soon as it is approved.",
+  "@paywallPending": {
+    "description": "Purchase waits for approval"
+  },
+  "paywallNotActivated": "The payment went through, but Premium is not active yet. Try \"Restore purchases\" in a moment.",
+  "@paywallNotActivated": {
+    "description": "Payment went through but Premium is not active"
+  },
+  "paywallRestoreNone": "No active purchases were found for this store account.",
+  "@paywallRestoreNone": {
+    "description": "Restore found nothing"
+  },
+  "paywallThanksTitle": "Thank you!",
+  "@paywallThanksTitle": {
+    "description": "Shown after a successful purchase"
+  },
+  "paywallThanksBody": "Premium is unlocked. You can go back to what you were doing.",
+  "@paywallThanksBody": {
+    "description": "Shown after a successful purchase"
+  },
+  "paywallAlreadyTitle": "Premium is active",
+  "@paywallAlreadyTitle": {
+    "description": "Shown when the paywall opens and Premium is already active"
+  },
+  "paywallAlreadyBody": "All features are unlocked.",
+  "@paywallAlreadyBody": {
+    "description": "Shown when Premium is already active"
+  },
+  "paywallSemSelected": "selected",
+  "@paywallSemSelected": {
+    "description": "Accessibility: the plan is selected"
+  },
+  "paywallSemNotSelected": "not selected",
+  "@paywallSemNotSelected": {
+    "description": "Accessibility: the plan is not selected"
+  },
+  "paywallSettingsSection": "Purchases",
+  "@paywallSettingsSection": {
+    "description": "Settings section title"
+  },
+  "paywallSettingsRestoreTitle": "Restore purchases",
+  "@paywallSettingsRestoreTitle": {
+    "description": "Settings: restore purchases"
+  },
+  "paywallSettingsRestoreSubtitle": "Get Premium back after reinstalling the app or on a new phone.",
+  "@paywallSettingsRestoreSubtitle": {
+    "description": "Settings: restore purchases, explanation"
+  },
+  "paywallSettingsUnavailable": "Not available in this build of the app.",
+  "@paywallSettingsUnavailable": {
+    "description": "Settings: restore is not possible in this build"
+  },
+  "paywallSettingsManage": "To cancel or change a subscription, open your account settings in the store.",
+  "@paywallSettingsManage": {
+    "description": "Settings: how to cancel a subscription (any store)"
+  },
+  "paywallSettingsManageIos": "To cancel or change a subscription, open the subscription settings of your Apple ID (App Store).",
+  "@paywallSettingsManageIos": {
+    "description": "Settings: how to cancel a subscription (Ios)"
+  },
+  "paywallSettingsManageAndroid": "To cancel or change a subscription, open the subscriptions of your Google Play account.",
+  "@paywallSettingsManageAndroid": {
+    "description": "Settings: how to cancel a subscription (Android)"
+  },
+  "paywallSettingsRestored": "Premium restored",
+  "@paywallSettingsRestored": {
+    "description": "Snack bar after a successful restore"
+  },
+  "paywallPlanPrepaid": "{duration} of access",
+  "@paywallPlanPrepaid": {
+    "description": "Name of a prepaid plan (one-time payment for a period)",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallPrepaidPrice": "{price} · one-time payment, no renewal",
+  "@paywallPrepaidPrice": {
+    "description": "Price line of a prepaid plan; price comes from the store",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallTitleMaterials": "Explanations and study notes are part of Premium",
+  "@paywallTitleMaterials": {
+    "description": "Paywall title when opened from a locked explanation or summary section"
+  },
+  "paywallSubtitleMaterials": "{count, plural, one{Free access opens {count} explanation per topic and the first section of every study note.} other{Free access opens {count} explanations per topic and the first section of every study note.}}",
+  "@paywallSubtitleMaterials": {
+    "description": "Paywall subtitle for the study materials; count is the free explanations per topic",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallBenefitMaterials": "Explanations of the questions in all nine subjects and study notes for air law and meteorology (in Polish only)",
+  "@paywallBenefitMaterials": {
+    "description": "Benefit: explanations and study notes"
+  },
+  "paywallSettingsRenewalTitle": "Renewal reminder",
+  "@paywallSettingsRenewalTitle": {
+    "description": "Settings switch: remind before the subscription renews"
+  },
+  "paywallSettingsRenewalSubtitle": "We'll notify you before your subscription renews.",
+  "@paywallSettingsRenewalSubtitle": {
+    "description": "Subtitle of the renewal reminder switch"
+  },
+  "practiceProgress": "{current} / {total}",
+  "@practiceProgress": {
+    "description": "Position in the session",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceFinishSession": "Finish session",
+  "@practiceFinishSession": {
+    "description": "Tooltip of the finish button"
+  },
+  "practiceLastQuestionButton": "Finish",
+  "@practiceLastQuestionButton": {
+    "description": "Next button on the last question"
+  },
+  "practiceBookmarkAdd": "Bookmark question",
+  "@practiceBookmarkAdd": {
+    "description": "Tooltip: add a bookmark"
+  },
+  "practiceBookmarkRemove": "Remove bookmark",
+  "@practiceBookmarkRemove": {
+    "description": "Tooltip: remove a bookmark"
+  },
+  "practiceFeedbackCorrect": "Correct!",
+  "@practiceFeedbackCorrect": {
+    "description": "Feedback after a correct answer"
+  },
+  "practiceFeedbackWrong": "Wrong. The correct answer is highlighted.",
+  "@practiceFeedbackWrong": {
+    "description": "Feedback after a wrong answer"
+  },
+  "practiceAnswerCorrectSemantics": "correct answer",
+  "@practiceAnswerCorrectSemantics": {
+    "description": "Accessibility label of the correct answer"
+  },
+  "practiceAnswerWrongSemantics": "your answer, wrong",
+  "@practiceAnswerWrongSemantics": {
+    "description": "Accessibility label of a wrong chosen answer"
+  },
+  "practiceRetryTitle": "REPEAT MISTAKES",
+  "@practiceRetryTitle": {
+    "description": "Title of the session that repeats session mistakes"
+  },
+  "practiceSummaryTitle": "Session summary",
+  "@practiceSummaryTitle": {
+    "description": "Title of the summary"
+  },
+  "practiceSummaryCorrect": "{count, plural, one{{count} correct answer} other{{count} correct answers}}",
+  "@practiceSummaryCorrect": {
+    "description": "Number of correct answers in the session",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSummaryWrong": "{count, plural, one{{count} wrong answer} other{{count} wrong answers}}",
+  "@practiceSummaryWrong": {
+    "description": "Number of wrong answers in the session",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSummaryAccuracy": "Accuracy: {percent}%",
+  "@practiceSummaryAccuracy": {
+    "description": "Accuracy of the session",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSummaryNothing": "You have not answered any question in this session.",
+  "@practiceSummaryNothing": {
+    "description": "Summary of an empty session"
+  },
+  "practiceRepeatMistakes": "Repeat mistakes of this session",
+  "@practiceRepeatMistakes": {
+    "description": "Button that starts a session with the wrong answers"
+  },
+  "practiceEmptyLearn": "There are no questions to practise here.",
+  "@practiceEmptyLearn": {
+    "description": "Empty learn session"
+  },
+  "practiceEmptyMistakes": "No mistakes to fix. Well done!",
+  "@practiceEmptyMistakes": {
+    "description": "Empty mistakes session"
+  },
+  "practiceEmptyReview": "Nothing is due for review today.",
+  "@practiceEmptyReview": {
+    "description": "Empty review session"
+  },
+  "practiceEmptyBookmarks": "You have not bookmarked any question in this subject yet.",
+  "@practiceEmptyBookmarks": {
+    "description": "Empty bookmarks session"
+  },
+  "practiceLimitTitle": "Daily limit reached",
+  "@practiceLimitTitle": {
+    "description": "Title when the free daily limit is reached"
+  },
+  "practiceLimitBody": "{count, plural, one{Free access includes {count} answer per day.} other{Free access includes {count} answers per day.}} Come back tomorrow or go Premium for unlimited practice.",
+  "@practiceLimitBody": {
+    "description": "Explanation of the free daily limit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceLockedTitle": "Premium feature",
+  "@practiceLockedTitle": {
+    "description": "Title of the locked-mode screen"
+  },
+  "practiceLockedBody": "My mistakes and spaced repetition are available in Premium.",
+  "@practiceLockedBody": {
+    "description": "Body of the locked-mode screen"
+  },
+  "practiceLockedBadge": "Premium",
+  "@practiceLockedBadge": {
+    "description": "Badge of a locked mode tile"
+  },
+  "practiceModeLearnStatus": "{count, plural, =0{All questions covered} one{{count} question not seen yet} other{{count} questions not seen yet}}",
+  "@practiceModeLearnStatus": {
+    "description": "Counter of the learn tile",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceModeMistakesStatus": "{count, plural, =0{No mistakes} one{{count} question to fix} other{{count} questions to fix}}",
+  "@practiceModeMistakesStatus": {
+    "description": "Counter of the mistakes tile",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceModeReviewStatus": "{count, plural, =0{Nothing due} one{{count} question due} other{{count} questions due}}",
+  "@practiceModeReviewStatus": {
+    "description": "Counter of the review tile",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceModeBookmarksStatus": "{count, plural, =0{No bookmarks} one{{count} bookmarked question} other{{count} bookmarked questions}}",
+  "@practiceModeBookmarksStatus": {
+    "description": "Counter of the bookmarks tile",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSubjectCoverage": "{percent}% covered",
+  "@practiceSubjectCoverage": {
+    "description": "Coverage of a subject",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSubjectAccuracy": "{percent}% accuracy",
+  "@practiceSubjectAccuracy": {
+    "description": "Accuracy of a subject",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSubjectNotStarted": "Not started",
+  "@practiceSubjectNotStarted": {
+    "description": "Subject without any answer"
+  },
+  "practiceLoadError": "Could not load the questions.",
+  "@practiceLoadError": {
+    "description": "Error while preparing a practice session"
+  },
+  "practiceSaveError": "Could not save your answer. It does not count yet.",
+  "@practiceSaveError": {
+    "description": "Shown when an answer could not be stored"
+  },
+  "practiceSaveRetry": "Try again",
+  "@practiceSaveRetry": {
+    "description": "Retry storing the answer"
+  },
+  "practiceLimitRecheck": "Check again",
+  "@practiceLimitRecheck": {
+    "description": "Re-check the daily limit"
+  },
+  "practiceBookmarkError": "Could not save the bookmark.",
+  "@practiceBookmarkError": {
+    "description": "Shown when a bookmark could not be stored"
   }
 }

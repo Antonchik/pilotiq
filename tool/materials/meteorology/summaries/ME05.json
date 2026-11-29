@@ -1,0 +1,395 @@
+{
+  "topic": "ME05",
+  "sections": [
+    {
+      "id": "ME05-1",
+      "status": "disputed",
+      "heading": "Piętra i rodzaje chmur",
+      "body": [
+        "Chmura to widoczny zbiór drobnych kropelek wody i (lub) cząstek lodu w atmosferze nad powierzchnią Ziemi; mgła różni się od niej tylko tym, że jej podstawa leży przy ziemi. Podstawę chmur liczy się od ziemi do dolnej granicy chmur, a w meldunku METAR wysokość warstwy chmur podaje się w stopach nad ziemią (AGL).",
+        "Umownie część atmosfery, w której zwykle występują chmury, dzieli się na trzy piętra: wysokie, średnie i niskie. Piętra zachodzą na siebie, a ich granice zależą od szerokości geograficznej.",
+        "- wysokie: Ci, Cc, Cs, zbudowane niemal wyłącznie z kryształków lodu;",
+        "- średnie: Ac, As, Ns, zbudowane głównie z kropel wody;",
+        "- niskie: Cu, TCu, Sc, St, Cb; podstawy chmur niskich leżą od ziemi do około 6500 ft (2 km).",
+        "Cu i Cb mają podstawy zwykle w piętrze niskim, lecz ich rozwój pionowy jest często tak duży, że wierzchołki mogą sięgać piętra średniego i wysokiego. Klucz ULC w pytaniu o Cu przyjmuje grupę chmur o budowie pionowej; FAA zalicza Cu do chmur niskich. Ns jest oficjalnie chmurą piętra średniego, choć zwykle sięga także innych pięter; inne klasyfikacje mogą zaliczać ją do niskich."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.1",
+          "quote": "A cloud is a visible aggregate of minute water droplets and/or ice particles"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.1",
+          "quote": "of fog is at the Earth’s surface while clouds are above the surface."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.3",
+          "quote": "Table 13-2. Approximate Height of Cloud Bases above the Surface"
+        },
+        {
+          "src": "FAA-AC-00-45H",
+          "loc": "pkt 3.1.5.9",
+          "quote": "The height of the layer is recorded in feet above ground level (AGL)."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.3",
+          "quote": "present has been divided into three levels: high, middle, and low (see Table 13-2). Each"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.3",
+          "quote": "The levels overlap and their limits vary with latitude."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.1",
+          "quote": "Cirrus (Ci), Cirrocumulus (Cc), and Cirrostratus (Cs) are high-level clouds."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.1",
+          "quote": "They are composed almost entirely of ice"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2",
+          "quote": "Altocumulus (Ac), Altostratus (As), and Nimbostratus (Ns) are mid-level"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2",
+          "quote": "They are composed primarily of water droplets; however, they can also"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2",
+          "quote": "Nimbostratus is almost invariably found in the middle level, but it usually extends"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2",
+          "quote": "into the other levels."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "It is officially classified as a middle cloud"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "classification systems may identify it as a low-level cloud."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3",
+          "quote": "Cumulus (Cu), Towering cumulus (TCu), Stratocumulus (Sc), Stratus (St),"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3",
+          "quote": "and Cumulonimbus (Cb) are low clouds composed of water droplets."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3",
+          "quote": "low level, but their vertical extent is often so great that their tops may reach into the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3",
+          "quote": "middle and high levels."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.3",
+          "quote": "Surface-6,500 ft (0-2 km) Surface-6,500 ft (0-2 km)"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.1",
+          "quote": "These elements develop vertically,"
+        }
+      ],
+      "disputeNote": "Według pkt 13.4.3 AC 00-6B (FAA) Cu należy do chmur niskich, a według pkt 13.4.3.1 jej elementy rozwijają się pionowo; piętro niskie jest więc odpowiedzią możliwą do obrony. Na egzaminie ULC zaliczana jest odpowiedź z klucza.",
+      "questionKeys": [
+        "PL050-0012#63c6d4ac",
+        "PL050-0012#f9dd83fc",
+        "PL050-0015#e2c761d4",
+        "PL050-0015#f721594c",
+        "PL050-0077#6249bf97",
+        "PL050-0077#f110ce2f"
+      ]
+    },
+    {
+      "id": "ME05-2",
+      "status": "disputed",
+      "heading": "Opady ciągłe i mżawka",
+      "body": [
+        "Opad ciągły daje Ns: szara, często ciemna warstwa chmur, rozmyta przez mniej lub bardziej ciągle padający deszcz, śnieg lub podobne opady, które w większości przypadków docierają do ziemi.",
+        "As to szara lub niebieskawa płachta lub warstwa chmur; gdy gęstnieje, a jej podstawa się obniża, może zacząć dawać opad i wtedy FAA nazywa ją Ns. Klucz ULC w pytaniu o opady ciągłe przyjmuje St, Ns i As; FAA łączy opad ciągły z Ns.",
+        "St, szara warstwa o dość jednolitej podstawie, zwykle nie daje opadu, a jeśli już, to drobne cząstki: mżawkę, kryształki lodu lub ziarna śniegu. Najwyżej jest to słaby opad, a Ns prawie zawsze daje deszcz lub śnieg. St fra to postrzępione fragmenty chmur niskich, określane jako chmury złej pogody: zawsze towarzyszą innym chmurom, krótko przed opadem, w czasie opadu i krótko po nim, często pod obniżającym się As lub Ns.",
+        "Chmury warstwowe w kluczu ULC to Ns i As: oba tworzą płachtę lub warstwę chmur, a Sc i Ac to warstwy lub płaty złożone z elementów (zaokrąglone masy, wały); Sc rzadko daje opad."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.2",
+          "quote": "and bring steady precipitation."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "Nimbostratus (Ns) is a gray cloud layer, often dark,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "rendered diffuse by more or less continuously falling rain, snow, ice pellets,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "etc., which in most cases reaches the ground."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "With further thickening of the altostratus and a lowering"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "of its base, the cloud may begin to produce precipitation, at which point it is called nimbostratus."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.2",
+          "quote": "form of a gray or bluish (never white) sheet or layer of striated, fibrous,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "in the form of a gray layer with a fairly uniform base."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "produce precipitation, but when it does occur, it is in the form of minute"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "particles, such as drizzle, ice crystals, or snow grains."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "although at most it can only produce weak precipitation."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "which nearly always produces rain, snow, or ice pellets."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "Figure 13-12. Stratus Fractus (StFra) and/or Cumulus Fractus (CuFra) of Bad Weather"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "These ragged shreds of low cloud always appear in association with other clouds for a short time before, during,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "and a short time after precipitation. They often form beneath lowering altostratus (As) or nimbostratus (Ns)."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.2",
+          "quote": "predominantly stratiform, in the form of a gray and/or whitish layer or patch,"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.2",
+          "quote": "Its elements are tessellated, rounded, roll-shaped, etc.;"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.2",
+          "quote": "Precipitation rarely occurs with stratocumulus."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1",
+          "quote": "and/or gray in color, that occurs as a layer or patch with a waved aspect, the"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.1",
+          "quote": "elements of which appear as laminae, rounded masses, rolls, etc. These"
+        }
+      ],
+      "disputeNote": "Według pkt 13.4.3.3 AC 00-6B (FAA) St zwykle nie daje opadu, a jeśli daje, są to drobne cząstki, takie jak mżawka, a według pkt 13.4.2.3 As, które zaczyna dawać opad, nazywa się już Ns. Źródło wiąże więc opad padający mniej więcej ciągle z Ns, a nie z samymi St i As. Na egzaminie ULC zaliczana jest odpowiedź z klucza.",
+      "questionKeys": [
+        "PL050-0016#29888800",
+        "PL050-0016#f85b6010",
+        "PL050-0017#0fa9be5a",
+        "PL050-0017#5e00c2f3",
+        "PL050-0072#0c0abb08",
+        "PL050-0072#38248317",
+        "PL050-0135#d62de798",
+        "PL050-0137#a0ca25a7",
+        "PL050-0137#e527a482",
+        "PL050-0138#6b0403b2",
+        "PL050-0138#abc2b4c8",
+        "PL050-0167#6d67e610"
+      ]
+    },
+    {
+      "id": "ME05-3",
+      "status": "verified",
+      "heading": "Opady przelotne, oblodzenie i turbulencja",
+      "body": [
+        "Z chmur kłębiastych pada opad przelotny: z Cu, jeśli występuje, zwykle taki, a z Cb często silny i zawsze przelotny. Grad to opad z burz, które zawsze wytwarza Cb.",
+        "Oblodzenie powstaje, gdy przechłodzone krople wody uderzają w płatowiec i zamarzają. Przechłodzone są krople o temperaturze poniżej 0 °C, które pozostały ciekłe. Przechłodzony staje się też deszcz, który spada przez warstwę powietrza o temperaturze ujemnej (deszcz przechłodzony).",
+        "- Ns, z którego pada ciągły opad: bardzo mała turbulencja, ale gdy temperatura jest bliska zera lub niższa, może grozić poważnym oblodzeniem;",
+        "- St: mała turbulencja lub jej brak, ale przy temperaturze bliskiej zera lub niższej może wystąpić groźne oblodzenie;",
+        "- Cu o małym rozwoju pionowym: pewna turbulencja, bez istotnego oblodzenia; TCu: bardzo silna turbulencja i pewne oblodzenie szkliste powyżej izotermy 0 °C;",
+        "- Cb: prawie wszystkie zagrożenia dla lotu, w tym ekstremalna turbulencja; powyżej izotermy 0 °C jest obfita woda przechłodzona, więc grozi oblodzenie."
+      ],
+      "refs": [
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.1",
+          "quote": "If precipitation occurs, it is usually of a showery nature."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.4",
+          "quote": "Its precipitation is often heavy and"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.4",
+          "quote": "always of a showery nature."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.4",
+          "quote": "snowflakes, snow pellets, and sometimes hail."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.1",
+          "quote": "A thunderstorm is a local storm, invariably produced by a cumulonimbus"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.6",
+          "quote": "Hail is precipitation in the form of balls or other irregular lumps of ice produced"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.6",
+          "quote": "by thunderstorms."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3",
+          "quote": "It occurs when supercooled water droplets strike the airframe and freeze."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.1.2",
+          "quote": "Supercooled water droplets are below freezing. Even though their temperature is below the freezing point, they"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.1.2",
+          "quote": "have not turned into ice."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.7",
+          "quote": "Subsequently, it falls through air at temperatures below freezing and becomes"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 18.3.7",
+          "quote": "supercooled. The SLDs freeze on impact with an aircraft."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "produces very little turbulence, but can pose a serious icing problem"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.2.3",
+          "quote": "if temperatures are near or below freezing."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "Stratus produces little or no turbulence, but temperatures near or below"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.3",
+          "quote": "freezing can create hazardous icing conditions."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.1",
+          "quote": "For cumulus with little vertical development, pilots can expect some"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.1",
+          "quote": "turbulence and no significant icing. However, for towering cumulus"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.1",
+          "quote": "(i.e., cumulus of moderate/strong development) pilots can expect very strong"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.1",
+          "quote": "turbulence and some clear icing above the freezing level (where temperatures"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.4",
+          "quote": "Cumulonimbus contains nearly the entire"
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 13.4.3.4",
+          "quote": "spectrum of flying hazards, including extreme turbulence."
+        },
+        {
+          "src": "FAA-AC-00-6B",
+          "loc": "pkt 19.6.5",
+          "quote": "Thunderstorms produce abundant supercooled liquid water above the freezing"
+        }
+      ],
+      "questionKeys": [
+        "PL050-0001#3143f4d4",
+        "PL050-0001#bf801a45",
+        "PL050-0069#07dc9528",
+        "PL050-0069#e96c4ae5",
+        "PL050-0156#3ea3070f",
+        "PL050-0156#67387431"
+      ]
+    }
+  ]
+}

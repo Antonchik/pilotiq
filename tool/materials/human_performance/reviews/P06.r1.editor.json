@@ -1,0 +1,147 @@
+[
+{
+"key": "PL040-0062#9a2d373b",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0097#d9803452",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0126#417ad16f",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0096#7ee530e2",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0097#a1a6c06e",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL040-0116#c4b1c4a9",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0117#904f682c",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL040-0135#4919dcb8",
+"verdict": "FIX",
+"note": "„constant-rate turn” = zakręt ze stałą prędkością kątową: poprawić na „w długotrwałym skoordynowanym zakręcie ze stałą prędkością kątową”."
+},
+{
+"key": "PL040-0140#fb4a285c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0162#0a270e94",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0169#cbb5ba5c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0153#4592db4f",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0155#a143db38",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0100#20733a68",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0101#78c2aef4",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL040-0101#af2ff5a5",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0102#6675bf7e",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL040-0102#787e58fb",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0103#66819015",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL040-0103#fb02db76",
+"verdict": "FIX",
+"note": "Pułapka: „odpowiedzi … są sprzeczne” zmienić na liczbę pojedynczą (jeden dystraktor)."
+},
+{
+"key": "PL040-0104#7fafc4dd",
+"verdict": "FIX",
+"note": "Przenieść do unverified (basis no-source): żadne źródło nie mówi o metabolizmie alkoholu w wątrobie; cytaty o stałym tempie eliminacji zostawić jako częściowy ref."
+},
+{
+"key": "PL040-0104#c0097f11",
+"verdict": "FIX",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL040-0230#d7283d74",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0231#31ca6540",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+},
+{
+"key": "PL040-0062#f7c98155",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0084#65e46e1c",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0096#ee901e85",
+"verdict": "FIX",
+"note": "Drugie zdanie powtarza pierwsze, a „nazywa –Gz” jest niezręczne: usunąć lub zastąpić faktem ze źródła (+Gz przy wyprowadzaniu z nurkowania i w pętli wewnętrznej, l.341–345)."
+},
+{
+"key": "PL040-0177#a5370e9e",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0178#91f3a561",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy werdykt oryginału."
+}
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "key": "PL070-0008#71855893",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0009#14528711",
+  "verdict": "DISPUTED",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0010#bb4e9c62",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0035#f368e5d5",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0036#55f8642e",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0042#06179f71",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL100-0061#fd7739ec",
+  "verdict": "PASS",
+  "note": "Editor."
+ },
+ {
+  "key": "PL070-0017#22c8deb8",
+  "verdict": "FIX",
+  "note": "Spór niezasadny: usunąć disputeNote; tekst ma zaznaczyć, że CAT.OP.MPA.225(a)(1) to przepis dla operacji CAT; NCO.GEN.105(f)(1) jako kontekst; opcjonalnie dodać (a)(2)."
+ },
+ {
+  "key": "PL070-0008#d6fc76fc",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0009#512d95b7",
+  "verdict": "DISPUTED",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0010#d5d0f392",
+  "verdict": "PASS",
+  "note": "sameAs."
+ },
+ {
+  "key": "PL070-0036#a74def59",
+  "verdict": "PASS",
+  "note": "sameAs."
+ }
+]

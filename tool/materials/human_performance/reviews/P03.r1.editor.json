@@ -1,0 +1,97 @@
+[
+ {
+  "key": "PL040-0021#f1bdc951",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0021#fcf7007e",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0034#4e9c9f9a",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0043#a16c1923",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0044#c537c3c7",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0011#12a5f625",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0012#d3fbb4b2",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0013#be956508",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0047#8442cc2b",
+  "verdict": "FIX",
+  "note": "Tekst nie łączy Prozacu z lekami przeciwdepresyjnymi z pytania: dopisać wprost (Prozac jako przykład leku psychotropowego; zastrzeżenie), dodać cytat l. 1432 „In this class it is the condition that becomes primary reason.”; AME = lekarz orzecznik (AeMC jako odpowiednik)."
+ },
+ {
+  "key": "PL040-0133#f905b6f0",
+  "verdict": "PASS",
+  "note": "Editor: PASS (cytaty dosłowne, klucz potwierdzony)."
+ },
+ {
+  "key": "PL040-0022#bbb12e01",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0035#6d74f62e",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0044#b229e7c1",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0045#67ebeca4",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0012#326d83af",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0013#94063ccd",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0134#b4d7d0c8",
+  "verdict": "PASS",
+  "note": "sameAs: dziedziczy werdykt oryginału."
+ },
+ {
+  "key": "PL040-0028#3fbcbf3e",
+  "verdict": "PASS",
+  "note": "sameAs na zweryfikowany rekord z wcześniejszej porcji."
+ },
+ {
+  "key": "PL040-0011#85be536e",
+  "verdict": "PASS",
+  "note": "sameAs na zweryfikowany rekord z wcześniejszej porcji."
+ }
+]

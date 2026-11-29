@@ -1,0 +1,22 @@
+[
+{
+"key": "PL040-0202#8ad11b7d",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0273#aa566dcd",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0274#bc22a719",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL040-0274#254ad0de",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+}
+]

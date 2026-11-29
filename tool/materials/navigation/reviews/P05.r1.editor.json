@@ -1,0 +1,137 @@
+[
+{
+"key": "PL060-0055#3e05cbdd",
+"verdict": "FIX",
+"note": "Zdanie 2 nic nie wyjaśnia; zastąpić oznaczonym wnioskiem własnym (płaszczyzna przez środek Ziemi prostopadła do osi → okrąg równoodległy od biegunów = równik); dopisek „co odpowiada odpowiedzi ULC »Równik«” przenieść za definicję równika."
+},
+{
+"key": "PL060-0055#7cc50bf9",
+"verdict": "FIX",
+"note": "sameAs: wymaga poprawki oryginału PL060-0055#3e05cbdd"
+},
+{
+"key": "PL060-0055#da9f5560",
+"verdict": "FIX",
+"note": "sameAs: wymaga poprawki oryginału PL060-0055#3e05cbdd"
+},
+{
+"key": "PL060-0065#7b822ade",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0066#5dc45dac",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0066#92d62016",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0066#92dc6734",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0067#0b30a275",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0067#2109562b",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0067#51b6b519",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0068#7f2bc31f",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0068#bee5f892",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0068#d91e20f8",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0065#3054c1e0",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0096#4c4bade4",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0096#f2d7fff6",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0097#c2c852eb",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0097#d829143a",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0120#24391971",
+"verdict": "FIX",
+"note": "Zdanie „nie wymienia wprost obwodów elektrycznych” jest nieprawdziwe (rozdz. 16 l. 21235–21239): dodać ref z l. 21236 „aircraft, such as electrical circuits, radio, lights, tools, engine,” i zastąpić zastrzeżenie wnioskiem, że podręcznik wymienia obwody elektryczne wśród wpływów magnetycznych powodujących dewiację."
+},
+{
+"key": "PL060-0120#9deb0714",
+"verdict": "FIX",
+"note": "Ten sam błąd co 0120#24391971: zdanie o niewymienianiu obwodów elektrycznych jest nieprawdziwe; dodać ref l. 21236 i zastąpić zastrzeżenie."
+},
+{
+"key": "PL060-0133#0d559e4a",
+"verdict": "FIX",
+"note": "Usunąć pułapkę o WCA razem z cytatem „WCA—correction applied…”: żadna błędna odpowiedź nie dotyczy WCA, a zdanie przeczy kluczowi bliźniaka (kąt znoszenia)."
+},
+{
+"key": "PL060-0100#7c5c19d6",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0111#b6131c48",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0221#30ceb3b3",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0221#a972eef6",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+},
+{
+"key": "PL060-0224#141c70b1",
+"verdict": "PASS",
+"note": "ok"
+},
+{
+"key": "PL060-0224#4417f560",
+"verdict": "PASS",
+"note": "sameAs: dziedziczy PASS oryginału."
+}
+]

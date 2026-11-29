@@ -1,0 +1,107 @@
+[
+{
+"key": "PL020-0068#2bc5da17",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL020-0076#539ab176",
+"verdict": "PASS",
+"note": "Cytat dosłowny: czerwone, zielone, białe."
+},
+{
+"key": "PL020-0083#2db565cc",
+"verdict": "PASS",
+"note": "Cytaty dosłowne, treść zgodna z kluczem; zastrzeżenie uczciwe."
+},
+{
+"key": "PL020-0096#5225cafe",
+"verdict": "FIX",
+"note": "Luka logiczna: cytaty nie wykazują, że ram air to ciśnienie całkowite; „total = dynamic + static” podsuwa błędną odpowiedź. Dodać ref FAA-H-8083-25C Chapter 8 „The pitot tube is utilized to measure the total combined” i napisać, że rurka Pitota odbiera ciśnienie całkowite."
+},
+{
+"key": "PL020-0118#91a71114",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL020-0119#e103a2e8",
+"verdict": "DISPUTED",
+"note": "Spór zasadny: słowniczek 32B mówi „maintain its rated sea-level horsepower”, klucz mówi „rośnie”."
+},
+{
+"key": "PL020-0121#38259db8",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL020-0235#f6a7e214",
+"verdict": "PASS",
+"note": "Cytaty dosłowne; zastrzeżenie uczciwe."
+},
+{
+"key": "PL020-0244#049d0694",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL020-0053#41223612",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL020-0054#d581792b",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL020-0055#401d2023",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL020-0056#966ac7c7",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL025-0025#ddf101f7",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL025-0026#c863d95c",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL025-0027#40e4c69a",
+"verdict": "PASS",
+"note": "Cytaty dosłowne; zastrzeżenie uczciwe."
+},
+{
+"key": "PL024-0006#3ef34989",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL024-0008#3294fdb0",
+"verdict": "PASS",
+"note": "Cytat dosłowny; zastrzeżenie uczciwe."
+},
+{
+"key": "PL021-0015#23802dfc",
+"verdict": "PASS",
+"note": "Cytaty dosłowne; zastrzeżenie uczciwe."
+},
+{
+"key": "PL021-0017#9d8429f4",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+},
+{
+"key": "PL021-0018#2d29bd82",
+"verdict": "PASS",
+"note": "Cytaty dosłowne."
+}
+]

@@ -1,9 +1,7 @@
 import 'package:pilotiq/src/about/about.dart';
-import 'package:pilotiq/src/home/home.dart';
-import 'package:pilotiq/src/purchases/paywall.dart';
+import 'package:pilotiq/src/home/app_gate.dart';
 
-var appRoutes = {
-  '/': (context) => const HomeScreen(),
+final appRoutes = {
+  '/': (context) => const AppGate(),
   '/about': (context) => const AboutScreen(),
-  '/paywall': (context) => const Paywall(),
 };

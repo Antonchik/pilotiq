@@ -1,0 +1,1674 @@
+{
+ "PL080-0006#758520a5": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (0144 i 0172 po drobnej poprawce tekstu wg wskazań editora).",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "b9f52c5c883567d0",
+  "verdict": "PASS"
+ },
+ "PL080-0006#9d04fda0": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "bcea6388c9372fbd",
+  "verdict": "PASS"
+ },
+ "PL080-0008#cb9aa1a1": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "e0ca17176ee12642",
+  "verdict": "PASS"
+ },
+ "PL080-0008#f210018c": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "fb1f0c976d78d6b5",
+  "verdict": "PASS"
+ },
+ "PL080-0009#047e9e37": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "77ecad32f4541c58",
+  "verdict": "PASS"
+ },
+ "PL080-0009#5103af6f": {
+  "date": "2026-11-27",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "6670d3f14f7e86b8",
+  "verdict": "PASS"
+ },
+ "PL080-0016#cb30ba81": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "00c57a2597088b1e",
+  "verdict": "PASS"
+ },
+ "PL080-0017#54566702": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 3 cytaty są dosłowne, każdy w jednej linii i w swojej kotwicy (Ch8 l.10829, Ch4 l.4505–4506). Spór jest zasadny: rozdział 8 podaje ciśnienie całkowite jako sumę ciśnienia dynamicznego i statycznego, czyli odpowiedź D z dystraktorów, a nie klucz „różnica”. disputeNote ma ok. 250 znaków, wskazuje rozdziały obecne w refs i zawiera formułę o kluczu. Z tekstem nie jest sprzeczny. Opcjonalnie: (1) w tekście nazwać wprost, że źródło odpowiada dystraktorowi „Suma ciśnienia dynamicznego i statycznego”; (2) zaznaczyć, że podręcznik nie używa terminu stagnation pressure, a utożsamienie z total pressure wynika z punktu spiętrzenia; (3) zgodnie z §4 tekst mógłby wskazać, skąd może się brać słowo „różnica”: Ch8 l.11267–11268 „pressure difference between pitot impact pressure” / „and static pressure” (prędkościomierz mierzy różnicę, czyli ciśnienie dynamiczne).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f0968f635b167eaa",
+  "verdict": "DISPUTED"
+ },
+ "PL080-0017#8fbb2520": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny: to samo pytanie i ten sam klucz w wariancie SPL. Werdykt dziedziczy po PL080-0017#54566702.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "7f56219858fa9edb",
+  "verdict": "DISPUTED"
+ },
+ "PL080-0018#2ac980ee": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "872718537f2e237a",
+  "verdict": "PASS"
+ },
+ "PL080-0018#4a8b894d": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "6d50ace90ebf642f",
+  "verdict": "PASS"
+ },
+ "PL080-0019#d3908d07": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "5a2d54da99bc6816",
+  "verdict": "PASS"
+ },
+ "PL080-0020#368a1e3e": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "3e81bad683cc0500",
+  "verdict": "PASS"
+ },
+ "PL080-0021#83ae5ad5": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "38712e802b4886d4",
+  "verdict": "PASS"
+ },
+ "PL080-0021#bb1a4112": {
+  "date": "2026-11-27",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "31792553d483486f",
+  "verdict": "PASS"
+ },
+ "PL080-0022#3e433fb5": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 5 cytatów jest dosłownych i jednoliniowych (Ch5 l.4876–4881, Ch4 l.4101). Źródło potwierdza klucz: prędkość od praktycznie zera przy powierzchni do free-stream velocity. Opcjonalnie: zdanie 3 („Według rozdziału 4 … bliską zeru”) powtarza zdanie 1, można je usunąć razem z ostatnim refem.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "762b61051d952a93",
+  "verdict": "PASS"
+ },
+ "PL080-0022#ac563eb2": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny (te same odpowiedzi, wariant PPL(A)/PPL(H)).",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "825765602ca80801",
+  "verdict": "PASS"
+ },
+ "PL080-0023#2d6014fb": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "a1dc54fb63f01ce3",
+  "verdict": "PASS"
+ },
+ "PL080-0023#f1e0eae9": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "fab24f8a902318cc",
+  "verdict": "PASS"
+ },
+ "PL080-0024#5a78e745": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "b24e7acf793c7361",
+  "verdict": "PASS"
+ },
+ "PL080-0024#afba0240": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "fe2b816d5eaf0cbb",
+  "verdict": "PASS"
+ },
+ "PL080-0025#1f0a149c": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "fcb2088e47f5ee31",
+  "verdict": "PASS"
+ },
+ "PL080-0025#60188dd3": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "a47c93971a977fd5",
+  "verdict": "PASS"
+ },
+ "PL080-0026#c218b520": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "17dba94ac3f3341c",
+  "verdict": "PASS"
+ },
+ "PL080-0026#f7a17aa7": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "23ffba6327a52a8b",
+  "verdict": "PASS"
+ },
+ "PL080-0028#33adc87d": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "f594b86702f7f0c9",
+  "verdict": "PASS"
+ },
+ "PL080-0028#fc6a4d94": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "507d85ef3fd07cdd",
+  "verdict": "PASS"
+ },
+ "PL080-0029#93bae1b2": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "05b5afe62aa0c74f",
+  "verdict": "PASS"
+ },
+ "PL080-0029#e5f0c262": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "51fe30cba61ab7e5",
+  "verdict": "PASS"
+ },
+ "PL080-0030#4d244754": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "1901d378f2a9a039",
+  "verdict": "PASS"
+ },
+ "PL080-0030#fbe10a36": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "b6d7432b47437bda",
+  "verdict": "PASS"
+ },
+ "PL080-0034#2c2cd0ff": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "4b79cea98f1f5f11",
+  "verdict": "PASS"
+ },
+ "PL080-0034#3996deb3": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "05dd662785bcaaa4",
+  "verdict": "PASS"
+ },
+ "PL080-0035#4c722f0b": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "b29c065fac9bac9d",
+  "verdict": "PASS"
+ },
+ "PL080-0035#5e071cf3": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "602cae89ce1df807",
+  "verdict": "PASS"
+ },
+ "PL080-0036#f410a07f": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "23e7b65fa6563234",
+  "verdict": "PASS"
+ },
+ "PL080-0037#e1d5305d": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "b9dec20140a18ce7",
+  "verdict": "PASS"
+ },
+ "PL080-0038#8eededc7": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "cf735eb47f6d0eae",
+  "verdict": "PASS"
+ },
+ "PL080-0038#aebade90": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "30e4ab014dbf8c32",
+  "verdict": "PASS"
+ },
+ "PL080-0041#2713f1b7": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "7fd1c249b74cc3dc",
+  "verdict": "PASS"
+ },
+ "PL080-0041#5b07ae75": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "ccb898ae1f4e291b",
+  "verdict": "PASS"
+ },
+ "PL080-0042#17cb823e": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b9b34ceeb644fe31",
+  "verdict": "PASS"
+ },
+ "PL080-0042#9db900a3": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "a344a1768fc199a5",
+  "verdict": "PASS"
+ },
+ "PL080-0047#2af52606": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "49064644d0e9a94a",
+  "verdict": "PASS"
+ },
+ "PL080-0047#686de124": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "bb2bd76e43b012e9",
+  "verdict": "PASS"
+ },
+ "PL080-0048#d2a58aed": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "49defce2fe3c9eb2",
+  "verdict": "PASS"
+ },
+ "PL080-0048#f6c7b65c": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "b3ce17bd426953b1",
+  "verdict": "PASS"
+ },
+ "PL080-0049#99b58f76": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "bae9c45df44ddbf2",
+  "verdict": "PASS"
+ },
+ "PL080-0049#b63838fa": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "368602a51d754eeb",
+  "verdict": "PASS"
+ },
+ "PL080-0050#0673300e": {
+  "date": "2026-11-27",
+  "note": "Cytaty są dosłowne (Ch5 l.4822, 4826, 4832). „Any AOA lower or higher … reduces the L/D” potwierdza klucz „zmienia się w zależności od kąta natarcia”. Pułapka jest trafna wobec dystraktora B i spójna z PL080-0125.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "b9e9487f1533f628",
+  "verdict": "PASS"
+ },
+ "PL080-0050#ca0f8c8e": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "e013c62b5b6d5c1d",
+  "verdict": "PASS"
+ },
+ "PL080-0052#1ea4e1a2": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "076b7c773dfd5e0d",
+  "verdict": "PASS"
+ },
+ "PL080-0052#b8916f88": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "1a00675d83b72e5c",
+  "verdict": "PASS"
+ },
+ "PL080-0053#6b2afd62": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "fe6d6372c0571751",
+  "verdict": "PASS"
+ },
+ "PL080-0053#9294e4ec": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "27b521af7d15ddfc",
+  "verdict": "PASS"
+ },
+ "PL080-0058#9516820f": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "e6eb50e81151695e",
+  "verdict": "PASS"
+ },
+ "PL080-0058#be5819ba": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "49520f4cf176d9d9",
+  "verdict": "PASS"
+ },
+ "PL080-0059#b041638c": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "63d8064c47681233",
+  "verdict": "PASS"
+ },
+ "PL080-0059#b428078a": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "5428f67a3d009256",
+  "verdict": "PASS"
+ },
+ "PL080-0060#01d4391e": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "4c7ef1827f3fabcf",
+  "verdict": "PASS"
+ },
+ "PL080-0060#d2b32393": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "c8afc1aa180cdf67",
+  "verdict": "PASS"
+ },
+ "PL080-0062#69b1e99c": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "e595f5dda8bbbf35",
+  "verdict": "PASS"
+ },
+ "PL080-0062#f913256f": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "a56c0f78c0bafa22",
+  "verdict": "PASS"
+ },
+ "PL080-0066#22a6e608": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "231ea21e29dcadfb",
+  "verdict": "PASS"
+ },
+ "PL080-0066#3fa96ee2": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "e55e2c109438c38e",
+  "verdict": "PASS"
+ },
+ "PL080-0068#025b7dae": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "4e7023184e5d149f",
+  "verdict": "PASS"
+ },
+ "PL080-0068#48ea9f2d": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "d258ab80e890bbc7",
+  "verdict": "PASS"
+ },
+ "PL080-0069#2aa72550": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "fe6141aceec634be",
+  "verdict": "PASS"
+ },
+ "PL080-0069#8e1effab": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "9d9c23f4046b2f41",
+  "verdict": "PASS"
+ },
+ "PL080-0074#97937237": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "320e8c5976845ab1",
+  "verdict": "PASS"
+ },
+ "PL080-0074#d6975e9d": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "0a8b638df5ca61b6",
+  "verdict": "PASS"
+ },
+ "PL080-0075#12eb1e4f": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "780a9091a73620bb",
+  "verdict": "PASS"
+ },
+ "PL080-0075#18806e5c": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "abcb700094df7af7",
+  "verdict": "PASS"
+ },
+ "PL080-0077#172d54f7": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "153d87256174f639",
+  "verdict": "PASS"
+ },
+ "PL080-0079#a4e947fa": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "ed64a14c09c4d875",
+  "verdict": "PASS"
+ },
+ "PL080-0079#e0f0e0ad": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "f3354ca9c620bd44",
+  "verdict": "PASS"
+ },
+ "PL080-0080#17d6754c": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "a80b96bd190d7101",
+  "verdict": "PASS"
+ },
+ "PL080-0080#f31ce2f2": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "d8be6aab84a57486",
+  "verdict": "PASS"
+ },
+ "PL080-0085#1a4f601d": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 5 cytatów jest dosłownych i jednoliniowych (Ch5 l.6522, 6524, 6586, 6588, 6590). Zdania „for any aircraft” i „trigonometric relationship” potwierdzają, że wystarczy znać przechylenie. Opcjonalnie: zdanie 2 powtarza „dla dowolnego statku powietrznego” z zdania 1, wystarczy raz.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "1ab1043207974d08",
+  "verdict": "PASS"
+ },
+ "PL080-0085#45443a00": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "c5247dce94319cfa",
+  "verdict": "PASS"
+ },
+ "PL080-0086#038ee4c9": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 4 cytaty są dosłowne i jednoliniowe, w Chapter 6 (l.8097, 8101–8102, 8173). Wniosek o zmianie współczynników i wpływie na prędkość podejścia wynika z „compromise between high cruising speed and low landing speed”. Opcjonalnie: w zdaniu 1 napisać „opór indukowany” (induced drag), jak w PL080-0102, zamiast samego „opór”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f16fe61e0f2e1f34",
+  "verdict": "PASS"
+ },
+ "PL080-0086#0d335306": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "6d8c596fc6a65654",
+  "verdict": "PASS"
+ },
+ "PL080-0088#e42b9587": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d1718469eed6e936",
+  "verdict": "PASS"
+ },
+ "PL080-0089#0998d6fb": {
+  "date": "2026-11-27",
+  "note": "Cytaty są dosłowne (Ch5 l.5314, 5317). Neutral static stability („remain in a new condition”) uczciwie odpowiada równowadze obojętnej, a pułapka o chwiejnej (negative) jest poprawna. Opcjonalnie: „statek oddala się” zmienić na „statek powietrzny oddala się” i jednym słowem powiązać „ruch jednostajny” z pytania z „pozostaniem w nowym stanie”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "c5d3e19f32f49f3f",
+  "verdict": "PASS"
+ },
+ "PL080-0089#40926acb": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "f9bcc5956c886b63",
+  "verdict": "PASS"
+ },
+ "PL080-0090#0ceacc7a": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "1e3cf5b6d7e7db6a",
+  "verdict": "PASS"
+ },
+ "PL080-0090#89de7e62": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "b9ca33609a1e2185",
+  "verdict": "PASS"
+ },
+ "PL080-0091#555eca7f": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "91ee3de0aa4cb04a",
+  "verdict": "PASS"
+ },
+ "PL080-0091#7048fe94": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "4d29c316ada5e98e",
+  "verdict": "PASS"
+ },
+ "PL080-0095#4ce5d6cb": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (0144 i 0172 po drobnej poprawce tekstu wg wskazań editora).",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "ccc8a2fb670fa9fb",
+  "verdict": "PASS"
+ },
+ "PL080-0095#829cad0a": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "ae2dc80a68108f83",
+  "verdict": "PASS"
+ },
+ "PL080-0102#88376502": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "d3fd7b7b6857cfc6",
+  "verdict": "PASS"
+ },
+ "PL080-0102#9a89d875": {
+  "date": "2026-11-27",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "b6c00e91032de78e",
+  "verdict": "PASS"
+ },
+ "PL080-0103#1feb23de": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P05c",
+  "round": 2,
+  "textSha": "8b558c1f1e1592a6",
+  "verdict": "PASS"
+ },
+ "PL080-0103#7aedc1cf": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P05c",
+  "round": 2,
+  "textSha": "2fc40c416078180d",
+  "verdict": "PASS"
+ },
+ "PL080-0105#4fa3bdca": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "3a8e5948b21d0c6d",
+  "verdict": "PASS"
+ },
+ "PL080-0105#73424159": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "285b128b10a0c037",
+  "verdict": "PASS"
+ },
+ "PL080-0110#b2795e43": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "cf261ab145a56b03",
+  "verdict": "PASS"
+ },
+ "PL080-0110#d8e205a3": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "b0a0d755f7d7b141",
+  "verdict": "PASS"
+ },
+ "PL080-0116#7733036d": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "d95e4ad1dfc5542c",
+  "verdict": "PASS"
+ },
+ "PL080-0116#b8b48690": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "99d322fa6907e957",
+  "verdict": "PASS"
+ },
+ "PL080-0122#8646f93f": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "4a9a1b53fe2b2e01",
+  "verdict": "PASS"
+ },
+ "PL080-0122#da238f19": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "2765b8982f6de936",
+  "verdict": "PASS"
+ },
+ "PL080-0123#8a80b724": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "0f3d403a4f511056",
+  "verdict": "PASS"
+ },
+ "PL080-0123#b88e1dfc": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "17377c2dc6e72680",
+  "verdict": "PASS"
+ },
+ "PL080-0124#8ca0a7b3": {
+  "date": "2026-11-27",
+  "note": "Editor runda 2: PASS (uwagi z rundy 1 uwzględnione, cytaty dosłowne).",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "d85fb583d33c050c",
+  "verdict": "PASS"
+ },
+ "PL080-0124#ccb3543d": {
+  "date": "2026-11-27",
+  "note": "sameAs: dziedziczy PASS oryginału.",
+  "portion": "P01",
+  "round": 2,
+  "textSha": "1675e8f952257e19",
+  "verdict": "PASS"
+ },
+ "PL080-0125#3952aaee": {
+  "date": "2026-11-27",
+  "note": "Cytaty są dosłowne (Ch5 l.4822, 4853). Wniosek, że L/D max to jedna wartość przy jednym CL i AOA, wynika ze źródła. Opcjonalnie: dopisek o wpływie konfiguracji można powiązać z kluczem („stała dla danego profilu/konfiguracji”), żeby nie brzmiał jak zaprzeczenie „stałej”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "e5b0ddc4694c741a",
+  "verdict": "PASS"
+ },
+ "PL080-0125#6d3bdb7e": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "9427363c7856e87b",
+  "verdict": "PASS"
+ },
+ "PL080-0127#3f298092": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "f35527a096211c1d",
+  "verdict": "PASS"
+ },
+ "PL080-0127#ee522bbe": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "1a2b81afc382ebe6",
+  "verdict": "PASS"
+ },
+ "PL080-0128#1751c601": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (0144 i 0172 po drobnej poprawce tekstu wg wskazań editora).",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "33f2f44c1551d90a",
+  "verdict": "PASS"
+ },
+ "PL080-0128#98c66ccc": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "7e001a4cb276e0df",
+  "verdict": "PASS"
+ },
+ "PL080-0132#0c127233": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "fe335beec4b14c82",
+  "verdict": "PASS"
+ },
+ "PL080-0132#8f607d63": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "d08d2806de8c49d2",
+  "verdict": "PASS"
+ },
+ "PL080-0144#3374e917": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (0144 i 0172 po drobnej poprawce tekstu wg wskazań editora).",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "ddc5286ea5c85400",
+  "verdict": "PASS"
+ },
+ "PL080-0144#9a9f741c": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "1bd890b1eedd21c9",
+  "verdict": "PASS"
+ },
+ "PL080-0145#38dad683": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "06178b8754c31d7b",
+  "verdict": "PASS"
+ },
+ "PL080-0145#8529c476": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "f4911500d5f1c968",
+  "verdict": "PASS"
+ },
+ "PL080-0151#339ebc1d": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "1c64220e3ad8051e",
+  "verdict": "PASS"
+ },
+ "PL080-0161#1c2b95f0": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "87aaa0098e097945",
+  "verdict": "PASS"
+ },
+ "PL080-0161#4f8799c6": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "33245abf0c5315b4",
+  "verdict": "PASS"
+ },
+ "PL080-0163#1952afca": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "aa676db6207060c6",
+  "verdict": "PASS"
+ },
+ "PL080-0163#3536cc03": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 2,
+  "textSha": "b99b210c89692581",
+  "verdict": "PASS"
+ },
+ "PL080-0168#43fe3de6": {
+  "date": "2026-11-27",
+  "note": "Wszystkie 4 cytaty są dosłownymi fragmentami linii w Chapter 5 (l.5828, 5834, 5836, 5837). Zdanie „ROT is too great for the angle of bank” oraz korekta przez zwiększenie przechylenia potwierdzają klucz, a pułapka o slipping turn jest poprawna. Opcjonalnie: zamiast własnego terminu „zakręt z wyniesieniem na zewnątrz” użyć słowa z pytania, „wyślizg (skidding turn)”, i otworzyć tekst zdaniem „Zgodnie z rozdziałem 5…”.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "7d3dff91098515f8",
+  "verdict": "PASS"
+ },
+ "PL080-0168#77de5f85": {
+  "date": "2026-11-27",
+  "note": "sameAs jest poprawny.",
+  "portion": "P01",
+  "round": 1,
+  "textSha": "7b35b08eeff507e8",
+  "verdict": "PASS"
+ },
+ "PL080-0169#9fedfd64": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "8b1ceddde7b5bf76",
+  "verdict": "PASS"
+ },
+ "PL080-0169#b17baa28": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "0e0d70b6fd19b2dc",
+  "verdict": "PASS"
+ },
+ "PL080-0172#91be7efb": {
+  "date": "2026-11-28",
+  "note": "Editor runda 2: PASS (0144 i 0172 po drobnej poprawce tekstu wg wskazań editora).",
+  "portion": "P02",
+  "round": 2,
+  "textSha": "737df0e936ab27d8",
+  "verdict": "PASS"
+ },
+ "PL080-0173#9e981a03": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "4a1f9f56b0ee166d",
+  "verdict": "PASS"
+ },
+ "PL080-0183#25a542c0": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "836ce4678e45e594",
+  "verdict": "PASS"
+ },
+ "PL080-0183#f8caacba": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "12f62b7797439bc5",
+  "verdict": "PASS"
+ },
+ "PL080-0190#8caa5049": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "b6b4041b0bd4ec49",
+  "verdict": "PASS"
+ },
+ "PL080-0191#019f4507": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "b4a0de935b45ef87",
+  "verdict": "PASS"
+ },
+ "PL080-0191#efecc9f2": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d3a5542cebc7072b",
+  "verdict": "PASS"
+ },
+ "PL080-0192#14ed082d": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "17f459b5df4e9346",
+  "verdict": "PASS"
+ },
+ "PL080-0192#33230000": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "71db0c271da8f450",
+  "verdict": "PASS"
+ },
+ "PL080-0196#201c951f": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "6cf075cc46d0331e",
+  "verdict": "PASS"
+ },
+ "PL080-0196#d43cb4f4": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "ea7a7d951c526529",
+  "verdict": "PASS"
+ },
+ "PL080-0201#3cec0a0b": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "f94d6c2f57cf140a",
+  "verdict": "PASS"
+ },
+ "PL080-0201#7592d3a0": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b7c28709b8a48371",
+  "verdict": "PASS"
+ },
+ "PL080-0202#f70a5f6a": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "d569c9d7ebcc52d9",
+  "verdict": "PASS"
+ },
+ "PL080-0203#c2215579": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "00712541306933b7",
+  "verdict": "PASS"
+ },
+ "PL080-0203#e33a0487": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "37c89b3369e5ac02",
+  "verdict": "PASS"
+ },
+ "PL080-0204#711ec54c": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "747e131f50651ae8",
+  "verdict": "PASS"
+ },
+ "PL080-0204#95953878": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "25b8906f2f13fb1f",
+  "verdict": "PASS"
+ },
+ "PL080-0205#22635415": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "a1c7cab01e861949",
+  "verdict": "PASS"
+ },
+ "PL080-0205#c3e8321f": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "b3ab6bd4a4f033b4",
+  "verdict": "PASS"
+ },
+ "PL080-0206#8d66261c": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "87113880f75ac7ee",
+  "verdict": "PASS"
+ },
+ "PL080-0206#b87c576d": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "d123a136a2a93385",
+  "verdict": "PASS"
+ },
+ "PL080-0207#365de36c": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "df3c6e667273a549",
+  "verdict": "PASS"
+ },
+ "PL080-0207#b1cb3cc3": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "327fe40942a5ef56",
+  "verdict": "PASS"
+ },
+ "PL080-0208#38abacdc": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "1abacb24ef99abb1",
+  "verdict": "PASS"
+ },
+ "PL080-0208#4095266c": {
+  "date": "2026-11-28",
+  "note": "sameAs: dziedziczy werdykt oryginału.",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "8ffeab764e01219e",
+  "verdict": "PASS"
+ },
+ "PL080-0209#b0065625": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "7d88572f80adfd32",
+  "verdict": "PASS"
+ },
+ "PL080-0209#edd7c94a": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "ee7376bb7275030d",
+  "verdict": "PASS"
+ },
+ "PL080-0210#27fb96ad": {
+  "date": "2026-11-28",
+  "note": "Runda 2: poprawka wprowadzona, cytaty dosłowne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "d8938dd972f42b22",
+  "verdict": "PASS"
+ },
+ "PL080-0210#4d755fbf": {
+  "date": "2026-11-28",
+  "note": "Runda 2: poprawka wprowadzona, cytaty dosłowne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "ede55d0b80477526",
+  "verdict": "PASS"
+ },
+ "PL080-0217#00b7c3df": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "0fa4205f2ef33c4a",
+  "verdict": "PASS"
+ },
+ "PL080-0217#5de914d8": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "1d9439a7cec41a41",
+  "verdict": "PASS"
+ },
+ "PL080-0218#4fcbc0da": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "1dba13a5d75f31a6",
+  "verdict": "PASS"
+ },
+ "PL080-0218#ce05015b": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "ca85df52505f8f3e",
+  "verdict": "PASS"
+ },
+ "PL080-0245#116dca90": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "b345c0327db42b5e",
+  "verdict": "PASS"
+ },
+ "PL080-0245#b5425dae": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "99a445ed4c7a3577",
+  "verdict": "PASS"
+ },
+ "PL080-0246#27512006": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "2896b41c90ab48bd",
+  "verdict": "PASS"
+ },
+ "PL080-0246#ababaae1": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "88e3f8f3a2ebbeb9",
+  "verdict": "PASS"
+ },
+ "PL080-0252#0df15549": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "193e3e42e68e1a95",
+  "verdict": "DISPUTED"
+ },
+ "PL080-0252#2478b0b4": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "a4e6936119c55319",
+  "verdict": "DISPUTED"
+ },
+ "PL080-0265#c0705d5d": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "6c53697435c02c10",
+  "verdict": "PASS"
+ },
+ "PL080-0265#db3e607c": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "3c2991d27aa79d78",
+  "verdict": "PASS"
+ },
+ "PL080-0276#6aea732a": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "7eda61f5cf323ea6",
+  "verdict": "PASS"
+ },
+ "PL080-0276#ddf9fdaa": {
+  "date": "2026-11-28",
+  "note": "sameAs.",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "1915fcdaa74cb2c3",
+  "verdict": "PASS"
+ },
+ "PL080-0278#2a74087e": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "9a815b21a8a30077",
+  "verdict": "PASS"
+ },
+ "PL080-0279#bd5e7542": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "5313c56d27b43087",
+  "verdict": "PASS"
+ },
+ "PL080-0280#e6922b78": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "c7d4f227d72e940c",
+  "verdict": "PASS"
+ },
+ "PL080-0288#740238ce": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P02",
+  "round": 1,
+  "textSha": "95c0e31215b9058a",
+  "verdict": "PASS"
+ },
+ "PL080-0290#443df338": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "ec5d3d258cc9c1d9",
+  "verdict": "PASS"
+ },
+ "PL080-0291#58811c97": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "78f081ecfa2aae1f",
+  "verdict": "PASS"
+ },
+ "PL080-0301#e679dea8": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "cdd190b6d6f96652",
+  "verdict": "PASS"
+ },
+ "PL080-0310#7455cd6b": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "02b6970daf9ad629",
+  "verdict": "PASS"
+ },
+ "PL080-0312#da9b25df": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "15bd0215bc7b3cbe",
+  "verdict": "PASS"
+ },
+ "PL080-0320#84cd8fa9": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P05c",
+  "round": 2,
+  "textSha": "5e43e7328ce5e463",
+  "verdict": "PASS"
+ },
+ "PL080-0322#d34dcf9a": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "8f4587a6aa3ce53a",
+  "verdict": "PASS"
+ },
+ "PL080-0341#6d82da8b": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "f394624bb8f1da88",
+  "verdict": "PASS"
+ },
+ "PL080-0342#20517d07": {
+  "date": "2026-11-28",
+  "note": "Część klucza „oddanie drążka” bez pokrycia: dodać/zamienić cytat z 13A Chapter 7 l. 4864 „elevator pressure or by moving the elevator control forward.”",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "d42d89e579048a8c",
+  "verdict": "FIX"
+ },
+ "PL080-0343#25bda4e2": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "f394624bb8f1da88",
+  "verdict": "PASS"
+ },
+ "PL080-0355#a84f6160": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "5b67cc1332517efe",
+  "verdict": "PASS"
+ },
+ "PL080-0356#6d8219b5": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "a5e374370a873a6f",
+  "verdict": "PASS"
+ },
+ "PL080-0363#83eee2aa": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P05c",
+  "round": 2,
+  "textSha": "2f8dd6e8be6e7c3c",
+  "verdict": "PASS"
+ },
+ "PL080-0365#9a5a00dc": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "550b2639114480fc",
+  "verdict": "PASS"
+ },
+ "PL080-0373#274b0708": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "d0df44a9ee71393b",
+  "verdict": "PASS"
+ },
+ "PL080-0374#e2562196": {
+  "date": "2026-11-28",
+  "note": "ok",
+  "portion": "P05",
+  "round": 1,
+  "textSha": "2578b39eb16cf47a",
+  "verdict": "PASS"
+ },
+ "PL080-0396#1929b783": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "5bff7361637953c2",
+  "verdict": "PASS"
+ },
+ "PL080-0403#0fbf5601": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "368fa688fea6d8c3",
+  "verdict": "PASS"
+ },
+ "PL080-0438#b44e5201": {
+  "date": "2026-11-28",
+  "note": "Editor.",
+  "portion": "P03",
+  "round": 1,
+  "textSha": "999a8eecb0e05e2e",
+  "verdict": "PASS"
+ },
+ "PL080-0439#c1bfa508": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "e1b56a467f422aca",
+  "verdict": "PASS"
+ },
+ "PL080-0444#52f22d24": {
+  "date": "2026-11-28",
+  "note": "Runda 2: poprawka wprowadzona, cytaty dosłowne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "62180b6c748a9730",
+  "verdict": "DISPUTED"
+ },
+ "PL080-0498#f1a40be3": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "f394624bb8f1da88",
+  "verdict": "PASS"
+ },
+ "PL080-0511#e849f170": {
+  "date": "2026-11-28",
+  "note": "Editor (0203: „słowniczek (Glossary)” wg wskazania editora).",
+  "portion": "P04",
+  "round": 1,
+  "textSha": "9c8da4dafb72936c",
+  "verdict": "PASS"
+ },
+ "PL080-0512#b1a432d5": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "a6af28223bc7a271",
+  "verdict": "PASS"
+ },
+ "PL080-0513#4366f92b": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "a5e374370a873a6f",
+  "verdict": "PASS"
+ },
+ "PL080-0520#09429587": {
+  "date": "2026-11-28",
+  "note": "Runda 2: poprawka wprowadzona, cytaty dosłowne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "0b3f46eaec1ada15",
+  "verdict": "PASS"
+ },
+ "PL080-0682#0be653ed": {
+  "date": "2026-11-28",
+  "note": "runda: poprawki przyjęte",
+  "portion": "P05b",
+  "round": 1,
+  "textSha": "668761108d422cbe",
+  "verdict": "PASS"
+ },
+ "PL080-0683#1af52ddd": {
+  "date": "2026-11-28",
+  "note": "runda 2: poprawki przyjęte",
+  "portion": "P05",
+  "round": 2,
+  "textSha": "78849795cc9c5f8d",
+  "verdict": "PASS"
+ },
+ "PL080-0684#babef051": {
+  "date": "2026-11-28",
+  "note": "runda: poprawki przyjęte",
+  "portion": "P05b",
+  "round": 1,
+  "textSha": "42791286eed4aa72",
+  "verdict": "PASS"
+ },
+ "PL080-0685#311e34e3": {
+  "date": "2026-11-28",
+  "note": "runda: poprawki przyjęte",
+  "portion": "P05b",
+  "round": 1,
+  "textSha": "c787aa32d557f2a5",
+  "verdict": "PASS"
+ },
+ "PL080-0688#c3f83552": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "e050ff2128cd5dbb",
+  "verdict": "PASS"
+ },
+ "PL080-0689#26bd0dab": {
+  "date": "2026-11-28",
+  "note": "Cytaty dosłowne, claims w granicach źródła.",
+  "portion": "P06",
+  "round": 1,
+  "textSha": "41bda7f940c5b035",
+  "verdict": "PASS"
+ },
+ "PL080-0692#cb083952": {
+  "date": "2026-11-28",
+  "note": "Runda 2: poprawka wprowadzona, cytaty dosłowne.",
+  "portion": "P06",
+  "round": 2,
+  "textSha": "9775fb6340679350",
+  "verdict": "PASS"
+ }
+}
